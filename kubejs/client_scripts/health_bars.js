@@ -191,7 +191,7 @@ NativeEvents.onEvent('normal', false, $RenderNameTagEvent, (event) => {
 	if (entity == Client.player) {
 		event.setResult('deny');
 	}
-	else if (entity.isLiving()) {
+	else if (entity.isLiving() && entity.distanceToEntitySqr(Client.player) < 24 * 24) {
 		event.setResult('deny');
 		let poseStack = event.getPoseStack();
 		let font = event.getEntityRenderer().getFont();
