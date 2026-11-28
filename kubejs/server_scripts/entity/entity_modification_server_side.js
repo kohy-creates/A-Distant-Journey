@@ -284,7 +284,6 @@ const EntityModifications = {
 					entity.setItemSlot('head', 'mythicmetals:midas_gold_helmet');
 					entity.setItemSlot('chest', 'mythicmetals:midas_gold_chestplate');
 					entity.setItemSlot('mainhand', 'mythicmetals:midas_gold_axe');
-					entity.setItemSlot('offhand', 'shieldexpansion:gold_shield');
 					break;
 				}
 			}

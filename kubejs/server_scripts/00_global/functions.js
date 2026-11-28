@@ -41,14 +41,13 @@ global.replaceItemsInChestLoot = {
 
 	'minecraft:enchanted_golden_apple': 'quark:ancient_fruit',
 
-	'minecraft:shield': 'shieldexp:iron_shield',
 	'twilightforest:raw_venison': 'naturalist:venison',
 	'twilightforest:cooked_venison': 'naturalist:cooked_venison',
 	'farmersdelight:canvas': 'xercapaint:item_canvas',
 };
 
 global.replaceItemsInEntityLoot = Object.assign({}, global.replaceItemsInChestLoot, {
-	"minecraft:totem_of_undying": "twilightforest:charm_of_life_1",
+	"twilightforest:charm_of_life_2": "minecraft:totem_of_undying",
 });
 
 global.replaceItemsInAllLoot = {

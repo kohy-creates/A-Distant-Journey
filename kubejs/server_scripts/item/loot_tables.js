@@ -65,12 +65,12 @@ LootJS.modifiers((event) => {
 	removedFromLoot.forEach(e => event.addLootTableModifier(/.*/).removeLoot(e));
 
 	const removeModifiersFromMods = [
-		'terra_curio',
-		'evilcraft',
-		'travelersbackpack',
-		'tide',
-		'artifacts',
-		'delightful',
+		'@terra_curio',
+		'@evilcraft',
+		'@travelersbackpack',
+		'@tide',
+		'@artifacts',
+		'@delightful',
 		'supplementaries:replace_rope',
 		'supplementaries:ash_from_burning_mobs',
 		'supplementaries:straw_from_flax',
@@ -98,26 +98,16 @@ LootJS.modifiers((event) => {
 		'aether_redux:raw_gravitite',
 		'aether_redux:raw_veridium',
 		'aether_redux:raw_valkyrum',
-		'composite_material:elder_guardian_spike',
-		'composite_material:warden_hand',
-		'ends_delight',
+		'@ends_delight',
 		'twilightdelight:scavenging_experiment_115_from_ghast',
 		'mynethersdelight:scavenging_onion_from_ghast',
 		'mynethersdelight:scavenging_ghasta_from_ghast',
 		'mynethersdelight:scavenging_extra_ghasta1',
 		'mynethersdelight:scavenging_extra_ghasta0',
 		'mynethersdelight:scavenging_hide_from_hoglin',
-		'galosphere:pillager_palladium_loot',
-		'scguns'
+		'galosphere:pillager_palladium_loot'
 	];
-	removeModifiersFromMods.forEach(mod => {
-		if (mod.includes(':')) {
-			event.removeGlobalModifier(mod);
-		}
-		else {
-			event.removeGlobalModifier(`@${mod}`);
-		}
-	});
+	removeModifiersFromMods.forEach(mod => event.removeGlobalModifier(mod));
 
 	function fromChapter(number) {
 		return {

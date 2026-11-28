@@ -258,3 +258,7 @@ minecraft:textures/entity/zombie_villager/profession/leatherworker.png
 betterarcheology:textures/entity/zombie_villager/profession/archeologist.png
 beachparty:textures/entity/zombie_villager/profession/sandymerchant.png
 dye_depot:textures/block/rose_concrete_powder.png
+minecraft:textures/entity/player/slim/steve.png
+quark:textures/model/entity/stoneling/deepslate.png
+minecraft:textures/entity/player/wide/makena.png
+born_in_chaos_v1:textures/entities/swarmer.png

@@ -83,7 +83,6 @@ const TooltipEdits = {
 				'accents:sewing_station',
 				'terra_curio:workshop',
 				'vinery:grapevine_pot',
-				'herbalbrews:cauldron',
 				'brewinandchewin:keg',
 				'botania:brewery',
 				'summoningrituals:altar',
@@ -104,7 +103,6 @@ const TooltipEdits = {
 				'wooden_pickaxe',
 				'wooden_hoe',
 				'wooden_shovel',
-				'shieldexp:wooden_shield',
 				'kubejs:wooden_helmet',
 				'kubejs:wooden_chestplate',
 				'kubejs:wooden_leggings',
@@ -306,7 +304,6 @@ const TooltipEdits = {
 		// Misc single items
 		{ items: 'bell', text: 'Ring while holding an Emerald to call a Wandering Trader' },
 		{ items: 'upgrade_aquatic:elder_eye', text: 'Emits redstone signal if there is an entity in front of it' },
-		{ items: 'cauldron', text: 'Can be used to brew some basic potions' },
 		{ items: 'majruszsdifficulty:recall_potion', text: 'Teleports you to your spawn point' },
 		{ items: 'wormholepotion:wormhole_potion', text: ['Teleports you to any player in the server', 'Does nothing in Singleplayer games'] },
 		{ items: 'naturescompass:naturescompass', text: 'Points in the direction of any biome in the world' },

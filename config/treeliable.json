@@ -28,7 +28,7 @@
   "linear_m": 1.0,
   "linear_b": 0.0,
   "must_use_correct_tool_for_drops": true,
-  "must_use_fast_breaking_tool": true,
+  "must_use_fast_breaking_tool": false,
   "prevent_chopping_on_right_click": false,
   "prevent_chop_recursion": true,
   "items_blacklist_or_whitelist": "BLACKLIST",

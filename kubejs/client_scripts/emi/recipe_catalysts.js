@@ -47,13 +47,6 @@ JEIAddedEvents.registerRecipeCatalysts(event => {
 		'windowbox:alfthorne_sapling',
 	]);
 
-	addRecipeCatalyst('sortilege:cauldron_brewing', [
-		'campfire',
-		'soul_campfire',
-		'ancient_aether:ambrosium_campfire',
-		'netherexp:ancient_campfire',
-	]);
-
 	addRecipeCatalyst('ali:fishing_loot', [
 		'tide:stone_fishing_rod',
 		'tide:iron_fishing_rod',

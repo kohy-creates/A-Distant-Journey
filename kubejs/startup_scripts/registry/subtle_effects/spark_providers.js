@@ -191,11 +191,6 @@ const SubtleEffectsSparkProviders = {
 		preset: 'lantern',
 		colors: SubtleEffectsSparkColors.tooth_lantern
 	},
-	plasma_lantern: {
-		states: ['scguns:plasma_lantern'],
-		preset: 'lantern',
-		colors: SubtleEffectsSparkColors.plasma_lantern
-	},
 	copper_lantern: {
 		states: [
 			'minecraft:copper_lantern',

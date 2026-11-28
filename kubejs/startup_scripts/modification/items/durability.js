@@ -58,7 +58,6 @@ ItemEvents.modification(event => {
 		let knifeNamespaces = [
 			'farmersdelight',
 			'delightful',
-			'aetherdelight'
 		];
 		for (let knifeNamespace of knifeNamespaces) {
 			let knifeType = `${knifeNamespace}:${type.split(':')[1]}_knife`;
@@ -67,7 +66,7 @@ ItemEvents.modification(event => {
 				break;
 			}
 		}
-		// ...Fishing Rods...
+		// Fishing Rods
 		let fishingRodNamespaces = [
 			'tide'
 		];
@@ -75,18 +74,6 @@ ItemEvents.modification(event => {
 			let fishingRodType = `${fishingRodNamespace}:${type.split(':')[1]}_fishing_rod`;
 			if (Item.exists(fishingRodType)) {
 				tools.push(fishingRodType);
-				break;
-			}
-		}
-
-		// ...and Shields
-		let shieldNamespaces = [
-			'shieldexp'
-		];
-		for (let shieldNamespace of shieldNamespaces) {
-			let shieldType = `${shieldNamespace}:${type.split(':')[1]}_shield`;
-			if (Item.exists(shieldType)) {
-				tools.push(shieldType);
 				break;
 			}
 		}

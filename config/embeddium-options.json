@@ -4,6 +4,7 @@
     "leaves_quality": "DEFAULT",
     "enable_vignette": true,
     "enable_chunk_fade_in": true,
+    "chunk_fade_in_duration": 750,
     "use_quad_normals_for_shading": false
   },
   "advanced": {
@@ -23,6 +24,7 @@
     "use_compact_vertex_format": true,
     "use_translucent_face_sorting_v2": true,
     "use_render_pass_optimization": true,
+    "use_hidden_block_skip": true,
     "use_no_error_g_l_context": true
   },
   "notifications": {

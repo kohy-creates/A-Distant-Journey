@@ -170,10 +170,6 @@ ServerEvents.recipes((event) => {
 		'experienceobelisk:cognitive_alloy',
 		'experienceobelisk:metamorpher/cognitive_alloy_metamorphosis',
 		'sortilege:experience_bottle',
-		'sortilege:cauldron/turtle_master',
-		'sortilege:cauldron/slow_falling',
-		'sortilege:cauldron/poison',
-		'sortilege:cauldron/leaping',
 		'candle',
 		'delightful:candle_from_animal_fat',
 		'quark:tweaks/crafting/utility/bent/bread',
@@ -357,7 +353,8 @@ ServerEvents.recipes((event) => {
 		/^dye_the_world:.*curtain$/,
 		/^another_furniture:.*curtain$/,
 		/cushionbackport:.*cushion/,
-		/sortilege:cauldron\/.*/
+		/sortilege:cauldron\/.*/,
+		'antarchy:portal_gun',
 	];
 	removeRecipeByID.forEach(recipe => {
 		event.remove({ id: recipe })
@@ -403,14 +400,13 @@ ServerEvents.recipes((event) => {
 			'farmersdelight:wheat_dough': 'create:dough',
 			'#forge:dough/wheat': 'create:dough',
 			'chest': '#forge:chests/wooden',
-			'shield': 'shieldexp:iron_shield',
+			'shield': 'repeating_command_block',
 			'#c:ender_pearls': 'ender_pearl',
 			'create:copper_nugget': 'mythicmetals:copper_nugget',
 			'aether:skyroot_stick': 'stick',
 			'clock': '#adj:clock',
 			'farmersdelight:rope': 'supplementaries:rope',
 			'twilightforest:raw_ironwood': 'twilightforest:ironwood_ingot',
-			"totem_of_undying": "twilightforest:charm_of_life_2",
 			'botania:mana_string': 'ars_nouveau:magebloom_fiber',
 			'botania:mana_diamond': 'ars_nouveau:source_gem',
 			'botania:mana_diamond_block': 'ars_nouveau:source_gem_block',
@@ -448,7 +444,6 @@ ServerEvents.recipes((event) => {
 			'farmersdelight:wheat_dough': 'create:dough',
 			'create:copper_nugget': 'mythicmetals:copper_nugget',
 			'farmersdelight:rope': 'supplementaries:rope',
-			"totem_of_undying": "twilightforest:charm_of_life_1",
 			'create:bar_of_chocolate': 'neapolitan:chocolate_bar',
 			'aether:skyroot_stick': 'stick',
 		}

@@ -17,26 +17,26 @@ oxidized_copper_speed = 0.2
 #Base speed for regular powered rails.
 #Allowed range: 0.01 - 1.6
 #Range: 0.01 ~ 1.6
-powered_rail_speed = 0.4
+powered_rail_speed = 0.6
 #Maximum speed for directed powered rails.
 #Allowed range: 0.01 - 1.6
 #Range: 0.01 ~ 1.6
-directed_powered_rail_speed = 0.4
+directed_powered_rail_speed = 0.6
 #Maximum speed while entering ascending rails.
 #Above 0.5, minecarts may bump into ascending rails instead of driving up.
 #Allowed range: 0.01 - 1.6
 #Range: 0.01 ~ 1.6
-max_ascending_speed = 0.5
+max_ascending_speed = 0.6
 #Maximum speed for powered furnace minecarts.
 #Allowed range: 0.01 - 1.6
 #Range: 0.01 ~ 1.6
-furnace_minecart_speed = 0.4
+furnace_minecart_speed = 0.7
 #If true, burning furnace minecarts keep nearby chunks loaded.
 enable_furnace_minecart_chunkloading = true
 #If true, minecarts can be linked together using chains.
 enable_minecart_chaining = false
 #If true, copper rails can be crafted, placed, and shown in creative tabs.
-enable_copper_rails = true
+enable_copper_rails = false
 #If true, rail crossings can be placed and used.
 enable_rail_crossing = true
 #If true, powered detector rails can be placed and used.
@@ -50,8 +50,8 @@ enable_rail_jump = true
 copper_rail_recipe_yield = 6
 #How many powered rails the recipe crafts.
 #Range: 1 ~ 64
-powered_rail_recipe_yield = 12
+powered_rail_recipe_yield = 6
 #How many directed powered rails the recipe crafts.
 #Range: 1 ~ 64
-directed_powered_rail_recipe_yield = 12
+directed_powered_rail_recipe_yield = 6
 
