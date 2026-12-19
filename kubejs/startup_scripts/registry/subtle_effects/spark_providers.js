@@ -132,7 +132,7 @@ const SubtleEffectsSparkProviders = {
 	},
 	tall_palm_torch: {
 		states: [{ name: 'beachparty:tall_palm_torch', Properties: { half: 'upper' } }],
-		preset: 'torch',
+		preset: 'campfire',
 		colors: SubtleEffectsSparkColors.palm
 	},
 	bioluminescent_torch: {

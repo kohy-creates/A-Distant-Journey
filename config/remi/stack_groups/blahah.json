@@ -1,0 +1,11 @@
+{
+	"id": "adj:blahah",
+	"type": "remi:group",
+	"name": "Blahaj Plushies",
+	"contents": [
+		"#just_blahaj:haj"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

@@ -1,0 +1,11 @@
+{
+	"id": "adj:tall_candles",
+	"type": "remi:group",
+	"name": "Tall Candles",
+	"contents": [
+		"#waxed:tall_candles"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

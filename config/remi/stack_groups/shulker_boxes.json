@@ -1,0 +1,11 @@
+{
+	"id": "adj:shulker_boxes",
+	"type": "remi:group",
+	"name": "Shulker Boxes",
+	"contents": [
+		"#forge:shulker_boxes"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_olive_stone_bricks",
+	"type": "remi:group",
+	"name": "Olive Stone Bricks",
+	"contents": [
+		"kubejs:olive_stone_bricks",
+		"kubejs:olive_stone_bricks_stairs",
+		"kubejs:olive_stone_bricks_slab",
+		"v_slab_compat:kubejs/olive_stone_bricks_vertical_slab",
+		"kubejs:olive_stone_bricks_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

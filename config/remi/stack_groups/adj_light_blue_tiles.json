@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_light_blue_tiles",
+	"type": "remi:group",
+	"name": "Light_blue Tiles",
+	"contents": [
+		"kubejs:light_blue_tiles",
+		"kubejs:light_blue_tiles_stairs",
+		"kubejs:light_blue_tiles_slab",
+		"v_slab_compat:kubejs/light_blue_tiles_vertical_slab",
+		"kubejs:light_blue_tiles_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_navy_stone_bricks",
+	"type": "remi:group",
+	"name": "Navy Stone Bricks",
+	"contents": [
+		"kubejs:navy_stone_bricks",
+		"kubejs:navy_stone_bricks_stairs",
+		"kubejs:navy_stone_bricks_slab",
+		"v_slab_compat:kubejs/navy_stone_bricks_vertical_slab",
+		"kubejs:navy_stone_bricks_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

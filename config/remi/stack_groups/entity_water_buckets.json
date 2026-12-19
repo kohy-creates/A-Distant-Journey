@@ -1,0 +1,11 @@
+{
+	"id": "adj:entity_water_buckets",
+	"type": "remi:group",
+	"name": "Buckets with Mobs",
+	"contents": [
+		"#c:entity_water_buckets"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

@@ -1,0 +1,11 @@
+{
+	"id": "adj:terracotta_bricks",
+	"type": "remi:group",
+	"name": "Terracotta Bricks",
+	"contents": [],
+	"exclusions": [],
+	"regexes": [
+		"(clayworks|dye_the_world).*terracotta_brick"
+	],
+	"priority": 0
+}

@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_pink_tiles",
+	"type": "remi:group",
+	"name": "Pink Tiles",
+	"contents": [
+		"kubejs:pink_tiles",
+		"kubejs:pink_tiles_stairs",
+		"kubejs:pink_tiles_slab",
+		"v_slab_compat:kubejs/pink_tiles_vertical_slab",
+		"kubejs:pink_tiles_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

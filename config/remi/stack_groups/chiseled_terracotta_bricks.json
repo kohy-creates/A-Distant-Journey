@@ -1,0 +1,11 @@
+{
+	"id": "adj:chiseled_terracotta_bricks",
+	"type": "remi:group",
+	"name": "Chiseled Terracotta Bricks",
+	"contents": [],
+	"exclusions": [],
+	"regexes": [
+		"(clayworks|dye_the_world).*chiseled.*terracotta_bricks"
+	],
+	"priority": 100
+}

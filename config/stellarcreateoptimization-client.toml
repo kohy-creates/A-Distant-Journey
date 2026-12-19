@@ -29,6 +29,8 @@ lossyRendering = false
 	#Experimental: fallback may cause shaderpack-specific rendering issues and is not guaranteed visually lossless.
 	#Default false follows Colorwheel's own compatibility and fallback settings. Existing explicit values are preserved.
 	forceColorwheelFallback = false
+	#Opt in to automatically switching an active base shaderpack to Colorwheel Patcher output at startup.
+	autoSelectPatchedShaderpack = false
 
 [blazeBurner]
 	#Bulk-write static Blaze Burner templates in Oculus' exact extended entity format.
@@ -152,6 +154,8 @@ lossyRendering = false
 	#Maximum block-destroy sounds per client tick when limitSounds is enabled.
 	#Range: 0 ~ 256
 	maxSoundsPerTick = 32
+	#Skip block collision checks for throttled vanilla destroy dust particles.
+	skipCollision = false
 
 [millstone]
 	#Use stable distance LOD for the millstone inner cog when shaders disable Flywheel.

@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_beige_tiles",
+	"type": "remi:group",
+	"name": "Beige Tiles",
+	"contents": [
+		"kubejs:beige_tiles",
+		"kubejs:beige_tiles_stairs",
+		"kubejs:beige_tiles_slab",
+		"v_slab_compat:kubejs/beige_tiles_vertical_slab",
+		"kubejs:beige_tiles_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

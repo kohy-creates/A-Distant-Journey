@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_forest_tiles",
+	"type": "remi:group",
+	"name": "Forest Tiles",
+	"contents": [
+		"kubejs:forest_tiles",
+		"kubejs:forest_tiles_stairs",
+		"kubejs:forest_tiles_slab",
+		"v_slab_compat:kubejs/forest_tiles_vertical_slab",
+		"kubejs:forest_tiles_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

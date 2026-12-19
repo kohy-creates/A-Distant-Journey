@@ -2,12 +2,5 @@
   "disableSkinTransparency": false,
   "skinChangeCooldownSeconds": 0,
   "maxTextureUploadKilobytes": 16384,
-  "maxSkinResolution": 0,
-  "shareAccountSkinWithVanillaClients": false,
-  "notifyPlayersWithoutQuickSkin": true,
-  "playersWithoutQuickSkinMessage": "",
-  "playersWithoutQuickSkinLink": "https://modrinth.com/mod/quick-skin",
-  "allowNicknames": true,
-  "allowHiddenArmor": true,
-  "allowImmersivePoses": true
+  "shareAccountSkinWithVanillaClients": false
 }

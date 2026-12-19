@@ -1,0 +1,11 @@
+{
+	"id": "adj:radon_lamps",
+	"type": "remi:group",
+	"name": "Radon Lamps",
+	"contents": [
+		"#alexscaves:radon_lamps"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

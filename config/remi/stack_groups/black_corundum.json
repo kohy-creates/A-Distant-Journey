@@ -1,0 +1,11 @@
+{
+	"id": "adj:black_corundum",
+	"type": "remi:group",
+	"name": "Black Corundum",
+	"contents": [],
+	"exclusions": [],
+	"regexes": [
+		"quark:.*black_corundum.*"
+	],
+	"priority": 0
+}

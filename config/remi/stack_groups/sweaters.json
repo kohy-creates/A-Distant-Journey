@@ -1,0 +1,11 @@
+{
+	"id": "adj:sweaters",
+	"type": "remi:group",
+	"name": "Sweaters",
+	"contents": [
+		"#etcetera:sweaters"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

@@ -127,6 +127,22 @@
 		{
 			dependencies: ["3EAD28D06360BF09"]
 			entity_vis_size: 1.0f
+			ftbquestsentityvis_icon: {
+				cycle_seconds: 0.0f
+				enabled: 0b
+				entity: "minecraft:pig"
+				idle_mode: "USE_GLOBAL"
+				offset_x: 0.0f
+				offset_y: 0.0f
+				rotation: 0.0f
+				silhouette_mode: "NONE"
+				size: 1.0f
+				slim_arms: 0b
+				spin_mode: "USE_GLOBAL"
+				tag_cycle_mode: "USE_GLOBAL"
+				use_as_quest_icon: 0b
+				walk_mode: "USE_GLOBAL"
+			}
 			id: "718E0AAC4FC76ECF"
 			quest_enhance_disable_scroll_paging: false
 			subtitle: "Slay The Naga in its Maze, breaking the spell around the Lich's tower"
@@ -409,6 +425,22 @@
 				"545C995B87BA0947"
 			]
 			entity_vis_size: 1.0f
+			ftbquestsentityvis_icon: {
+				cycle_seconds: 0.0f
+				enabled: 0b
+				entity: "twilightforest:ur_ghast"
+				idle_mode: "USE_GLOBAL"
+				offset_x: 0.0f
+				offset_y: 0.0f
+				rotation: 0.0f
+				silhouette_mode: "NONE"
+				size: 4.0f
+				slim_arms: 0b
+				spin_mode: "USE_GLOBAL"
+				tag_cycle_mode: "USE_GLOBAL"
+				use_as_quest_icon: 0b
+				walk_mode: "USE_GLOBAL"
+			}
 			id: "09A687D368150F4B"
 			quest_enhance_disable_scroll_paging: false
 			subtitle: "Slay the Ur-Ghast and collect its blood"
@@ -995,7 +1027,10 @@
 		}
 		{
 			dependencies: ["33DE618E8B49FC45"]
-			description: ["&7&lHINT:&r It is long lost and might be buried underground. A &6Magic Map&r will be useful for locating it"]
+			description: [
+				"### HINT"
+				"It is long lost and might be buried underground. A &6Magic Map&r will be useful for locating it"
+			]
 			entity_vis_size: 1.0f
 			icon: "twilightforest:underbrick"
 			id: "0B324EAA86875970"

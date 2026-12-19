@@ -197,6 +197,16 @@
 			x: 9.5d
 			y: 9.5d
 		}
+		{
+			click: "quest_enhance:text_v3:1.0:17:minecraft:default<i>Shall we?"
+			height: 0.38688670064220515d
+			image: ""
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 1.6178898390492216d
+			x: 6.2974053889304d
+			y: 13.637505935181565d
+		}
 	]
 	order_index: 3
 	quest_enhance_decorative_lines: [ ]
@@ -220,7 +230,7 @@
 			}]
 			title: "Gotta Catch 'Em All!"
 			x: 3.0d
-			y: 10.5d
+			y: 10.0d
 		}
 		{
 			dependencies: ["0D31FCDD5D044B38"]
@@ -235,7 +245,7 @@
 			}]
 			title: "Competetive Fishing"
 			x: 5.0d
-			y: 8.5d
+			y: 8.0d
 		}
 		{
 			dependencies: ["0D31FCDD5D044B38"]
@@ -258,7 +268,7 @@
 			}]
 			title: "Tactical Fishing"
 			x: 7.0d
-			y: 10.5d
+			y: 10.0d
 		}
 		{
 			dependencies: ["1FA64BA25CA7A8D3"]
@@ -281,7 +291,7 @@
 			}]
 			title: "Let's Go Fishing!"
 			x: 5.0d
-			y: 10.5d
+			y: 10.0d
 		}
 		{
 			dependencies: ["0B86DFF247F19E41"]
@@ -1111,11 +1121,6 @@
 			hide_dependency_lines: true
 			id: "05CA9AEB2322BD3E"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "38FA18459202995B"
-				item: "hybrid_aquatic:great_white_shark_plushie"
-				type: "item"
-			}]
 			tasks: [{
 				id: "031E975EEA86B44A"
 				item: "tide:great_white_shark"
@@ -2081,7 +2086,7 @@
 			}]
 			title: "Hooked On Fishing"
 			x: 3.0d
-			y: 8.5d
+			y: 8.0d
 		}
 		{
 			dependencies: [
@@ -2236,8 +2241,8 @@
 				type: "item"
 			}]
 			title: "Women Want Me Fish Fear Me"
-			x: 8.0d
-			y: 8.0d
+			x: 8.01448014526894d
+			y: 7.117582698246849d
 		}
 		{
 			dependencies: ["0B86DFF247F19E41"]

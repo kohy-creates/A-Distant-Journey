@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_tan_stone_bricks",
+	"type": "remi:group",
+	"name": "Tan Stone Bricks",
+	"contents": [
+		"kubejs:tan_stone_bricks",
+		"kubejs:tan_stone_bricks_stairs",
+		"kubejs:tan_stone_bricks_slab",
+		"v_slab_compat:kubejs/tan_stone_bricks_vertical_slab",
+		"kubejs:tan_stone_bricks_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

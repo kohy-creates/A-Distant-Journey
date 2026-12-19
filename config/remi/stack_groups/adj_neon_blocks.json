@@ -1,0 +1,11 @@
+{
+	"id": "adj:adj_neon_blocks",
+	"type": "remi:group",
+	"name": "Neon Blocks",
+	"contents": [
+		"#adj:neon_block"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

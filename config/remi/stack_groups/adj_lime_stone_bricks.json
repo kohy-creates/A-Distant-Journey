@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_lime_stone_bricks",
+	"type": "remi:group",
+	"name": "Lime Stone Bricks",
+	"contents": [
+		"kubejs:lime_stone_bricks",
+		"kubejs:lime_stone_bricks_stairs",
+		"kubejs:lime_stone_bricks_slab",
+		"v_slab_compat:kubejs/lime_stone_bricks_vertical_slab",
+		"kubejs:lime_stone_bricks_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

@@ -5,6 +5,7 @@
     "enable_vignette": true,
     "enable_chunk_fade_in": true,
     "chunk_fade_in_duration": 750,
+    "enable_menu_animations": true,
     "use_quad_normals_for_shading": false
   },
   "advanced": {
@@ -12,7 +13,8 @@
     "use_advanced_staging_buffers": true,
     "use_modern_gl_paths": false,
     "disable_incompatible_mod_warnings": false,
-    "cpu_render_ahead_limit": 4
+    "cpu_render_ahead_limit": 4,
+    "share_chunk_sections_in_singleplayer": true
   },
   "performance": {
     "chunk_builder_threads": 2,

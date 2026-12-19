@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_aqua_stone_bricks",
+	"type": "remi:group",
+	"name": "Aqua Stone Bricks",
+	"contents": [
+		"kubejs:aqua_stone_bricks",
+		"kubejs:aqua_stone_bricks_stairs",
+		"kubejs:aqua_stone_bricks_slab",
+		"v_slab_compat:kubejs/aqua_stone_bricks_vertical_slab",
+		"kubejs:aqua_stone_bricks_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

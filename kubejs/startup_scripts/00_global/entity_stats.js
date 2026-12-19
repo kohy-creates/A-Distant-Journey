@@ -763,7 +763,6 @@ global.hpModifications = {
 	'endergetic:brood_eetle': [3000, 80, 6],
 	'endergetic:purpoid': [250, 15, 0],
 	'estrogen:moth': [15, 3, 0],
-	'decoration_delight:stool_entity': [0, 3, 0],
 	'brazier:crazed': [215, 12, 5],
 	'savage_and_ravage:skeleton_villager': [120, 14, 0],
 	'savage_and_ravage:creepie': [5, 3, 4],

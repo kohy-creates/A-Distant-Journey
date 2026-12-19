@@ -1,0 +1,33 @@
+{
+	"id": "adj:botania_dreamwood_woodset",
+	"type": "remi:group",
+	"name": "Dreamwood Woodset",
+	"contents": [
+		"botania:dreamwood_log",
+		"everycomp:q/botania/dreamwood_post",
+		"everycomp:q/botania/stripped_dreamwood_post",
+		"botania:dreamwood_planks",
+		"everycomp:mctb/botania/dreamwood_crafting_table",
+		"everycomp:q/botania/dreamwood_bookshelf",
+		"everycomp:af/botania/dreamwood_bench",
+		"everycomp:af/botania/dreamwood_chair",
+		"everycomp:af/botania/dreamwood_table",
+		"everycomp:af/botania/dreamwood_drawer",
+		"everycomp:q/botania/dreamwood_chest",
+		"botania:dreamwood_stairs",
+		"botania:dreamwood_slab",
+		"botania:dreamwood_planks_slab",
+		"v_slab_compat:botania/dreamwood_vertical_slab",
+		"suppsquared:botania/item_shelf_dreamwood",
+		"everycomp:af/botania/dreamwood_shelf",
+		"botania:dreamwood_fence",
+		"botania:dreamwood_fence_gate",
+		"everycomp:q/botania/dreamwood_ladder",
+		"supplementaries:botania/sign_post_dreamwood",
+		"everycomp:af/botania/dreamwood_shutter",
+		"everycomp:af/botania/dreamwood_flower_box"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 1000
+}

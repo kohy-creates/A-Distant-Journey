@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_aqua_tiles",
+	"type": "remi:group",
+	"name": "Aqua Tiles",
+	"contents": [
+		"kubejs:aqua_tiles",
+		"kubejs:aqua_tiles_stairs",
+		"kubejs:aqua_tiles_slab",
+		"v_slab_compat:kubejs/aqua_tiles_vertical_slab",
+		"kubejs:aqua_tiles_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

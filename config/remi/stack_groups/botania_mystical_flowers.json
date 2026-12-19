@@ -1,0 +1,11 @@
+{
+	"id": "adj:botania_mystical_flowers",
+	"type": "remi:group",
+	"name": "Mystical Flowers",
+	"contents": [
+		"#botania:mystical_flowers"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 100
+}

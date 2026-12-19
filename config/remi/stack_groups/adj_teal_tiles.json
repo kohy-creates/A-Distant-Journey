@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_teal_tiles",
+	"type": "remi:group",
+	"name": "Teal Tiles",
+	"contents": [
+		"kubejs:teal_tiles",
+		"kubejs:teal_tiles_stairs",
+		"kubejs:teal_tiles_slab",
+		"v_slab_compat:kubejs/teal_tiles_vertical_slab",
+		"kubejs:teal_tiles_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

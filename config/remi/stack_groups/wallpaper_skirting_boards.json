@@ -1,0 +1,11 @@
+{
+	"id": "adj:wallpaper_skirting_boards",
+	"type": "remi:group",
+	"name": "Wallpaper Skirting Boards",
+	"contents": [
+		"#wallpapers:skirting_boards"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

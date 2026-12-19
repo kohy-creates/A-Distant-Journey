@@ -1,0 +1,11 @@
+{
+	"id": "adj:presents",
+	"type": "remi:group",
+	"name": "Presents",
+	"contents": [
+		"#supplementaries:presents"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

@@ -1,0 +1,11 @@
+{
+	"id": "adj:terracotta",
+	"type": "remi:group",
+	"name": "Terracotta",
+	"contents": [
+		"#minecraft:terracotta"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

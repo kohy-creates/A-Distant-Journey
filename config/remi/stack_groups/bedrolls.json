@@ -1,0 +1,11 @@
+{
+	"id": "adj:bedrolls",
+	"type": "remi:group",
+	"name": "Bedrolls",
+	"contents": [
+		"#upgrade_aquatic:bedrolls"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

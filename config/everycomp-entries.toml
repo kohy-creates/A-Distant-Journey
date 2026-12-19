@@ -965,17 +965,6 @@
 			violite_tile = true
 			mossy_violite_tile = true
 
-		[types.cut_block_type.scguns]
-			cut_diamond_steel = true
-			diamond_steel_tiles = true
-			cut_anthralite = true
-			anthralite_tiles = true
-			cut_treated_iron = true
-			phosphorite_brick = true
-			asgharian_brick = true
-			cut_treated_brass = true
-			treated_brass_tiles = true
-
 #Disables specific entries
 [entries]
 
@@ -1028,14 +1017,6 @@
 			drawer = true
 			chair = true
 			flower_box = true
-
-		[entries.wood_type.decoration_delight]
-			mosaic = true
-			counter = true
-			countertop = true
-			stool = true
-			counter_bend = true
-			counter_corner = true
 
 		[entries.wood_type.mctb]
 			crafting_table = true

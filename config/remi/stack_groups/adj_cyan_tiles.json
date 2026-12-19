@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_cyan_tiles",
+	"type": "remi:group",
+	"name": "Cyan Tiles",
+	"contents": [
+		"kubejs:cyan_tiles",
+		"kubejs:cyan_tiles_stairs",
+		"kubejs:cyan_tiles_slab",
+		"v_slab_compat:kubejs/cyan_tiles_vertical_slab",
+		"kubejs:cyan_tiles_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

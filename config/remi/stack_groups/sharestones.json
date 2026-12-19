@@ -1,0 +1,11 @@
+{
+	"id": "adj:sharestones",
+	"type": "remi:group",
+	"name": "Sharestones",
+	"contents": [
+		"#waystones:sharestones"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

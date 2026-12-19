@@ -1,0 +1,11 @@
+{
+	"id": "adj:hanging_canvas_signs",
+	"type": "remi:group",
+	"name": "Hanging Canvas Signs",
+	"contents": [
+		"#farmersdelight:hanging_canvas_signs"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

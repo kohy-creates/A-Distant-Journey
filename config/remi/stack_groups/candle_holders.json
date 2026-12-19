@@ -1,0 +1,11 @@
+{
+	"id": "adj:candle_holders",
+	"type": "remi:group",
+	"name": "Candle Holders",
+	"contents": [],
+	"exclusions": [],
+	"regexes": [
+		".*:.*candle_holder"
+	],
+	"priority": 0
+}

@@ -1,0 +1,11 @@
+{
+	"id": "adj:gargoyle_statues",
+	"type": "remi:group",
+	"name": "Gargoyle Statues",
+	"contents": [],
+	"exclusions": [],
+	"regexes": [
+		"netherexp:.*gargoyle_statue"
+	],
+	"priority": 0
+}

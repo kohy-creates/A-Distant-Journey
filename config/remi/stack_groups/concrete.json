@@ -1,0 +1,11 @@
+{
+	"id": "adj:concrete",
+	"type": "remi:group",
+	"name": "Concrete",
+	"contents": [
+		"#c:concrete"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

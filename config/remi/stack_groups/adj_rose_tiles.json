@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_rose_tiles",
+	"type": "remi:group",
+	"name": "Rose Tiles",
+	"contents": [
+		"kubejs:rose_tiles",
+		"kubejs:rose_tiles_stairs",
+		"kubejs:rose_tiles_slab",
+		"v_slab_compat:kubejs/rose_tiles_vertical_slab",
+		"kubejs:rose_tiles_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

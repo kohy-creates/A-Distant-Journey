@@ -1,0 +1,11 @@
+{
+	"id": "adj:shingles",
+	"type": "remi:group",
+	"name": "Shingles",
+	"contents": [],
+	"exclusions": [],
+	"regexes": [
+		"(quark|dye_the_world).*shingle"
+	],
+	"priority": 0
+}

@@ -1,0 +1,11 @@
+{
+	"id": "adj:pet_beds",
+	"type": "remi:group",
+	"name": "Pet Beds",
+	"contents": [],
+	"exclusions": [],
+	"regexes": [
+		"(domesticationinnovation|dye_the_world):.*pet_bed.*"
+	],
+	"priority": 0
+}

@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_orange_tiles",
+	"type": "remi:group",
+	"name": "Orange Tiles",
+	"contents": [
+		"kubejs:orange_tiles",
+		"kubejs:orange_tiles_stairs",
+		"kubejs:orange_tiles_slab",
+		"v_slab_compat:kubejs/orange_tiles_vertical_slab",
+		"kubejs:orange_tiles_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

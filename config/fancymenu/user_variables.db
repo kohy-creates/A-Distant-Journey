@@ -84,3 +84,9 @@ variable {
   reset_on_launch = false
 }
 
+variable {
+  name = option.creeper_warning
+  value = 1
+  reset_on_launch = false
+}
+

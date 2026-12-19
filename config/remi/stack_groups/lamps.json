@@ -1,0 +1,11 @@
+{
+	"id": "adj:lamps",
+	"type": "remi:group",
+	"name": "Lamps",
+	"contents": [
+		"#another_furniture:lamps"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

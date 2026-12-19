@@ -181,14 +181,12 @@ StartupEvents.postInit(event => Utils.runAsync(() => {
 		'quark:stripped_X_post',
 		'planks',
 		'mosaic',
-		'decoration_delight:mosaic',
 		'mctb:crafting_table',
 		'bookshelf',
 		'quark:bookshelf',
 		'another_furniture:bench',
 		'another_furniture:chair',
 		'beachparty:chair',
-		'decoration_delight:stool',
 		'another_furniture:table',
 		'beachparty:table',
 		'another_furniture:drawer',
@@ -198,10 +196,6 @@ StartupEvents.postInit(event => Utils.runAsync(() => {
 		'alexscavesdelight:cabinet',
 		'twilightdelight:cabinet',
 		'beachparty:cabinet',
-		'decoration_delight:counter',
-		'decoration_delight:counter_corner',
-		'decoration_delight:counter_bend',
-		'decoration_delight:countertop',
 		'stairs',
 		'mosaic_stairs',
 		'slab',
@@ -291,6 +285,21 @@ StartupEvents.postInit(event => Utils.runAsync(() => {
 	});
 	woodTypes = orderedWoodTypes;
 
+	function createStackGroup(id, name, contents, exclusions, regexes, priority) {
+		let group = {
+			id: `adj:${id}`,
+			type: 'remi:group',
+			name: global.getOrDefault(name, global.toTitleCase(global.textReplaceAll(id, '_', ' '))),
+			contents: global.getOrDefault(contents, []),
+			exclusions: global.getOrDefault(exclusions, []),
+			regexes: global.getOrDefault(regexes, []),
+			priority: global.getOrDefault(priority, 0)
+		};
+
+		JsonIO.write(`config/remi/stack_groups/${id}.json`, group);
+		console.info(`Created stack group: ${id} - ${name}`);
+	}
+
 	function everyComp(namespace) {
 		switch (namespace) {
 			case 'quark': return 'q';
@@ -298,7 +307,6 @@ StartupEvents.postInit(event => Utils.runAsync(() => {
 			case 'farmersdelight': return 'fd';
 			case 'twilightforest': return 'tf';
 			case 'another_furniture': return 'af';
-			case 'decoration_delight': return 'ddr';
 			default: return namespace;
 		}
 	}
@@ -311,25 +319,129 @@ StartupEvents.postInit(event => Utils.runAsync(() => {
 		EMIEdit.push([bannerID, flag]);
 	}
 
-	function addOneAfterAnother(list, after) {
+	function addOneAfterAnother(list, after, groupId, groupName) {
 		let sortedList = list.sort();
-		let lastAdded = sortedList[0];
-		EMIEdit.push([after, lastAdded])
-		for (let j = 1; j < sortedList.length; j++) {
-			let entry = sortedList[j];
-			EMIEdit.push([lastAdded, entry]);
-			lastAdded = entry;
-		}
+		EMIEdit.push([after, sortedList[0]])
+		if (groupId)
+			createStackGroup(groupId, groupName, sortedList, null, null, 100);
 	}
-	addOneAfterAnother(musicDiscs, 'minecraft:jukebox');
+	addOneAfterAnother(musicDiscs, 'minecraft:jukebox', 'music_discs', 'Music Discs');
 	addOneAfterAnother(potterySherds, 'minecraft:decorated_pot');
 	addOneAfterAnother(bannerPatterns, 'minecraft:loom');
-	addOneAfterAnother(smithingTemplates, 'minecraft:smithing_table');
+	addOneAfterAnother(smithingTemplates, 'minecraft:smithing_table', 'smithing_templates', 'Smithing Templates');
 	addOneAfterAnother(spawnEggs, 'minecraft:spawner');
 	addOneAfterAnother(rails, 'minecraft:hopper');
-	addOneAfterAnother(minecarts, rails[rails.length - 1]);
-	addOneAfterAnother(chestBoats, minecarts[minecarts.length - 1]);
-	addOneAfterAnother(trappedChests, 'minecraft:tripwire_hook');
+	addOneAfterAnother(minecarts, rails[rails.length - 1], 'minecarts', 'Minecarts');
+	addOneAfterAnother(chestBoats, minecarts[minecarts.length - 1], 'chest_boats', 'Chest Boats');
+	addOneAfterAnother(trappedChests, 'minecraft:tripwire_hook', 'trapped_chests', 'Trapped Chests');
+
+	createStackGroup('flags', 'Flags', ['#supplementaries:flags']);
+	EMIEdit.push(['minecraft:white_banner', 'supplementaries:white_flag']);
+
+	createStackGroup('dye_baskets', 'Dye Baskets', null, null, ['dye_depot:.*dye_basket']);
+	createStackGroup('bedrolls', 'Bedrolls', ['#upgrade_aquatic:bedrolls']);
+	createStackGroup('stools', 'Stools', ['#another_furniture:stools']);
+	createStackGroup('sofas', 'Sofas', ['#another_furniture:sofas']);
+	createStackGroup('cave_paintings', 'Cave Paintings', ['#alexscaves:cave_paintings']);
+	createStackGroup('azure_seastone_murals', 'Azure Seastone Murals', null, null, ['cataclysm:azure_seastone_mural.*']);
+	createStackGroup('tall_stools', 'Tall Stools', ['#another_furniture:tall_stools']);
+	createStackGroup('lamps', 'Lamps', ['#another_furniture:lamps']);
+	createStackGroup('curtains', 'Curtains', ['#another_furniture:curtains']);
+	createStackGroup('radon_lamps', 'Radon Lamps', ['#alexscaves:radon_lamps']);
+	createStackGroup('canvas_signs', 'Canvas Signs', ['#farmersdelight:canvas_signs']);
+	createStackGroup('hanging_canvas_signs', 'Hanging Canvas Signs', ['#farmersdelight:hanging_canvas_signs']);
+	createStackGroup('pet_beds', 'Pet Beds', null, null, ['(domesticationinnovation|dye_the_world):.*pet_bed.*']);
+	createStackGroup('concrete_powders', 'Concrete Powders', ['#forge:concrete_powders']);
+	createStackGroup('concrete', 'Concrete', ['#c:concrete']);
+	createStackGroup('terracotta', 'Terracotta', ['#minecraft:terracotta']);
+	createStackGroup('gold_candle_holders', 'Gold Candle Holders', null, null, [".*:.*gold_candle_holder"], 50);
+	createStackGroup('candle_holders', 'Candle Holders', null, null, [".*:.*candle_holder"]);
+	createStackGroup('candles', 'Candles', ['#candles']);
+	createStackGroup('tall_candles', 'Tall Candles', ['#waxed:tall_candles']);
+	createStackGroup('shulker_boxes', 'Shulker Boxes', ['#forge:shulker_boxes']);
+	createStackGroup('sweaters', null, ['#etcetera:sweaters']);
+	createStackGroup('hats', null, ['#etcetera:hats']);
+	createStackGroup('wax_blocks', 'Wax Blocks', null, null, [".*:.*wax_block$"]);
+	createStackGroup('wax_pillars', 'Wax Pillars', null, null, [".*:.*wax_pillar$"]);
+	createStackGroup('wallpapers', 'Wallpapers', ['#wallpapers:wallpaper_blocks']);
+	createStackGroup('crystal_lamps', 'Crystal Lamps', ['#quark:crystal_lamps']);
+	createStackGroup('wallpapers', 'Wallpapers', ['#wallpapers:wallpaper_blocks']);
+
+	createStackGroup('indigo_corundum', null, null, null, ["quark:.*indigo_corundum.*"]);
+	createStackGroup('orange_corundum', null, null, null, ["quark:.*orange_corundum.*"]);
+	createStackGroup('yellow_corundum', null, null, null, ["quark:.*yellow_corundum.*"]);
+	createStackGroup('red_corundum', null, null, null, ["quark:.*red_corundum.*"]);
+	createStackGroup('violet_corundum', null, null, null, ["quark:.*violet_corundum.*"]);
+	createStackGroup('black_corundum', null, null, null, ["quark:.*black_corundum.*"]);
+	createStackGroup('white_corundum', null, null, null, ["quark:.*white_corundum.*"]);
+	createStackGroup('green_corundum', null, null, null, ["quark:.*green_corundum.*"]);
+
+	createStackGroup('decorated_pots', 'Decorated Pots', null, null, [".*decorated_pot$"]);
+	createStackGroup('bolloom_balloons', 'Bolloom Balloons', null, null, ["endergetic:.*bolloom_balloon$"]);
+
+	createStackGroup('botania_mystical_flowers', 'Mystical Flowers', ['#botania:mystical_flowers'], null, null, 100);
+	createStackGroup('botania_generating_flowers', 'Generating Flowers', ['#botania:generating_special_flowers'], null, null, 150);
+	createStackGroup('botania_functional_flowers', 'Functional Flowers', ['#botania:functional_special_flowers'], null, null, 150);
+	createStackGroup('botania_glimmering_flowers', 'Glimmering Flowers', null, null, ["botania:.*shiny_flower$"], 150);
+	createStackGroup('botania_generating_floating_flowers', 'Floating Generating Flowers', ['#botania:generating_floating_flowers'], null, null, 250);
+	createStackGroup('botania_functional_floating_flowers', 'Floating Functional Flowers', ['#botania:functional_floating_flowers'], null, null, 250);
+	createStackGroup('botania_floating_flowers', 'Floating Flowers', ['#botania:floating_flowers'], null, null, 200);
+
+	createStackGroup('runes', 'Runes', ['#botania:runes']);
+	createStackGroup('cushions', 'Cushions', null, null, ["cushionbackport:.*"], null, null, 150);
+	createStackGroup('blahah', 'Blahaj Plushies', ['#just_blahaj:haj']);
+	createStackGroup('truffalo_tufts', 'Truffalo Tufts', ['#antarchy:']);
+
+	createStackGroup('adj_neon_blocks', 'Neon Blocks', ['#adj:neon_block']);
+	createStackGroup('adj_asphalt', 'Asphalt', ['#adj:asphalt']);
+	createStackGroup('adj_ore_dusts', 'Ore Dusts', ['#adj:ore_dusts']);
+
+	createStackGroup('spore_blossoms', 'Spore Blossoms', ['spore_blossom', 'ars_elemental:spore_blossom_up']);
+	createStackGroup('dead_corals', 'Dead Corals', null, null, [".*:.*dead_.*coral"], 25);
+	createStackGroup('dead_coral_fans', 'Dead Coral Fans', null, null, [".*:.*dead_.*coral_fan"], 50);
+	createStackGroup('dead_coral_blocks', 'Dead Coral Blocks', null, null, [".*:.*dead_.*coral_block"], 100);
+
+	createStackGroup('ghast_harnesses', 'Ghast Harnesses', null, null, ["dried_ghsat:.*harness"]);
+	createStackGroup('wallpaper_rolls', 'Wallpaper Rolls', ['#wallpapers:wallpaper_rolls']);
+	createStackGroup('wallpaper_skirting_boards', 'Wallpaper Skirting Boards', ['#wallpapers:skirting_boards']);
+	createStackGroup('network_cables', 'Network Cables', ['#morered:network_cables']);
+	createStackGroup('entity_water_buckets', 'Buckets with Mobs', ['#c:entity_water_buckets']);
+	createStackGroup('fishes', 'Fishes', ['#fishes']);
+	createStackGroup('sacks', 'Sacks', ['#supplementaries:sacks']);
+	createStackGroup('awnings', 'Awnings', ['#supplementaries:awnings']);
+	createStackGroup('presents', 'Presents', ['#supplementaries:presents']);
+	createStackGroup('trapped_presents', 'Trapped Presents', ['#supplementaries:trapped_presents']);
+	createStackGroup('rock_candies', 'Rock Candies', ['#alexscaves:rock_candies']);
+	createStackGroup('sharestones', 'Sharestones', ['#waystones:sharestones']);
+	createStackGroup('gargoyle_statues', 'Gargoyle Statues', null, null, ['netherexp:.*gargoyle_statue']);
+
+	Color.DYE.forEach(c => {
+		let concrete = `${global.ifDyeDepot(c, 'dye_depot', 'minecraft')}:${c}_concrete`;
+		EMIEdit.push([concrete, `kubejs:${c}_concrete_stairs`]);
+		EMIEdit.push([`kubejs:${c}_concrete_stairs`, `kubejs:${c}_concrete_slab`]);
+		EMIEdit.push([`kubejs:${c}_concrete_slab`, global.getVerticalSlab(`kubejs:${c}_concrete_slab`)]);
+
+		let wool = `${global.ifDyeDepot(c, 'dye_depot', 'minecraft')}:${c}_wool`;
+		EMIEdit.push([wool, `kubejs:${c}_wool_stairs`]);
+		EMIEdit.push([`kubejs:${c}_wool_stairs`, `kubejs:${c}_wool_slab`]);
+		EMIEdit.push([`kubejs:${c}_wool_slab`, global.getVerticalSlab(`kubejs:${c}_wool_slab`)]);
+
+		createStackGroup(`adj_${c}_tiles`, `${global.toTitleCase(c)} Tiles`, [
+			`kubejs:${c}_tiles`,
+			`kubejs:${c}_tiles_stairs`,
+			`kubejs:${c}_tiles_slab`,
+			global.getVerticalSlab(`kubejs:${c}_tiles_slab`),
+			`kubejs:${c}_tiles_wall`,
+		]);
+
+		createStackGroup(`adj_${c}_stone_bricks`, `${global.toTitleCase(c)} Stone Bricks`, [
+			`kubejs:${c}_stone_bricks`,
+			`kubejs:${c}_stone_bricks_stairs`,
+			`kubejs:${c}_stone_bricks_slab`,
+			global.getVerticalSlab(`kubejs:${c}_stone_bricks_slab`),
+			`kubejs:${c}_stone_bricks_wall`,
+		]);
+	});
 
 	candles.forEach(candle => {
 		if (candle === 'minecraft:candle') {
@@ -361,23 +473,27 @@ StartupEvents.postInit(event => Utils.runAsync(() => {
 		let typeNamespace = woodTypeSplit[0]; // e.g. "minecraft" or "biomesoplenty"
 		let typeName = woodTypeSplit[1];      // e.g. "oak"
 
+		let items = [];
 		for (let i = 0; i < woodsetOrder.length; i++) {
+			if (furnitureType === 'log' && woodType != 'minecraft:oak') {
+				pushPredefined(`${typeNamespace}:${typeName}_log`);
+			}
 			let furnitureType = woodsetOrder[i];
 
 			switch (woodType) {
 				case 'minecraft:oak': {
 					switch (furnitureType) {
 						case 'quark:bookshelf':
-							pushPredefined('minecraft:bookshelf');
+							items.push('minecraft:bookshelf');
 							continue;
 						case 'quark:ladder':
-							pushPredefined('minecraft:ladder');
+							items.push('minecraft:ladder');
 							continue;
 						case 'suppsquared:item_shelf':
-							pushPredefined('supplementaries:item_shelf');
+							items.push('supplementaries:item_shelf');
 							continue;
 						case 'mctb:crafting_table':
-							pushPredefined('minecraft:crafting_table');
+							items.push('minecraft:crafting_table');
 							continue;
 					}
 					break;
@@ -385,20 +501,20 @@ StartupEvents.postInit(event => Utils.runAsync(() => {
 				case 'upgrade_aquatic:driftwood': {
 					switch (furnitureType) {
 						case 'wood':
-							pushPredefined('upgrade_aquatic:driftwood');
+							items.push('upgrade_aquatic:driftwood');
 							continue;
 						case 'stripped_X_wood':
-							pushPredefined('upgrade_aquatic:stripped_driftwood');
+							items.push('upgrade_aquatic:stripped_driftwood');
 							continue;
 					}
 				}
 				case 'minecraft:mangrove': {
 					switch (furnitureType) {
 						case 'quark:chest':
-							pushPredefined('quark:mangrove_chest');
+							items.push('quark:mangrove_chest');
 							continue;
 						case 'twilightforest:banister':
-							pushPredefined('twilightforest:vangrove_banister');
+							items.push('twilightforest:vangrove_banister');
 							continue;
 						case 'farmersdelight:cabinet':
 						case 'twilightdelight:cabinet': {
@@ -409,7 +525,7 @@ StartupEvents.postInit(event => Utils.runAsync(() => {
 				case 'twilightforest:mangrove': {
 					switch (furnitureType) {
 						case 'mctb:crafting_table':
-							pushPredefined('mctb:twilight_mangrove_crafting_table');
+							items.push('mctb:twilight_mangrove_crafting_table');
 							continue;
 						case 'suppsquared:item_shelf':
 						case 'farmersdelight:cabinet': {
@@ -417,46 +533,6 @@ StartupEvents.postInit(event => Utils.runAsync(() => {
 						}
 					}
 				}
-				// This never worked for some reason
-				// Might fix it eventually
-				/*
-				case 'ars_nouveau:archwood': {
-					switch (furnitureType) {
-						case 'log': {
-							for (let l = 0; l < archwoodLogs.length; l++) {
-								let log = archwoodLogs[l];
-								EMIEdit.push([latestAddedCache, log]);
-								latestAddedCache = log;
-							}
-							continue;
-						}
-						case 'stripped_X_log': {
-							for (let l = 0; l < archwoodLogs.length; l++) {
-								let log = archwoodLogs[l].replace(':', ':stripped_');
-								EMIEdit.push([latestAddedCache, log]);
-								latestAddedCache = log;
-							}
-							continue;
-						}
-						case 'wood': {
-							for (let l = 0; l < archwoodLogs.length; l++) {
-								let log = archwoodLogs[l].replace('log', 'wood');
-								EMIEdit.push([latestAddedCache, log]);
-								latestAddedCache = log;
-							}
-							continue;
-						}
-						case 'stripped_X_wood': {
-							for (let l = 0; l < archwoodLogs.length; l++) {
-								let log = archwoodLogs[l].replace('log', 'wood').replace(':', ':stripped_');
-								EMIEdit.push([latestAddedCache, log]);
-								latestAddedCache = log;
-							}
-							continue;
-						}
-					}
-				}
-				*/
 			}
 
 			// Replace _X_ placeholder with actual wood type (e.g. "oak")
@@ -506,18 +582,17 @@ StartupEvents.postInit(event => Utils.runAsync(() => {
 				}
 			}
 
-			if (!itemID || itemID === "minecraft:oak_log" || !Item.exists(itemID)) continue;
-
-			EMIEdit.push([latestAddedCache, itemID]);
-			latestAddedCache = itemID;
+			if (!itemID || !Item.exists(itemID) || global.isItemDisabled(itemID)) continue;
+			items.push(itemID);
 		}
+
+		createStackGroup(`${typeNamespace}_${typeName}_woodset`, `${global.toTitleCase(typeName)} Woodset`, items, null, null, 1000);
 	}
 
 	let addAfter = "mythicmetals:celestium_elytra";
 	for (let item of mcdwItems.sort()) {
 		EMIEdit.push([addAfter, item]);
 		addAfter = item;
-
 	}
 
 	verticalSlabs.forEach(vSlab => {
@@ -528,7 +603,7 @@ StartupEvents.postInit(event => Utils.runAsync(() => {
 
 		let slab = vSlab.replace('v_slab_compat:', '').replace('_vertical', '').split('/');
 		EMIEdit.push([`${slab[0]}:${slab[1]}`, vSlab]);
-	})
+	});
 
 	// Build EMI JSON
 	let edit = {
@@ -587,15 +662,18 @@ StartupEvents.postInit(event => Utils.runAsync(() => {
 	const $EnchantmentsBegone = Java.loadClass('org.violetmoon.quark.content.experimental.module.EnchantmentsBegoneModule');
 	const allEnchants = global.getAllRegistryObjects('ENCHANTMENTS');
 
-	addAfter = 'enchantinginfuser:enchanting_infuser'
+	let books = [];
 	for (let e = 0; e < allEnchants.length; e++) {
 		/** @type {Internal.Enchantment_} */
 		let enchant = allEnchants[e];
 		if ($EnchantmentsBegone.shouldBegone(enchant)) continue;
 		let book = `minecraft:enchanted_book{StoredEnchantments:[{id:"${enchant.getId()}", lvl:${enchant.getMaxLevel().toString().replace('.0', '')}s}]}`
-		edit.added.push({ stack: stack(book), after: stack(addAfter) });
-		addAfter = book;
+		if (e == 0) {
+			edit.added.push({ stack: stack(book), after: stack('enchantinginfuser:enchanting_infuser') });
+		}
+		books.push(book);
 	}
+	createStackGroup('enchanted_books', 'Enchanted Books', books);
 
 	const allPotions = global.getAllRegistryObjects('POTIONS');
 	allPotions.forEach(potion => {

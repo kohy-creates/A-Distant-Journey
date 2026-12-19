@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_ginger_tiles",
+	"type": "remi:group",
+	"name": "Ginger Tiles",
+	"contents": [
+		"kubejs:ginger_tiles",
+		"kubejs:ginger_tiles_stairs",
+		"kubejs:ginger_tiles_slab",
+		"v_slab_compat:kubejs/ginger_tiles_vertical_slab",
+		"kubejs:ginger_tiles_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

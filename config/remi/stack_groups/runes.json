@@ -1,0 +1,11 @@
+{
+	"id": "adj:runes",
+	"type": "remi:group",
+	"name": "Runes",
+	"contents": [
+		"#botania:runes"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

@@ -1,0 +1,11 @@
+{
+	"id": "adj:bolloom_balloons",
+	"type": "remi:group",
+	"name": "Bolloom Balloons",
+	"contents": [],
+	"exclusions": [],
+	"regexes": [
+		"endergetic:.*bolloom_balloon$"
+	],
+	"priority": 0
+}

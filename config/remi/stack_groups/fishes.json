@@ -1,0 +1,11 @@
+{
+	"id": "adj:fishes",
+	"type": "remi:group",
+	"name": "Fishes",
+	"contents": [
+		"#fishes"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

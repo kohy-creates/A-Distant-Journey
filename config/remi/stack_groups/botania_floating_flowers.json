@@ -1,0 +1,11 @@
+{
+	"id": "adj:botania_floating_flowers",
+	"type": "remi:group",
+	"name": "Floating Flowers",
+	"contents": [
+		"#botania:floating_flowers"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 200
+}

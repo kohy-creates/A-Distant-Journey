@@ -142,6 +142,8 @@
 	#Maximum number of blocks a single moon portal can pull in.
 	#Range: 0 ~ 2000
 	moonBlockCap = 500
+	#Linked portal gun portals keep their chunks loaded so they work at any distance within a dimension. Disable to reduce server load.
+	canPortalsChunkload = true
 
 [diamondMinecart]
 	#Master toggle for the diamond minecart's custom propulsion and rail-laying behavior.

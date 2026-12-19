@@ -1,0 +1,11 @@
+{
+	"id": "adj:dye_baskets",
+	"type": "remi:group",
+	"name": "Dye Baskets",
+	"contents": [],
+	"exclusions": [],
+	"regexes": [
+		"dye_depot:.*dye_basket"
+	],
+	"priority": 0
+}

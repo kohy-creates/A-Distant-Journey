@@ -1,0 +1,11 @@
+{
+	"id": "adj:awnings",
+	"type": "remi:group",
+	"name": "Awnings",
+	"contents": [
+		"#supplementaries:awnings"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

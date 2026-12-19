@@ -1,0 +1,11 @@
+{
+	"id": "adj:orange_corundum",
+	"type": "remi:group",
+	"name": "Orange Corundum",
+	"contents": [],
+	"exclusions": [],
+	"regexes": [
+		"quark:.*orange_corundum.*"
+	],
+	"priority": 0
+}

@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_indigo_stone_bricks",
+	"type": "remi:group",
+	"name": "Indigo Stone Bricks",
+	"contents": [
+		"kubejs:indigo_stone_bricks",
+		"kubejs:indigo_stone_bricks_stairs",
+		"kubejs:indigo_stone_bricks_slab",
+		"v_slab_compat:kubejs/indigo_stone_bricks_vertical_slab",
+		"kubejs:indigo_stone_bricks_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

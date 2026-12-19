@@ -1,0 +1,11 @@
+{
+	"id": "adj:wallpaper_rolls",
+	"type": "remi:group",
+	"name": "Wallpaper Rolls",
+	"contents": [
+		"#wallpapers:wallpaper_rolls"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

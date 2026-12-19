@@ -8,7 +8,7 @@
 		}
 	],
 	"options": {
-		"preset": "torch",
+		"preset": "campfire",
 		"color": {
 			"type": "subtle_effects:list",
 			"providers": [

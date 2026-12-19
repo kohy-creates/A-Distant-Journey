@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_olive_tiles",
+	"type": "remi:group",
+	"name": "Olive Tiles",
+	"contents": [
+		"kubejs:olive_tiles",
+		"kubejs:olive_tiles_stairs",
+		"kubejs:olive_tiles_slab",
+		"v_slab_compat:kubejs/olive_tiles_vertical_slab",
+		"kubejs:olive_tiles_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

@@ -17,10 +17,6 @@ optimizeAliEnchantScan = true
 optimizeAliEntityCache = true
 #Log how long each FastALI-accelerated phase took and what it avoided.
 logTimings = true
-#Parse each loot table once instead of twice when a loot modifier applies to it.
-#ALI parses a table once to match loot modifiers against its items, then parses it again
-#from scratch only to add the modifier's changes. FastALI applies them to the first parse. Safe.
-optimizeAliParseReuse = true
 #Remember the enchant_randomly registry scan per item, so each item is scanned once per loot
 #pass instead of once per loot table entry. Only used for items without NBT.
 #Disable if a mod's enchantments check more than the item itself.

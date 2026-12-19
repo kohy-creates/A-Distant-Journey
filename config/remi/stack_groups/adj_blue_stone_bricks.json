@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_blue_stone_bricks",
+	"type": "remi:group",
+	"name": "Blue Stone Bricks",
+	"contents": [
+		"kubejs:blue_stone_bricks",
+		"kubejs:blue_stone_bricks_stairs",
+		"kubejs:blue_stone_bricks_slab",
+		"v_slab_compat:kubejs/blue_stone_bricks_vertical_slab",
+		"kubejs:blue_stone_bricks_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

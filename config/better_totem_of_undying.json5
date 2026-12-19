@@ -13,7 +13,7 @@
 		},
 		"absorption": {
 			"enabled": true,
-			"duration": 100,
+			"duration": 200,
 			"amplifier": 1
 		}
 	},
@@ -37,8 +37,8 @@
 			"strength": 2.5
 		},
 		"cooldown": {
-			"enabled": false,
-			"cooldown": 200
+			"enabled": true,
+			"cooldown": 3600
 		},
 		"teleportOutOfVoid": {
 			"enabled": true,

@@ -1,0 +1,11 @@
+{
+	"id": "adj:dead_coral_fans",
+	"type": "remi:group",
+	"name": "Dead Coral Fans",
+	"contents": [],
+	"exclusions": [],
+	"regexes": [
+		".*:.*dead_.*coral_fan"
+	],
+	"priority": 50
+}

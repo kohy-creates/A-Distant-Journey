@@ -1,0 +1,11 @@
+{
+	"id": "adj:violet_corundum",
+	"type": "remi:group",
+	"name": "Violet Corundum",
+	"contents": [],
+	"exclusions": [],
+	"regexes": [
+		"quark:.*violet_corundum.*"
+	],
+	"priority": 0
+}

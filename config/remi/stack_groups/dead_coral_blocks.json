@@ -1,0 +1,11 @@
+{
+	"id": "adj:dead_coral_blocks",
+	"type": "remi:group",
+	"name": "Dead Coral Blocks",
+	"contents": [],
+	"exclusions": [],
+	"regexes": [
+		".*:.*dead_.*coral_block"
+	],
+	"priority": 100
+}

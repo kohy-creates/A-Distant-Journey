@@ -1,0 +1,11 @@
+{
+	"id": "adj:cushions",
+	"type": "remi:group",
+	"name": "Cushions",
+	"contents": [],
+	"exclusions": [],
+	"regexes": [
+		"cushionbackport:.*"
+	],
+	"priority": 0
+}

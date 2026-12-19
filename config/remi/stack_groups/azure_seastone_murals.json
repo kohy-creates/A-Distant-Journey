@@ -1,0 +1,11 @@
+{
+	"id": "adj:azure_seastone_murals",
+	"type": "remi:group",
+	"name": "Azure Seastone Murals",
+	"contents": [],
+	"exclusions": [],
+	"regexes": [
+		"cataclysm:azure_seastone_mural.*"
+	],
+	"priority": 0
+}

@@ -1,0 +1,11 @@
+{
+	"id": "adj:crystal_lamps",
+	"type": "remi:group",
+	"name": "Crystal Lamps",
+	"contents": [
+		"#quark:crystal_lamps"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

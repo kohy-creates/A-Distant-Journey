@@ -1,0 +1,33 @@
+{
+	"id": "adj:botania_livingwood_woodset",
+	"type": "remi:group",
+	"name": "Livingwood Woodset",
+	"contents": [
+		"botania:livingwood_log",
+		"everycomp:q/botania/livingwood_post",
+		"everycomp:q/botania/stripped_livingwood_post",
+		"botania:livingwood_planks",
+		"everycomp:mctb/botania/livingwood_crafting_table",
+		"everycomp:q/botania/livingwood_bookshelf",
+		"everycomp:af/botania/livingwood_bench",
+		"everycomp:af/botania/livingwood_chair",
+		"everycomp:af/botania/livingwood_table",
+		"everycomp:af/botania/livingwood_drawer",
+		"everycomp:q/botania/livingwood_chest",
+		"botania:livingwood_stairs",
+		"botania:livingwood_slab",
+		"botania:livingwood_planks_slab",
+		"v_slab_compat:botania/livingwood_vertical_slab",
+		"suppsquared:botania/item_shelf_livingwood",
+		"everycomp:af/botania/livingwood_shelf",
+		"botania:livingwood_fence",
+		"botania:livingwood_fence_gate",
+		"everycomp:q/botania/livingwood_ladder",
+		"supplementaries:botania/sign_post_livingwood",
+		"everycomp:af/botania/livingwood_shutter",
+		"everycomp:af/botania/livingwood_flower_box"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 1000
+}

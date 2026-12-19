@@ -1,0 +1,11 @@
+{
+	"id": "adj:decorated_pots",
+	"type": "remi:group",
+	"name": "Decorated Pots",
+	"contents": [],
+	"exclusions": [],
+	"regexes": [
+		".*decorated_pot$"
+	],
+	"priority": 0
+}

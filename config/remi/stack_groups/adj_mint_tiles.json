@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_mint_tiles",
+	"type": "remi:group",
+	"name": "Mint Tiles",
+	"contents": [
+		"kubejs:mint_tiles",
+		"kubejs:mint_tiles_stairs",
+		"kubejs:mint_tiles_slab",
+		"v_slab_compat:kubejs/mint_tiles_vertical_slab",
+		"kubejs:mint_tiles_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

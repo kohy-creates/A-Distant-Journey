@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_lime_tiles",
+	"type": "remi:group",
+	"name": "Lime Tiles",
+	"contents": [
+		"kubejs:lime_tiles",
+		"kubejs:lime_tiles_stairs",
+		"kubejs:lime_tiles_slab",
+		"v_slab_compat:kubejs/lime_tiles_vertical_slab",
+		"kubejs:lime_tiles_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

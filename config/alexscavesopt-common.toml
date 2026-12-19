@@ -1,0 +1,62 @@
+
+#World generation
+[worldgen]
+	#Skip Alex's Caves surface rules for blocks that cannot be inside a cave biome. Result unchanged.
+	#跳过不可能处在洞穴群系里的方块的 Alex's Caves 地表规则。结果不变。
+	surfaceRuleSkip = true
+	#Skip fuzzy sampling when all 8 candidate cells have the same biome. Works independently of surfaceRuleSkip.
+	#周围 8 个候选格的群系相同时跳过模糊采样。可独立于 surfaceRuleSkip 使用。
+	uniformBiomeLookup = true
+	#Cache repeated simplex noise samples used by cave structures. Result unchanged.
+	#缓存洞穴结构重复采样的噪声。结果不变。
+	noiseCache = true
+	#Compile multi-layer Y-band surface rules (e.g. Candy Cavity and Primordial Caves bands) into an O(1) Y lookup. Result unchanged.
+	#将多层 Y 条带地表规则（糖果洞穴 20 层、原始洞穴 15 层）合并为 O(1) 高度查表。结果不变。
+	fastBandSurfaceRule = true
+	#Optimize Alex's Caves large cave carving (fix repeated biome replacement, hoist 2D noise, short-circuit out-of-bounds 3D noise, read local chunk directly). Result unchanged.
+	#优化六大洞穴结构雕刻（修复重复群系覆写、2D 噪声外提、外围格 3D 噪声数学短路、本区块直读）。结果不变。
+	fastCaveCarving = true
+	#Optimize biome checks during structure placement (early exit, Voronoi pruning, check biome before terrain height). Result unchanged.
+	#优化洞穴相关结构的选址群系检查（早停、Voronoi 剪枝、先校验群系再算地形高度）。结果不变。
+	fastStructurePlacement = true
+
+#Entities
+[entities]
+	#Magnet lookups only scan the chunk sections within range instead of whole chunk columns. Result unchanged.
+	#磁力实体找磁铁时只扫描范围内的区段，不再扫描整列区块。结果不变。
+	magnetPoiQuery = true
+	#Skip the moving-block collision lookup on every entity move while no moving block entity exists in the level. Result unchanged.
+	#世界里没有移动方块实体时，实体移动不再额外查找它们。结果不变。
+	movingBlockCollisionSkip = true
+	#Limit repeated path requests for the same target by Trilocaris, Radgill, Vesper and Notor. New targets take effect immediately.
+	#三叶虫、辐射鳃鱼、Vesper 和 Notor 对同一目标的重复寻路限制为每 N 刻一次。切换目标时立即寻路。
+	pathfindingThrottle = true
+	#N for pathfindingThrottle (vanilla melee mobs repath every 4-11 ticks).
+	#pathfindingThrottle 的 N（原版近战怪物每 4~11 tick 重新寻路一次）。
+	#Range: 1 ~ 40
+	pathfindingThrottleTicks = 5
+	#Reduce the original light search range of 32 for Gloomoths. Applies on the next search. Distant lights may be ignored.
+	#缩小 Gloomoth 找光源的范围（原值 32）。下次搜索时生效，远处的光源可能找不到。
+	gloomothLightSearch = true
+	#Search range when gloomothLightSearch is enabled.
+	#gloomothLightSearch 开启时的搜索范围。
+	#Range: 4 ~ 32
+	gloomothLightSearchRange = 16
+	#Reduce the original light search range of 32 for Underzealots. Applies on the next search. Distant lights may be ignored.
+	#缩小地底狂信者寻找要破坏的光源的范围（原值 32）。下次搜索时生效，远处的光源可能不会被破坏。
+	underzealotLightSearch = true
+	#Search range when underzealotLightSearch is enabled.
+	#underzealotLightSearch 开启时的搜索范围。
+	#Range: 4 ~ 32
+	underzealotLightSearchRange = 16
+
+#Blocks
+[blocks]
+	#Reduce full searches within 128 blocks. Loaded critical furnaces still trigger the original 20-tick check.
+	#减少核警报器在 128 格内的全范围搜索。附近已加载的熔炉进入临界后，仍按原来的 20 刻周期检查。
+	sirenSearchThrottle = true
+	#Full search interval in ticks, rounded down to a multiple of 20.
+	#全范围搜索间隔，向下取整为 20 刻的倍数。
+	#Range: 20 ~ 1200
+	sirenSearchInterval = 100
+

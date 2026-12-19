@@ -1,0 +1,11 @@
+{
+	"id": "adj:network_cables",
+	"type": "remi:group",
+	"name": "Network Cables",
+	"contents": [
+		"#morered:network_cables"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_pink_stone_bricks",
+	"type": "remi:group",
+	"name": "Pink Stone Bricks",
+	"contents": [
+		"kubejs:pink_stone_bricks",
+		"kubejs:pink_stone_bricks_stairs",
+		"kubejs:pink_stone_bricks_slab",
+		"v_slab_compat:kubejs/pink_stone_bricks_vertical_slab",
+		"kubejs:pink_stone_bricks_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

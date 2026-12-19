@@ -138,6 +138,7 @@ stray_special_attack_cooldown=120
 striders_can_be_ridden_temporarily_when_fed=true
 tamed_mobs_regen_amount=1
 tamed_mobs_regen_cooldown=100
+throwable_ink_sacs=true
 throwable_fire_charges=false
 turtle_helmet_are_hard_hats=true
 undead_horses_burn_in_day=false

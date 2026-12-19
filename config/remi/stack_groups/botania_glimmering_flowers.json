@@ -1,0 +1,11 @@
+{
+	"id": "adj:botania_glimmering_flowers",
+	"type": "remi:group",
+	"name": "Glimmering Flowers",
+	"contents": [],
+	"exclusions": [],
+	"regexes": [
+		"botania:.*shiny_flower$"
+	],
+	"priority": 150
+}

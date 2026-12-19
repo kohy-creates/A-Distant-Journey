@@ -1,0 +1,11 @@
+{
+	"id": "adj:indigo_corundum",
+	"type": "remi:group",
+	"name": "Indigo Corundum",
+	"contents": [],
+	"exclusions": [],
+	"regexes": [
+		"quark:.*indigo_corundum.*"
+	],
+	"priority": 0
+}

@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_coral_stone_bricks",
+	"type": "remi:group",
+	"name": "Coral Stone Bricks",
+	"contents": [
+		"kubejs:coral_stone_bricks",
+		"kubejs:coral_stone_bricks_stairs",
+		"kubejs:coral_stone_bricks_slab",
+		"v_slab_compat:kubejs/coral_stone_bricks_vertical_slab",
+		"kubejs:coral_stone_bricks_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

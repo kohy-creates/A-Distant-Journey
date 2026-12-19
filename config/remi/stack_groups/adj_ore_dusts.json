@@ -1,0 +1,11 @@
+{
+	"id": "adj:adj_ore_dusts",
+	"type": "remi:group",
+	"name": "Ore Dusts",
+	"contents": [
+		"#adj:ore_dusts"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

@@ -54,4 +54,8 @@ powered_rail_recipe_yield = 6
 #How many directed powered rails the recipe crafts.
 #Range: 1 ~ 64
 directed_powered_rail_recipe_yield = 6
+#Maximum speed for powered detector rails.
+#Allowed range: 0.01 - 1.6
+#Range: 0.01 ~ 1.6
+powered_detector_rail_speed = 0.4
 

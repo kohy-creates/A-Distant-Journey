@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_beige_stone_bricks",
+	"type": "remi:group",
+	"name": "Beige Stone Bricks",
+	"contents": [
+		"kubejs:beige_stone_bricks",
+		"kubejs:beige_stone_bricks_stairs",
+		"kubejs:beige_stone_bricks_slab",
+		"v_slab_compat:kubejs/beige_stone_bricks_vertical_slab",
+		"kubejs:beige_stone_bricks_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

@@ -1,0 +1,8 @@
+{
+	// Don't change this! Version used to track needed updates.
+	"version": 0,
+	// Entity type IDs to skip lazy loading (force eager creation). Format: namespace:path, e.g. minecraft:zombie
+	"excludedEntityTypes": [],
+	// Block entity type IDs to skip lazy loading. Format: namespace:path, e.g. minecraft:chest
+	"excludedBlockEntityTypes": []
+}

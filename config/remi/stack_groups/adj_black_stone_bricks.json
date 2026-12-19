@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_black_stone_bricks",
+	"type": "remi:group",
+	"name": "Black Stone Bricks",
+	"contents": [
+		"kubejs:black_stone_bricks",
+		"kubejs:black_stone_bricks_stairs",
+		"kubejs:black_stone_bricks_slab",
+		"v_slab_compat:kubejs/black_stone_bricks_vertical_slab",
+		"kubejs:black_stone_bricks_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

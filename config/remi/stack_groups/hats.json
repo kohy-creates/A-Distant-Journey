@@ -1,0 +1,11 @@
+{
+	"id": "adj:hats",
+	"type": "remi:group",
+	"name": "Hats",
+	"contents": [
+		"#etcetera:hats"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

@@ -1,0 +1,11 @@
+{
+	"id": "adj:ghast_harnesses",
+	"type": "remi:group",
+	"name": "Ghast Harnesses",
+	"contents": [],
+	"exclusions": [],
+	"regexes": [
+		"dried_ghsat:.*harness"
+	],
+	"priority": 0
+}

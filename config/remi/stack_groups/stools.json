@@ -1,0 +1,11 @@
+{
+	"id": "adj:stools",
+	"type": "remi:group",
+	"name": "Stools",
+	"contents": [
+		"#another_furniture:stools"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

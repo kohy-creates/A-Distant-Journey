@@ -1,0 +1,11 @@
+{
+	"id": "adj:cave_paintings",
+	"type": "remi:group",
+	"name": "Cave Paintings",
+	"contents": [
+		"#alexscaves:cave_paintings"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

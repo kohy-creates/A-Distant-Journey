@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_amber_stone_bricks",
+	"type": "remi:group",
+	"name": "Amber Stone Bricks",
+	"contents": [
+		"kubejs:amber_stone_bricks",
+		"kubejs:amber_stone_bricks_stairs",
+		"kubejs:amber_stone_bricks_slab",
+		"v_slab_compat:kubejs/amber_stone_bricks_vertical_slab",
+		"kubejs:amber_stone_bricks_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

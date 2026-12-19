@@ -1,0 +1,11 @@
+{
+	"id": "adj:truffalo_tufts",
+	"type": "remi:group",
+	"name": "Truffalo Tufts",
+	"contents": [
+		"#antarchy:"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

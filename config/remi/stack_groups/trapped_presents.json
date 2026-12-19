@@ -1,0 +1,11 @@
+{
+	"id": "adj:trapped_presents",
+	"type": "remi:group",
+	"name": "Trapped Presents",
+	"contents": [
+		"#supplementaries:trapped_presents"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

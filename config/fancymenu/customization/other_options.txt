@@ -3,13 +3,14 @@ type = fancymenu_layout
 layout-meta {
   identifier = other_options
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1791118011596
+  last_edited_time = 1797634428821
   is_enabled = true
+  widget_identifier_revision = 2
   randommode = false
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  [loading_requirement_container_meta:c317129e-aae5-472e-84c7-c1a46502df42-1791117979450] = [groups:][instances:]
+  [loading_requirement_container_meta:fdc76bbd-bad4-437d-9362-3f8c540637ff-1797634418812] = [groups:][instances:]
 }
 
 menu_background {
@@ -132,6 +133,7 @@ decoration_overlay {
   overlay_type = browser
   instance_identifier = 04e178c0-540c-425f-b80b-f5de06551e0e-1779478329415
   show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
   url = https://docs.fancymenu.net
   consume_mouse_clicks = true
   consume_mouse_scrolls = true
@@ -149,6 +151,7 @@ decoration_overlay {
   overlay_type = glsl
   instance_identifier = faef775f-15b5-4fe0-9a54-0260bd6b05a0-1779478329415
   show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
   inline_shader_source = 
   buffer_a_inline_source = 
   buffer_b_inline_source = 
@@ -186,9 +189,33 @@ decoration_overlay {
 }
 
 decoration_overlay {
+  overlay_type = shooting_stars
+  instance_identifier = b489d3d2-f0a4-44c3-ac3e-18a666aeb750-1797633151004
+  show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+}
+
+decoration_overlay {
+  overlay_type = aurora
+  instance_identifier = 5e4e366f-7c15-4b19-839a-188d89662f73-1797633151004
+  show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+  edge_color = #58F2A2
+  tip_color = #AA52BC
+}
+
+decoration_overlay {
+  overlay_type = clouds
+  instance_identifier = 16484dbf-affa-45d0-ad96-4b266fa75718-1797633151004
+  show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+}
+
+decoration_overlay {
   overlay_type = buddy
   instance_identifier = f8271ede-64a0-441e-b151-d8a798c730e1-1779478329415
   show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
   buddy_hunger_decay_per_tick = 0.005
   buddy_happiness_decay_per_tick = 0.003
   buddy_fun_decay_per_tick = 0.002
@@ -219,42 +246,79 @@ decoration_overlay {
   overlay_type = string_lights
   instance_identifier = 09feadbe-8f9b-4b6b-96bd-395abce11c80-1779478329415
   show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+  look = simple
+  string_lights_pine_garland = false
+  string_lights_program = on
   string_lights_scale = 1.0
   string_lights_wind_strength = 1.0
   string_lights_flicker_speed = 1.0
   string_lights_left_center_to_top_center = true
-  string_lights_right_center_to_top_center = true
-  string_lights_bottom_left_to_top_center = false
-  string_lights_bottom_right_to_top_center = false
-  string_lights_top_left_to_top_right = true
-  string_lights_bottom_left_to_bottom_right = false
-  string_lights_loose_left_top = false
-  string_lights_loose_right_top = false
   string_lights_left_center_to_top_center_christmas_mode = false
-  string_lights_right_center_to_top_center_christmas_mode = false
-  string_lights_bottom_left_to_top_center_christmas_mode = false
-  string_lights_bottom_right_to_top_center_christmas_mode = false
-  string_lights_top_left_to_top_right_christmas_mode = false
-  string_lights_bottom_left_to_bottom_right_christmas_mode = false
-  string_lights_loose_left_top_christmas_mode = false
-  string_lights_loose_right_top_christmas_mode = false
   string_lights_left_center_to_top_center_color_hex = #FFD27A
+  string_lights_left_center_to_top_center_light_count = 0
+  string_lights_left_center_to_top_center_string_color_hex = #2B2B2BD2
+  string_lights_left_center_to_top_center_light_sizes = 
+  string_lights_left_center_to_top_center_light_colors = 
+  string_lights_right_center_to_top_center = true
+  string_lights_right_center_to_top_center_christmas_mode = false
   string_lights_right_center_to_top_center_color_hex = #FFD27A
+  string_lights_right_center_to_top_center_light_count = 0
+  string_lights_right_center_to_top_center_string_color_hex = #2B2B2BD2
+  string_lights_right_center_to_top_center_light_sizes = 
+  string_lights_right_center_to_top_center_light_colors = 
+  string_lights_bottom_left_to_top_center = false
+  string_lights_bottom_left_to_top_center_christmas_mode = false
   string_lights_bottom_left_to_top_center_color_hex = #FFD27A
+  string_lights_bottom_left_to_top_center_light_count = 0
+  string_lights_bottom_left_to_top_center_string_color_hex = #2B2B2BD2
+  string_lights_bottom_left_to_top_center_light_sizes = 
+  string_lights_bottom_left_to_top_center_light_colors = 
+  string_lights_bottom_right_to_top_center = false
+  string_lights_bottom_right_to_top_center_christmas_mode = false
   string_lights_bottom_right_to_top_center_color_hex = #FFD27A
+  string_lights_bottom_right_to_top_center_light_count = 0
+  string_lights_bottom_right_to_top_center_string_color_hex = #2B2B2BD2
+  string_lights_bottom_right_to_top_center_light_sizes = 
+  string_lights_bottom_right_to_top_center_light_colors = 
+  string_lights_top_left_to_top_right = true
+  string_lights_top_left_to_top_right_christmas_mode = false
   string_lights_top_left_to_top_right_color_hex = #FFD27A
+  string_lights_top_left_to_top_right_light_count = 0
+  string_lights_top_left_to_top_right_string_color_hex = #2B2B2BD2
+  string_lights_top_left_to_top_right_light_sizes = 
+  string_lights_top_left_to_top_right_light_colors = 
+  string_lights_bottom_left_to_bottom_right = false
+  string_lights_bottom_left_to_bottom_right_christmas_mode = false
   string_lights_bottom_left_to_bottom_right_color_hex = #FFD27A
+  string_lights_bottom_left_to_bottom_right_light_count = 0
+  string_lights_bottom_left_to_bottom_right_string_color_hex = #2B2B2BD2
+  string_lights_bottom_left_to_bottom_right_light_sizes = 
+  string_lights_bottom_left_to_bottom_right_light_colors = 
+  string_lights_loose_left_top = false
+  string_lights_loose_left_top_christmas_mode = false
   string_lights_loose_left_top_color_hex = #FFD27A
+  string_lights_loose_left_top_light_count = 0
+  string_lights_loose_left_top_string_color_hex = #2B2B2BD2
+  string_lights_loose_left_top_light_sizes = 
+  string_lights_loose_left_top_light_colors = 
+  string_lights_loose_right_top = false
+  string_lights_loose_right_top_christmas_mode = false
   string_lights_loose_right_top_color_hex = #FFD27A
+  string_lights_loose_right_top_light_count = 0
+  string_lights_loose_right_top_string_color_hex = #2B2B2BD2
+  string_lights_loose_right_top_light_sizes = 
+  string_lights_loose_right_top_light_colors = 
 }
 
 decoration_overlay {
   overlay_type = fireworks
   instance_identifier = 3d888847-7361-4353-8d07-11ecbe798a8b-1779478329415
   show_decoration_overlay = false
-  fireworks_scale = 1.0
+  decoration_overlay_layers = background_and_foreground
+  amount = 100
+  size = 1
   fireworks_explosion_size = 1.0
-  fireworks_amount = 1.0
   fireworks_show_rockets = true
 }
 
@@ -262,8 +326,9 @@ decoration_overlay {
   overlay_type = snowfall
   instance_identifier = cb326027-7b55-4489-aad5-d7f45e07d0a2-1779478329415
   show_decoration_overlay = false
-  snow_intensity = 1.0
-  snow_scale = 1.0
+  decoration_overlay_layers = background_and_foreground
+  amount = 100
+  size = 1
   snow_speed = 1.0
   snow_accumulation = true
   snow_color_hex = #FFFFFF
@@ -273,8 +338,9 @@ decoration_overlay {
   overlay_type = rainfall
   instance_identifier = 8c4db907-a33b-4da9-b4c0-91d5ffeafced-1779478329415
   show_decoration_overlay = false
-  rain_intensity = 1.0
-  rain_scale = 1.0
+  decoration_overlay_layers = background_and_foreground
+  amount = 100
+  size = 1
   rain_thunder_brightness = 1.0
   rain_puddles = true
   rain_drips = true
@@ -286,6 +352,9 @@ decoration_overlay {
   overlay_type = fireflies
   instance_identifier = a4d34018-999d-4166-9913-8b7a7a3ed14d-1779478329415
   show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+  look = simple
+  firefly_unlit_bodies = false
   firefly_group_density = 1.0
   firefly_group_amount = 1.0
   firefly_group_size = 1.0
@@ -296,9 +365,55 @@ decoration_overlay {
 }
 
 decoration_overlay {
+  overlay_type = sky_lanterns
+  instance_identifier = 205b7b25-5cec-43e3-a5c8-4543a84290bb-1797633151004
+  show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+  amount = 100
+  size = 1
+}
+
+decoration_overlay {
+  overlay_type = butterflies
+  instance_identifier = 19a18f71-7945-466f-b841-2a5486ed5404-1797633151004
+  show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+  amount = 100
+  size = 1
+}
+
+decoration_overlay {
+  overlay_type = birds
+  instance_identifier = 1157af71-d4ad-4dc3-95bc-7c7ef0ceb2c9-1797633151004
+  show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+  amount = 100
+  size = 1
+}
+
+decoration_overlay {
+  overlay_type = bats
+  instance_identifier = 15ea684e-51f6-4965-a61c-04349025b73f-1797633151004
+  show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+  amount = 100
+  size = 1
+}
+
+decoration_overlay {
+  overlay_type = bubbles
+  instance_identifier = 3c271177-7aae-488e-949f-2b6ec029d806-1797633151004
+  show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+}
+
+decoration_overlay {
   overlay_type = leaves
   instance_identifier = 499d1ec9-04f2-4477-a653-fc4ba113f9d2-1779478329415
   show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+  look = detailed
+  leaves_colors = autumn_mix
   leaves_density = 1.0
   leaves_wind_intensity = 1.0
   leaves_wind_blows = true
@@ -309,17 +424,103 @@ decoration_overlay {
 }
 
 decoration_overlay {
+  overlay_type = cherry_blossoms
+  instance_identifier = 1dd3a59c-c177-477c-9738-5ea69022371a-1797633151004
+  show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+  look = detailed
+  cherry_blossoms_left_branch = true
+  cherry_blossoms_right_branch = true
+  amount = 100
+}
+
+decoration_overlay {
   overlay_type = confetti
   instance_identifier = 9fd4e48d-d108-4234-8121-ad4b212d7b85-1779478329415
   show_decoration_overlay = false
-  confetti_scale = 1.0
+  decoration_overlay_layers = background_and_foreground
+  amount = 100
+  size = 1
+  confetti_poppers = true
+  confetti_click_bursts = true
   confetti_fall_speed = 1.0
-  confetti_burst_density = 1.0
-  confetti_burst_amount = 1.0
   confetti_particle_cap = 500
   confetti_color_mix_mode = true
-  confetti_mouse_click_mode = false
   confetti_color_hex = #FFFFFF
+}
+
+decoration_overlay {
+  overlay_type = embers
+  instance_identifier = 8b1369c2-5020-4645-bc13-66dcd1a0072f-1797633151004
+  show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+  ash_on_floor = true
+  ash_on_elements = true
+}
+
+decoration_overlay {
+  overlay_type = fog
+  instance_identifier = 200decb2-f10d-4f84-9075-1309406cbb43-1797633151004
+  show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+  clear_around_pointer = true
+}
+
+decoration_overlay {
+  overlay_type = sunbeams
+  instance_identifier = aecffa4c-a50c-4715-ac60-981d55583482-1797633151004
+  show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+  sun_side = top
+  sun_angle = -50
+  sun_color = #FFE9A6
+  sun_intensity = 100
+  sun_glow = true
+  dust = true
+  hit_elements = true
+}
+
+decoration_overlay {
+  overlay_type = overgrowth
+  instance_identifier = ebb40c41-04d0-4445-9329-1cb460f78b65-1797633151004
+  show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+  grass = true
+  left_vines = true
+  right_vines = true
+  on_elements = true
+  flowers_on_vines = true
+  flowers_on_elements = true
+  flowers_in_grass = true
+  flower_amount = 25
+}
+
+decoration_overlay {
+  overlay_type = cobwebs
+  instance_identifier = b5a8a932-dfb2-41f0-b764-c159819b7888-1797633151004
+  show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+  left_web = true
+  right_web = true
+  spiders = true
+  closed_front = false
+}
+
+decoration_overlay {
+  overlay_type = frost
+  instance_identifier = 48af225f-402b-4936-bd79-365913b7f12d-1797633151004
+  show_decoration_overlay = false
+  decoration_overlay_layers = background_and_foreground
+  screen_edges = true
+  corners = true
+  on_elements = true
+}
+
+screen_audio_settings {
+  open_audio_volume = 1.0
+  open_audio_sound_channel = master
+  close_audio_volume = 1.0
+  close_audio_sound_channel = master
 }
 
 customization {
@@ -413,12 +614,19 @@ element {
   advanced_vertical_tilt_degrees = 0.0
   horizontal_tilt_degrees = 0.0
   advanced_horizontal_tilt_degrees = 0.0
+  click_sound_volume = 1.0
+  click_sound_channel = master
+  hover_sound_volume = 1.0
+  hover_sound_channel = master
   label_scale = 1.0
+  label_alignment = centered
   label_shadow = true
   nine_slice_border_x = 5
   nine_slice_border_y = 5
   nine_slice_slider_handle_border_x = 5
   nine_slice_slider_handle_border_y = 5
+  unhover_sound_volume = 1.0
+  unhover_sound_channel = master
 }
 
 element {
@@ -433,9 +641,9 @@ element {
   navigatable = true
   widget_active_state_requirement_container_identifier = a07f66c2-87bb-492f-b084-637ec44d5395-1748035557701
   [loading_requirement_container_meta:a07f66c2-87bb-492f-b084-637ec44d5395-1748035557701] = [groups:group_1748088971984;][instances:]
-  [loading_requirement_group:group_1748088971984] = [group_mode:or]
-  [loading_requirement:fancymenu_loading_requirement_is_multiplayer][requirement_mode:if][group:group_1748088971984][req_id:87a052c5-0961-4183-a53a-5081c3785c4a-1748088976633] = 
-  [loading_requirement:fancymenu_loading_requirement_is_world_loaded][requirement_mode:if_not][group:group_1748088971984][req_id:62c4cfec-14a3-4f7d-9daf-1ff9c7e88d04-1748088994383] = 
+  [loading_requirement_group:group_1748088971984][container:a07f66c2-87bb-492f-b084-637ec44d5395-1748035557701] = [group_mode:or]
+  [loading_requirement:fancymenu_loading_requirement_is_multiplayer][requirement_mode:if][group:group_1748088971984][container:a07f66c2-87bb-492f-b084-637ec44d5395-1748035557701][req_id:87a052c5-0961-4183-a53a-5081c3785c4a-1748088976633] = 
+  [loading_requirement:fancymenu_loading_requirement_is_world_loaded][requirement_mode:if_not][group:group_1748088971984][container:a07f66c2-87bb-492f-b084-637ec44d5395-1748035557701][req_id:62c4cfec-14a3-4f7d-9daf-1ff9c7e88d04-1748088994383] = 
   is_template = false
   template_apply_width = false
   template_apply_height = false
@@ -495,12 +703,19 @@ element {
   advanced_vertical_tilt_degrees = 0.0
   horizontal_tilt_degrees = 0.0
   advanced_horizontal_tilt_degrees = 0.0
+  click_sound_volume = 1.0
+  click_sound_channel = master
+  hover_sound_volume = 1.0
+  hover_sound_channel = master
   label_scale = 1.0
+  label_alignment = centered
   label_shadow = true
   nine_slice_border_x = 5
   nine_slice_border_y = 5
   nine_slice_slider_handle_border_x = 5
   nine_slice_slider_handle_border_y = 5
+  unhover_sound_volume = 1.0
+  unhover_sound_channel = master
 }
 
 element {
@@ -574,12 +789,19 @@ element {
   advanced_vertical_tilt_degrees = 0.0
   horizontal_tilt_degrees = 0.0
   advanced_horizontal_tilt_degrees = 0.0
+  click_sound_volume = 1.0
+  click_sound_channel = master
+  hover_sound_volume = 1.0
+  hover_sound_channel = master
   label_scale = 1.0
+  label_alignment = centered
   label_shadow = true
   nine_slice_border_x = 5
   nine_slice_border_y = 5
   nine_slice_slider_handle_border_x = 5
   nine_slice_slider_handle_border_y = 5
+  unhover_sound_volume = 1.0
+  unhover_sound_channel = master
 }
 
 element {
@@ -613,7 +835,7 @@ element {
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
   auto_sizing_base_screen_height = 1200
-  auto_sizing_base_gui_scale = 0.0
+  auto_sizing_base_gui_scale = 3.0
   sticky_anchor = false
   anchor_point = mid-centered
   x = 6
@@ -653,12 +875,19 @@ element {
   advanced_vertical_tilt_degrees = 0.0
   horizontal_tilt_degrees = 0.0
   advanced_horizontal_tilt_degrees = 0.0
+  click_sound_volume = 1.0
+  click_sound_channel = master
+  hover_sound_volume = 1.0
+  hover_sound_channel = master
   label_scale = 1.0
+  label_alignment = centered
   label_shadow = true
   nine_slice_border_x = 5
   nine_slice_border_y = 5
   nine_slice_slider_handle_border_x = 5
   nine_slice_slider_handle_border_y = 5
+  unhover_sound_volume = 1.0
+  unhover_sound_channel = master
 }
 
 element {
@@ -732,12 +961,19 @@ element {
   advanced_vertical_tilt_degrees = 0.0
   horizontal_tilt_degrees = 0.0
   advanced_horizontal_tilt_degrees = 0.0
+  click_sound_volume = 1.0
+  click_sound_channel = master
+  hover_sound_volume = 1.0
+  hover_sound_channel = master
   label_scale = 1.0
+  label_alignment = centered
   label_shadow = true
   nine_slice_border_x = 5
   nine_slice_border_y = 5
   nine_slice_slider_handle_border_x = 5
   nine_slice_slider_handle_border_y = 5
+  unhover_sound_volume = 1.0
+  unhover_sound_channel = master
 }
 
 element {
@@ -819,12 +1055,19 @@ element {
   advanced_vertical_tilt_degrees = 0.0
   horizontal_tilt_degrees = 0.0
   advanced_horizontal_tilt_degrees = 0.0
+  click_sound_volume = 1.0
+  click_sound_channel = master
+  hover_sound_volume = 1.0
+  hover_sound_channel = master
   label_scale = 1.0
+  label_alignment = centered
   label_shadow = true
   nine_slice_border_x = 5
   nine_slice_border_y = 5
   nine_slice_slider_handle_border_x = 5
   nine_slice_slider_handle_border_y = 5
+  unhover_sound_volume = 1.0
+  unhover_sound_channel = master
 }
 
 element {
@@ -866,7 +1109,7 @@ element {
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
   auto_sizing_base_screen_height = 1200
-  auto_sizing_base_gui_scale = 0.0
+  auto_sizing_base_gui_scale = 3.0
   sticky_anchor = false
   anchor_point = mid-centered
   x = -206
@@ -906,12 +1149,19 @@ element {
   advanced_vertical_tilt_degrees = 0.0
   horizontal_tilt_degrees = 0.0
   advanced_horizontal_tilt_degrees = 0.0
+  click_sound_volume = 1.0
+  click_sound_channel = master
+  hover_sound_volume = 1.0
+  hover_sound_channel = master
   label_scale = 1.0
+  label_alignment = centered
   label_shadow = true
   nine_slice_border_x = 5
   nine_slice_border_y = 5
   nine_slice_slider_handle_border_x = 5
   nine_slice_slider_handle_border_y = 5
+  unhover_sound_volume = 1.0
+  unhover_sound_channel = master
 }
 
 element {
@@ -919,24 +1169,8 @@ element {
   mouse_following = true
   source = Only available on Multiplayer or on hosted worlds
   source_mode = direct
-  shadow = true
-  base_color = #FFFFFFFF
   auto_line_wrapping = true
   remove_html_breaks = true
-  code_block_single_color = #737373FF
-  code_block_multi_color = #565656FF
-  headline_line_color = #A9A9A9FF
-  separation_line_color = #A9A9A9FF
-  hyperlink_color = #0771FCFF
-  click_event_color = #0771FCFF
-  hover_event_color = #0771FCFF
-  quote_color = #818181FF
-  quote_indent = 8.0
-  quote_italic = false
-  bullet_list_dot_color = #A9A9A9FF
-  bullet_list_indent = 8.0
-  bullet_list_spacing = 3.0
-  parse_markdown = true
   element_type = tooltip
   instance_identifier = d7cb5f57-b6ff-415d-a22e-5977c503b4f1-1767310133803
   appearance_delay = no_delay
@@ -993,39 +1227,230 @@ element {
   nine_slice_border_bottom = 5
   nine_slice_border_left = 5
   scale = 1.0
-  text_border = 0
-  line_spacing = 2
+  parse_markdown = true
+  markdown_look = classic
+  markdown_extended_list_markers = false
+  markdown_numbered_lists = false
+  markdown_callouts = false
+  markdown_style_text_color = #FFFFFFFF
+  markdown_style_block_edge_inset = 1.0
+  markdown_style_trim_glyph_spacing = false
+  markdown_style_smooth_corners = false
+  markdown_style_text_shadow = true
+  markdown_style_padding = 2.0
+  markdown_style_bold_text_color = 
+  markdown_style_line_spacing = 2.0
+  markdown_style_blank_line_mode = empty_line
+  markdown_style_collapse_blank_lines = false
+  markdown_style_block_gap_mode = add
+  markdown_style_paragraph_space_above = 0.0
+  markdown_style_paragraph_space_below = 0.0
+  markdown_style_scale_sizes_with_text = false
+  markdown_style_snap_text_scale = false
+  markdown_style_snap_positions = false
+  markdown_style_snap_strikethrough = false
+  markdown_style_full_line_height = false
+  markdown_style_headline_1_scale = 2.0
+  markdown_style_headline_1_color = 
+  markdown_style_headline_1_bold = false
+  markdown_style_headline_1_decoration = underline
+  markdown_style_headline_1_decoration_offset = 1.0
+  markdown_style_headline_1_decoration_thickness = 0.5
+  markdown_style_headline_1_line_padding = 8.0
+  markdown_style_headline_1_space_above = 0.0
+  markdown_style_headline_1_space_below = 0.0
+  markdown_style_headline_1_decoration_color = #A9A9A9FF
+  markdown_style_headline_2_scale = 1.6
+  markdown_style_headline_2_color = 
+  markdown_style_headline_2_bold = false
+  markdown_style_headline_2_decoration = underline
+  markdown_style_headline_2_decoration_offset = 1.0
+  markdown_style_headline_2_decoration_thickness = 0.5
+  markdown_style_headline_2_line_padding = 8.0
+  markdown_style_headline_2_space_above = 0.0
+  markdown_style_headline_2_space_below = 0.0
+  markdown_style_headline_2_decoration_color = #A9A9A9FF
+  markdown_style_headline_3_scale = 1.2
+  markdown_style_headline_3_color = 
+  markdown_style_headline_3_bold = false
+  markdown_style_headline_3_decoration = none
+  markdown_style_headline_3_decoration_offset = 1.0
+  markdown_style_headline_3_decoration_thickness = 0.5
+  markdown_style_headline_3_line_padding = 6.0
+  markdown_style_headline_3_space_above = 0.0
+  markdown_style_headline_3_space_below = 0.0
+  markdown_style_headline_3_decoration_color = #A9A9A9FF
+  markdown_style_headline_rule_fade_length = 0.0
+  markdown_style_headline_rule_shadow_color = 
+  markdown_style_headline_leader_gap = 3.0
+  markdown_style_list_indent = 8.0
+  markdown_style_list_text_offset = 5.0
+  markdown_style_list_marker_gap = 7.0
+  markdown_style_list_marker_size = 3.0
+  markdown_style_list_marker_alignment = line_center
+  markdown_style_list_item_spacing = 3.0
+  markdown_style_list_space_above = 3.0
+  markdown_style_list_space_below = 0.0
+  markdown_style_list_level_1_marker_shape = square
+  markdown_style_list_level_1_marker_color = #A9A9A9FF
+  markdown_style_list_level_2_marker_shape = square
+  markdown_style_list_level_2_marker_color = #A9A9A9FF
+  markdown_style_list_level_3_marker_shape = square
+  markdown_style_list_level_3_marker_color = #A9A9A9FF
+  markdown_style_list_plus_marker_shape = plus
+  markdown_style_list_plus_marker_color = #55FF55FF
+  markdown_style_list_minus_marker_mode = automatic
+  markdown_style_list_minus_marker_shape = minus
+  markdown_style_list_minus_marker_color = #FF5555FF
+  markdown_style_list_tilde_marker_shape = wave
+  markdown_style_list_tilde_marker_color = #55FFFFFF
+  markdown_style_list_asterisk_marker_shape = star
+  markdown_style_list_asterisk_marker_color = #FFAA00FF
+  markdown_style_list_number_color = #A9A9A9FF
+  markdown_style_list_number_alignment = right
+  markdown_style_list_number_indent = 6.0
+  markdown_style_list_number_gap = 3.0
+  markdown_style_hyperlink_color = #0771FCFF
+  markdown_style_click_event_color = #0771FCFF
+  markdown_style_hover_event_color = #0771FCFF
+  markdown_style_link_underline = on_hover
+  markdown_style_link_underline_color = 
+  markdown_style_link_hover_color = 
+  markdown_style_link_hover_underline_color = 
+  markdown_style_inline_code_background_color = #737373FF
+  markdown_style_inline_code_text_color = 
+  markdown_style_inline_code_padding_left = 1.0
+  markdown_style_inline_code_padding_right = 1.0
+  markdown_style_inline_code_padding_top = 2.0
+  markdown_style_inline_code_padding_bottom = 0.0
+  markdown_style_code_font = 
+  markdown_style_code_block_background_color = #565656FF
+  markdown_style_code_block_text_color = 
+  markdown_style_code_block_padding_horizontal = 10.0
+  markdown_style_code_block_padding_vertical = 10.0
+  markdown_style_code_block_frame_top_color = 
+  markdown_style_code_block_frame_bottom_color = 
+  markdown_style_code_block_inner_shadow_color = 
+  markdown_style_code_block_fixed_width = false
+  markdown_style_code_block_cell_width = 0.0
+  markdown_style_code_corner_radius = 1.0
+  markdown_style_code_block_space_above = 0.0
+  markdown_style_code_block_space_below = 0.0
+  markdown_style_quote_text_color = #818181FF
+  markdown_style_quote_bar_color = #818181FF
+  markdown_style_quote_indent = 8.0
+  markdown_style_quote_italic = false
+  markdown_style_quote_bar_width = 2.0
+  markdown_style_quote_bar_position = inside
+  markdown_style_quote_bar_overhang_top = 2.0
+  markdown_style_quote_bar_overhang_bottom = 1.0
+  markdown_style_quote_background_color = 
+  markdown_style_quote_padding_top = 0.0
+  markdown_style_quote_padding_bottom = 0.0
+  markdown_style_quote_padding_side = 0.0
+  markdown_style_quote_corner_radius = 0.0
+  markdown_style_quote_space_above = 0.0
+  markdown_style_quote_space_below = 0.0
+  markdown_style_callout_note_color = #5599FFFF
+  markdown_style_callout_note_background_color = 
+  markdown_style_callout_tip_color = #55FF55FF
+  markdown_style_callout_tip_background_color = 
+  markdown_style_callout_important_color = #AA77FFFF
+  markdown_style_callout_important_background_color = 
+  markdown_style_callout_warning_color = #FFAA00FF
+  markdown_style_callout_warning_background_color = 
+  markdown_style_callout_caution_color = #FF5555FF
+  markdown_style_callout_caution_background_color = 
+  markdown_style_callout_text_color = 
+  markdown_style_callout_icons = pixel
+  markdown_style_callout_icon_detail_color = #0C0F1EFF
+  markdown_style_callout_icon_gap = 3.0
+  markdown_style_callout_label_bold = true
+  markdown_style_callout_header_gap = 1.0
+  markdown_style_table_cell_padding_left = 8.0
+  markdown_style_table_cell_padding_right = 8.0
+  markdown_style_table_cell_padding_top = 8.0
+  markdown_style_table_cell_padding_bottom = 8.0
+  markdown_style_table_space_above = 4.0
+  markdown_style_table_space_below = 4.0
+  markdown_style_table_show_header = true
+  markdown_style_table_header_background_color = #323232FF
+  markdown_style_table_header_text_color = 
+  markdown_style_table_header_bold = false
+  markdown_style_table_header_separator_color = #787878FF
+  markdown_style_table_header_separator_thickness = 2.0
+  markdown_style_table_row_background_color = #282828FF
+  markdown_style_table_alternate_rows = true
+  markdown_style_table_alternate_row_background_color = #3C3C3CFF
+  markdown_style_table_background_color = 
+  markdown_style_table_grid = full
+  markdown_style_table_line_color = #787878FF
+  markdown_style_table_line_thickness = 1.0
+  markdown_style_table_corner_radius = 0.0
+  markdown_style_image_scaling = native
+  markdown_style_image_max_scale = 1.0
+  markdown_style_image_alignment = text
+  markdown_style_image_frame_width = 0.0
+  markdown_style_image_frame_outer_color = 
+  markdown_style_image_frame_inner_color = 
+  markdown_style_image_caption = false
+  markdown_style_image_caption_color = #A9A9A9FF
+  markdown_style_image_caption_gap = 3.0
+  markdown_style_image_space_above = 0.0
+  markdown_style_image_space_below = 0.0
+  markdown_style_separator_style = line
+  markdown_style_separator_color = #A9A9A9FF
+  markdown_style_separator_thickness = 1.0
+  markdown_style_separator_ornament_shape = diamond
+  markdown_style_separator_ornament_color = #A9A9A9FF
+  markdown_style_separator_ornament_size = 5.0
+  markdown_style_separator_ornament_gap = 2.0
+  markdown_style_separator_reach = 0.0
+  markdown_style_separator_fade_length = 0.0
+  markdown_style_separator_space_above = 0.0
+  markdown_style_separator_space_below = 0.0
 }
 
 element {
-  slider_type = list
-  pre_selected_value = {"placeholder":"getvariable","values":{"name":"option.hunger_style"}}
-  slider_label = Hunger Indicator Style: %!n!%{"placeholder":"switch_case",%!n!%%!s!%%!s!%%!s!%%!s!%"values":{%!n!%%!s!%%!s!%%!s!%%!s!%%!s!%%!s!%%!s!%%!s!%"value":"$$value",%!n!%%!s!%%!s!%%!s!%%!s!%%!s!%%!s!%%!s!%%!s!%"cases":"apple:&cApple,steak:&eSteak,carrot:&6Carrot,chorus_fruit:&5Chorus Fruit",%!n!%%!s!%%!s!%%!s!%%!s!%%!s!%%!s!%%!s!%%!s!%"default":"default case"%!n!%%!s!%%!s!%%!s!%%!s!%}%!n!%}
-  slider_list_value_0 = apple
-  slider_list_value_1 = steak
-  slider_list_value_2 = carrot
-  slider_list_value_3 = chorus_fruit
-  slider_element_executable_block_identifier = 91f89d58-bd5a-48f4-a222-dc4e9685f4dc-1774450920778
-  [executable_action_instance:258a440a-c564-41b1-b475-698e0d8a3c74-1774451063760][action_type:set_variable] = option.hunger_style:$$value
-  [executable_block:91f89d58-bd5a-48f4-a222-dc4e9685f4dc-1774450920778][type:generic] = [executables:258a440a-c564-41b1-b475-698e0d8a3c74-1774451063760;]
+  button_element_executable_block_identifier = ca0e04a9-e883-4dd1-9069-706c71386836-1748035557701
+  [executable_action_instance:9b9ebcbc-c37a-4009-b20b-079d2deab540-1764702308371][action_type:set_variable] = option.creeper_warning:1
+  [executable_block:3c74f13c-188f-4cf5-b8ed-fdf346b8f2ee-1764702302964][type:if] = [executables:9b9ebcbc-c37a-4009-b20b-079d2deab540-1764702308371;][appended:3a330f69-eec3-4832-8507-ff6f60f0381f-1764702538665]
+  [executable_action_instance:405ad3f5-ca8f-4606-af1a-ce7756d43832-1764702354724][action_type:set_variable] = option.creeper_warning:0
+  [executable_block:3a330f69-eec3-4832-8507-ff6f60f0381f-1764702538665][type:else] = [executables:405ad3f5-ca8f-4606-af1a-ce7756d43832-1764702354724;]
+  [if_executable_block_body:3c74f13c-188f-4cf5-b8ed-fdf346b8f2ee-1764702302964] = c4b3be6e-88dd-4261-bb2e-d3867ac2e99d-1764702288767
+  [loading_requirement_container_meta:c4b3be6e-88dd-4261-bb2e-d3867ac2e99d-1764702288767] = [groups:][instances:c05a88cb-472c-4e14-b48b-9edb4f523c3d-1764702291387;]
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:c05a88cb-472c-4e14-b48b-9edb4f523c3d-1764702291387] = option.creeper_warning:0
+  [if_executable_block_collapsed:3c74f13c-188f-4cf5-b8ed-fdf346b8f2ee-1764702302964] = false
+  [executable_block:ca0e04a9-e883-4dd1-9069-706c71386836-1748035557701][type:generic] = [executables:3c74f13c-188f-4cf5-b8ed-fdf346b8f2ee-1764702302964;]
   underline_label_on_hover = false
   transparent_background = false
-  restart_background_animations = true
+  restartbackgroundanimations = true
   nine_slice_custom_background = false
-  nine_slice_slider_handle = false
+  description = Whether to show a warning when a Creeper is nearby. Useful for deaf people.
+  label = Nearby Creeper Warning: {"placeholder":"switch_case","values":{"value":"{"placeholder":"getvariable","values":{"name":"option.creeper_warning"}}","cases":"0:&cDisabled,1:&aEnabled","default":"dupa"}}
   navigatable = true
-  widget_active_state_requirement_container_identifier = 78619556-da5d-47c6-827d-e773230f25d2-1774450920778
-  [loading_requirement_container_meta:78619556-da5d-47c6-827d-e773230f25d2-1774450920778] = [groups:][instances:]
-  element_type = slider_v2
-  instance_identifier = 8b05a8c0-d50a-43f3-aef7-d3ea65549bc2-1774450920776
+  widget_active_state_requirement_container_identifier = a07f66c2-87bb-492f-b084-637ec44d5395-1748035557701
+  [loading_requirement_container_meta:a07f66c2-87bb-492f-b084-637ec44d5395-1748035557701] = [groups:][instances:]
+  is_template = false
+  template_apply_width = false
+  template_apply_height = false
+  template_apply_posx = false
+  template_apply_posy = false
+  template_apply_opacity = false
+  template_apply_visibility = false
+  template_apply_label = false
+  template_share_with = buttons
+  nine_slice_slider_handle = false
+  element_type = custom_button
+  instance_identifier = f35a6e5d-4769-421d-ab0a-7772aacd4110-1797633195445
   appearance_delay = no_delay
   disappearance_delay = no_delay
   fade_in_v2 = no_fading
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1080
-  auto_sizing_base_gui_scale = 0.0
+  auto_sizing_base_screen_height = 1200
+  auto_sizing_base_gui_scale = 3.0
   sticky_anchor = false
   anchor_point = mid-centered
   x = -206
@@ -1033,8 +1458,9 @@ element {
   width = 200
   height = 20
   stay_on_screen = true
-  element_loading_requirement_container_identifier = 9b3fa6cb-eed7-4e19-b08b-a63de4726e4c-1774450920776
-  [loading_requirement_container_meta:9b3fa6cb-eed7-4e19-b08b-a63de4726e4c-1774450920776] = [groups:][instances:]
+  element_loading_requirement_container_identifier = 8c28764c-de2f-4c44-89a0-5ac90d15c6b1-1748035557700
+  [loading_requirement_container_meta:8c28764c-de2f-4c44-89a0-5ac90d15c6b1-1748035557700] = [groups:][instances:bf600892-cd83-4242-b97c-4c8b2b2e3678-1797634423480;]
+  [loading_requirement:drippy_is_game_startup_loading][requirement_mode:if][req_id:bf600892-cd83-4242-b97c-4c8b2b2e3678-1797634423480] = 
   enable_parallax = false
   invert_parallax = false
   animated_offset_x = 0
@@ -1065,14 +1491,18 @@ element {
   advanced_vertical_tilt_degrees = 0.0
   horizontal_tilt_degrees = 0.0
   advanced_horizontal_tilt_degrees = 0.0
-  min_range_value = 0.0
-  max_range_value = 3.0
-  rounding_decimal_place = 2
+  click_sound_volume = 1.0
+  click_sound_channel = master
+  hover_sound_volume = 1.0
+  hover_sound_channel = master
   label_scale = 1.0
+  label_alignment = centered
   label_shadow = true
   nine_slice_border_x = 5
   nine_slice_border_y = 5
   nine_slice_slider_handle_border_x = 5
   nine_slice_slider_handle_border_y = 5
+  unhover_sound_volume = 1.0
+  unhover_sound_channel = master
 }
 

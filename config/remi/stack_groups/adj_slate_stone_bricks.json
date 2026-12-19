@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_slate_stone_bricks",
+	"type": "remi:group",
+	"name": "Slate Stone Bricks",
+	"contents": [
+		"kubejs:slate_stone_bricks",
+		"kubejs:slate_stone_bricks_stairs",
+		"kubejs:slate_stone_bricks_slab",
+		"v_slab_compat:kubejs/slate_stone_bricks_vertical_slab",
+		"kubejs:slate_stone_bricks_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

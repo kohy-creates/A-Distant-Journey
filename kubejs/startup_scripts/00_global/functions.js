@@ -682,3 +682,18 @@ global.attributes = {
 global.attribute = function (id) {
 	return global.attributes[id];
 };
+
+global.getVerticalSlab = function (block) {
+	let split = block.split(':');
+	let namespace = split[0];
+	let type = split[1].replace('_slab', '_vertical_slab');
+	switch (namespace) {
+		case 'quark':
+		case 'minecraft': {
+			return `quark:${type}`;
+		}
+		default: {
+			return `v_slab_compat:${namespace}/${type}`;
+		}
+	}
+};

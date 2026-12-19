@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_tan_tiles",
+	"type": "remi:group",
+	"name": "Tan Tiles",
+	"contents": [
+		"kubejs:tan_tiles",
+		"kubejs:tan_tiles_stairs",
+		"kubejs:tan_tiles_slab",
+		"v_slab_compat:kubejs/tan_tiles_vertical_slab",
+		"kubejs:tan_tiles_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

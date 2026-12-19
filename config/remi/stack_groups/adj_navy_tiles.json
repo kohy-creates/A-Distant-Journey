@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_navy_tiles",
+	"type": "remi:group",
+	"name": "Navy Tiles",
+	"contents": [
+		"kubejs:navy_tiles",
+		"kubejs:navy_tiles_stairs",
+		"kubejs:navy_tiles_slab",
+		"v_slab_compat:kubejs/navy_tiles_vertical_slab",
+		"kubejs:navy_tiles_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

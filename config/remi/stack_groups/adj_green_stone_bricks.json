@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_green_stone_bricks",
+	"type": "remi:group",
+	"name": "Green Stone Bricks",
+	"contents": [
+		"kubejs:green_stone_bricks",
+		"kubejs:green_stone_bricks_stairs",
+		"kubejs:green_stone_bricks_slab",
+		"v_slab_compat:kubejs/green_stone_bricks_vertical_slab",
+		"kubejs:green_stone_bricks_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

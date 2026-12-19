@@ -1,0 +1,12 @@
+{
+	"id": "adj:spore_blossoms",
+	"type": "remi:group",
+	"name": "Spore Blossoms",
+	"contents": [
+		"spore_blossom",
+		"ars_elemental:spore_blossom_up"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

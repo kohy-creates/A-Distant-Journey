@@ -1,0 +1,11 @@
+{
+	"id": "adj:rock_candies",
+	"type": "remi:group",
+	"name": "Rock Candies",
+	"contents": [
+		"#alexscaves:rock_candies"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

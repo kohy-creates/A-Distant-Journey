@@ -1,0 +1,11 @@
+{
+	"id": "adj:botania_functional_flowers",
+	"type": "remi:group",
+	"name": "Functional Flowers",
+	"contents": [
+		"#botania:functional_special_flowers"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 150
+}

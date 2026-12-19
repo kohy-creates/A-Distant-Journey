@@ -1,0 +1,11 @@
+{
+	"id": "adj:botania_generating_flowers",
+	"type": "remi:group",
+	"name": "Generating Flowers",
+	"contents": [
+		"#botania:generating_special_flowers"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 150
+}

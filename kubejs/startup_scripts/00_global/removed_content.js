@@ -630,10 +630,6 @@ const RemovedContent = {
 		'waxed:waxed_arid_sand',
 		'waxed:waxed_red_arid_sand',
 
-		/decoration_delight:.*countertop/,
-		/decoration_delight:.*counter_corner/,
-		/decoration_delight:.*counter_bend/,
-
 		'another_furniture:furniture_hammer',
 
 	],
@@ -644,6 +640,8 @@ const RemovedContent = {
 		'twilightforest:kobold',
 		'quark:glass_item_frame',
 		'buzzier_bees:grizzly_bear',
+		'vinery:wandering_winemaker',
+		'vinery:mule'
 	]
 };
 

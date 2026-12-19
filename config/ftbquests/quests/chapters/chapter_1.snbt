@@ -379,8 +379,8 @@
 				type: "item"
 			}]
 			title: "Be Gone!"
-			x: 5.5d
-			y: 0.5d
+			x: 5.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["379A22A2185CFC8E"]
@@ -492,7 +492,22 @@
 			dependency_requirement: "one_started"
 			description: ["&7&lHINT:&r You can equip it with a &6Harness&r of your choice to turn it into a floating mount!"]
 			entity_vis_size: 1.0f
-			icon: "dried_ghast:dried_ghast"
+			ftbquestsentityvis_icon: {
+				cycle_seconds: 0.0f
+				enabled: 1b
+				entity: "dried_ghast:ghastling"
+				idle_mode: "USE_GLOBAL"
+				offset_x: 0.0f
+				offset_y: 0.0f
+				rotation: 0.0f
+				silhouette_mode: "NONE"
+				size: 3.0f
+				slim_arms: 0b
+				spin_mode: "USE_GLOBAL"
+				tag_cycle_mode: "USE_GLOBAL"
+				use_as_quest_icon: 0b
+				walk_mode: "FORCE_OFF"
+			}
 			id: "0562284D4662E981"
 			quest_enhance_disable_scroll_paging: false
 			subtitle: "Rescue a Dry Ghast and place it in any bed of Water"
@@ -521,6 +536,22 @@
 		{
 			dependencies: ["19E87E63C5C295AE"]
 			entity_vis_size: 1.0f
+			ftbquestsentityvis_icon: {
+				cycle_seconds: 0.0f
+				enabled: 1b
+				entity: "minecraft:wither"
+				idle_mode: "USE_GLOBAL"
+				offset_x: 0.0f
+				offset_y: 2.0f
+				rotation: -15.0f
+				silhouette_mode: "UNTIL_COMPLETED"
+				size: 5.0f
+				slim_arms: 0b
+				spin_mode: "FORCE_OFF"
+				tag_cycle_mode: "USE_GLOBAL"
+				use_as_quest_icon: 0b
+				walk_mode: "USE_GLOBAL"
+			}
 			icon: {
 				Count: 1
 				id: "alexsmobs:tab_icon"

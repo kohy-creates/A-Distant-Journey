@@ -25,4 +25,8 @@
 	blindWhenInvisible = false
 	#Mod sounds on (default:true)
 	soundsOn = true
+	#Show armor and weapons of Mobs when invisible (default:false)
+	showMobArmorWeapons = true
+	#Hide hand and weapon in first person (default:false)
+	hideFirstPersonHand = false
 

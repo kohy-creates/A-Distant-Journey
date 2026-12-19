@@ -1,0 +1,11 @@
+{
+	"id": "adj:curtains",
+	"type": "remi:group",
+	"name": "Curtains",
+	"contents": [
+		"#another_furniture:curtains"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

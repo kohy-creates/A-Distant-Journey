@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_green_tiles",
+	"type": "remi:group",
+	"name": "Green Tiles",
+	"contents": [
+		"kubejs:green_tiles",
+		"kubejs:green_tiles_stairs",
+		"kubejs:green_tiles_slab",
+		"v_slab_compat:kubejs/green_tiles_vertical_slab",
+		"kubejs:green_tiles_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

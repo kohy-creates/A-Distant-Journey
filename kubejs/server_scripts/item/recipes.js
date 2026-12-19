@@ -1318,12 +1318,14 @@ ServerEvents.recipes((event) => {
 		event.shaped(
 			dyeDepotId(color, 'dye_the_world', 'another_furniture', `DYE_tall_stool`),
 			[
-				'C',
-				'S'
+				'LCL',
+				'S S',
+				'S S'
 			],
 			{
 				C: cushion(color),
-				S: '#adj:stools'
+				S: 'stick',
+				L: '#wooden_slabs'
 			}
 		).id(dyeDepotId(color, 'dye_the_world', 'another_furniture', `DYE_tall_stool`));
 	});
@@ -8718,14 +8720,17 @@ ServerEvents.recipes((event) => {
 	}
 
 	function fullBlockSet(base, polished, bricks) {
-		event.shaped(`4x kubejs:${bricks}`, ['AA', 'AA'], { A: `kubejs:${polished}` }).id(`adj:${bricks}_from_${polished}`);
-		event.shaped(`kubejs:chiseled_${base}`, ['A', 'A'], { A: `kubejs:${bricks}_slab` }).id(`adj:chiseled_${base}`);
-
 		blockSet(base);
-		blockSet(polished);
-		blockSet(bricks);
 
-		event.stonecutting(`kubejs:${bricks}`, `kubejs:${polished}`).id(`adj:${bricks}_stonecutting`);
+		if (polished) {
+			blockSet(polished);
+		}
+		if (bricks) {
+			blockSet(bricks);
+			event.stonecutting(`kubejs:${bricks}`, `kubejs:${polished}`).id(`adj:${bricks}_stonecutting`);
+			event.shaped(`4x kubejs:${bricks}`, ['AA', 'AA'], { A: `kubejs:${polished}` }).id(`adj:${bricks}_from_${polished}`);
+			event.shaped(`kubejs:chiseled_${base}`, ['A', 'A'], { A: `kubejs:${bricks}_slab` }).id(`adj:chiseled_${base}`);
+		}
 	}
 
 	// Sulfur and Cinnabar
@@ -8734,6 +8739,7 @@ ServerEvents.recipes((event) => {
 
 	fullBlockSet('cinnabar', 'polished_cinnabar', 'cinnabar_bricks');
 	fullBlockSet('sulfur', 'polished_sulfur', 'sulfur_bricks');
+	fullBlockSet('grimite', 'polished_grimite');
 
 	// Colored blocks
 	Color.DYE.forEach(c => {

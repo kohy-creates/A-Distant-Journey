@@ -1,0 +1,11 @@
+{
+	"id": "adj:flags",
+	"type": "remi:group",
+	"name": "Flags",
+	"contents": [
+		"#supplementaries:flags"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

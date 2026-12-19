@@ -1,0 +1,11 @@
+{
+	"id": "adj:adj_asphalt",
+	"type": "remi:group",
+	"name": "Asphalt",
+	"contents": [
+		"#adj:asphalt"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

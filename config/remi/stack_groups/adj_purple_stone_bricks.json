@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_purple_stone_bricks",
+	"type": "remi:group",
+	"name": "Purple Stone Bricks",
+	"contents": [
+		"kubejs:purple_stone_bricks",
+		"kubejs:purple_stone_bricks_stairs",
+		"kubejs:purple_stone_bricks_slab",
+		"v_slab_compat:kubejs/purple_stone_bricks_vertical_slab",
+		"kubejs:purple_stone_bricks_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

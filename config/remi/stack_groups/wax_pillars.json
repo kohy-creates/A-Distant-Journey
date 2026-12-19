@@ -1,0 +1,11 @@
+{
+	"id": "adj:wax_pillars",
+	"type": "remi:group",
+	"name": "Wax Pillars",
+	"contents": [],
+	"exclusions": [],
+	"regexes": [
+		".*:.*wax_pillar$"
+	],
+	"priority": 0
+}

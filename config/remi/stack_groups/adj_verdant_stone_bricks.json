@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_verdant_stone_bricks",
+	"type": "remi:group",
+	"name": "Verdant Stone Bricks",
+	"contents": [
+		"kubejs:verdant_stone_bricks",
+		"kubejs:verdant_stone_bricks_stairs",
+		"kubejs:verdant_stone_bricks_slab",
+		"v_slab_compat:kubejs/verdant_stone_bricks_vertical_slab",
+		"kubejs:verdant_stone_bricks_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

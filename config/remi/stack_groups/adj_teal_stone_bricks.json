@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_teal_stone_bricks",
+	"type": "remi:group",
+	"name": "Teal Stone Bricks",
+	"contents": [
+		"kubejs:teal_stone_bricks",
+		"kubejs:teal_stone_bricks_stairs",
+		"kubejs:teal_stone_bricks_slab",
+		"v_slab_compat:kubejs/teal_stone_bricks_vertical_slab",
+		"kubejs:teal_stone_bricks_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

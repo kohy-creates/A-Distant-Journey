@@ -1,0 +1,11 @@
+{
+	"id": "adj:yellow_corundum",
+	"type": "remi:group",
+	"name": "Yellow Corundum",
+	"contents": [],
+	"exclusions": [],
+	"regexes": [
+		"quark:.*yellow_corundum.*"
+	],
+	"priority": 0
+}

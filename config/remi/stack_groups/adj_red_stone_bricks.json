@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_red_stone_bricks",
+	"type": "remi:group",
+	"name": "Red Stone Bricks",
+	"contents": [
+		"kubejs:red_stone_bricks",
+		"kubejs:red_stone_bricks_stairs",
+		"kubejs:red_stone_bricks_slab",
+		"v_slab_compat:kubejs/red_stone_bricks_vertical_slab",
+		"kubejs:red_stone_bricks_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

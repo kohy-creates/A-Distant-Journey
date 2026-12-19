@@ -1,0 +1,11 @@
+{
+	"id": "adj:wax_blocks",
+	"type": "remi:group",
+	"name": "Wax Blocks",
+	"contents": [],
+	"exclusions": [],
+	"regexes": [
+		".*:.*wax_block$"
+	],
+	"priority": 0
+}

@@ -1,0 +1,11 @@
+{
+	"id": "adj:sofas",
+	"type": "remi:group",
+	"name": "Sofas",
+	"contents": [
+		"#another_furniture:sofas"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

@@ -1,0 +1,14 @@
+# This is cooldown value of mount spawn in SECONDS. Default: 5
+cooldown-value: 5
+# If true, Mount Bauble will be destroyed when the mount is released,
+# otherwise the Mount Bauble will remain in your hand without the mount inside it. Default: true
+destruction-upon-release: true
+# If true, Broken Mount Bauble will appear in the slot when the mount dies,
+# otherwise, it will not appear and the mount cannot be resurrected. Default: true
+broken-bauble-appearance: true
+# If true, custom tooltip is shows on Bauble Mounts items. Default: true
+is-custom-tooltip-render: true
+# A blacklist of entities (It is assumed that mounts) that cannot be placed in Mount Bauble or Vehicle Key.
+# Example: minecraft:horse
+mount-list:
+- modname:entityname

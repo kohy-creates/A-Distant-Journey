@@ -1,0 +1,11 @@
+{
+	"id": "adj:gold_candle_holders",
+	"type": "remi:group",
+	"name": "Gold Candle Holders",
+	"contents": [],
+	"exclusions": [],
+	"regexes": [
+		".*:.*gold_candle_holder"
+	],
+	"priority": 50
+}

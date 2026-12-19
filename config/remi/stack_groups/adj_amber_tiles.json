@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_amber_tiles",
+	"type": "remi:group",
+	"name": "Amber Tiles",
+	"contents": [
+		"kubejs:amber_tiles",
+		"kubejs:amber_tiles_stairs",
+		"kubejs:amber_tiles_slab",
+		"v_slab_compat:kubejs/amber_tiles_vertical_slab",
+		"kubejs:amber_tiles_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

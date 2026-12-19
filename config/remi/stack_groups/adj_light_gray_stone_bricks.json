@@ -1,0 +1,15 @@
+{
+	"id": "adj:adj_light_gray_stone_bricks",
+	"type": "remi:group",
+	"name": "Light_gray Stone Bricks",
+	"contents": [
+		"kubejs:light_gray_stone_bricks",
+		"kubejs:light_gray_stone_bricks_stairs",
+		"kubejs:light_gray_stone_bricks_slab",
+		"v_slab_compat:kubejs/light_gray_stone_bricks_vertical_slab",
+		"kubejs:light_gray_stone_bricks_wall"
+	],
+	"exclusions": [],
+	"regexes": [],
+	"priority": 0
+}

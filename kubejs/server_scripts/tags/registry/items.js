@@ -126,48 +126,6 @@ ServerEvents.tags('item', tags => {
 		tags.remove(tag, [/mythicmetals/])
 	});
 
-	// Reforges cause nothing is unified (ofc)
-	// EDIT: Reforges are gone but tags like those are nice, so I'll keep them
-	// Armor
-	const types = [
-		'helmet',
-		'chestplate',
-		'leggings',
-		'boots'
-	];
-	types.forEach(type => {
-		let str = type;
-		if (!type.endsWith('s')) str = str + 's';
-		tags.add('adj:equipment/' + str, [
-			new RegExp(type)
-		]);
-		tags.add('adj:reforges/armor', [
-			'#adj:equipment/' + str
-		]);
-	});
-	// Bows
-	tags.add('adj:reforges/bows', [
-		'bow',
-		'crossbow',
-		'additionaladditions:crossbow_with_spyglass',
-		/botania\:.*_bow/,
-		'aether:phoenix_bow',
-		'aether_redux:subzero_crossbow',
-		'cataclysm:cursed_bow',
-		'alexscaves:dreadbow',
-	]);
-	// Melee
-	tags.add('adj:reforges/melee', [
-		/sword/,
-		/knife/,
-		/axe/,
-		'trident'
-	]);
-	// Shields
-	tags.add('adj:reforges/shields', [
-		/shield/
-	]);
-
 	tags.removeAllTagsFrom(/mythicmetals:silver/);
 	tags.removeAllTagsFrom(/mythicmetals:raw_silver/);
 	tags.removeAllTagsFrom('farmersdelight:wheat_dough');
@@ -243,7 +201,8 @@ ServerEvents.tags('item', tags => {
 	]);
 
 	tags.add('adj:ars/essence', [
-		/ars_nouveau:.*_essence/
+		/ars_nouveau:.*_essence/,
+		/ars_elemental:.*_essence/
 	]);
 
 	tags.add('adj:ars/bangle', [
@@ -736,11 +695,6 @@ ServerEvents.tags('item', tags => {
 	]);
 	*/
 
-	tags.add('adj:stools', [
-		/decoration_delight:.*stool/,
-		/everycomp:ddr\/.*\/.*_stool/
-	]);
-
 	tags.add('adj:legacy', [
 		/kubejs:legacy\/.*/,
 	]);
@@ -811,4 +765,6 @@ ServerEvents.tags('item', tags => {
 	tags.add('supplementaries:concrete_powders', [
 		/^(?!.*waxed).*_concrete_powder$/
 	]);
+
+	tags.add('antarchy:truffalo_tufts', [/kubejs:.*_truffalo_tuft/]);
 });
