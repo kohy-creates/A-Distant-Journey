@@ -354,7 +354,7 @@ ServerEvents.recipes((event) => {
 		/^another_furniture:.*curtain$/,
 		/cushionbackport:.*cushion/,
 		/sortilege:cauldron\/.*/,
-		'antarchy:portal_gun',
+		'portal_gun:portal_gun',
 	];
 	removeRecipeByID.forEach(recipe => {
 		event.remove({ id: recipe })
@@ -8792,13 +8792,13 @@ ServerEvents.recipes((event) => {
 
 	inter = Item.of('iron_block');
 	event.recipes.create.sequenced_assembly(
-		Item.of('antarchy:portal_gun'),
+		Item.of('portal_gun:portal_gun'),
 		'iron_block',
 		[
 			event.recipes.create.deploying(inter, [inter, Item.of('aether_redux:gravitite_ingot')]),
 			event.recipes.create.pressing(inter, inter),
 			event.recipes.create.deploying(inter, [inter, Item.of('kubejs:manasteel_sheet')]),
-			event.recipes.create.deploying(inter, [inter, Item.of('antarchy:bluestone_comparator')]),
+			event.recipes.create.deploying(inter, [inter, Item.of('comparator')]),
 			event.recipes.create.pressing(inter, inter),
 			event.recipes.create.filling(inter, [inter, Fluid.of('kubejs:dimensional_juice', 500)]),
 		]
@@ -9380,4 +9380,3 @@ ServerEvents.recipes((event) => {
 
 	event.smelting(legacy('potato'), legacy('potato_baked'), 0.1, 200).id('adj:legacy/smelting/baked_potato');
 });
-

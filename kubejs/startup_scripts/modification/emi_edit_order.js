@@ -300,6 +300,10 @@ StartupEvents.postInit(event => Utils.runAsync(() => {
 		console.info(`Created stack group: ${id} - ${name}`);
 	}
 
+	function createSingleItemStackGroup(id, name, itemId, priority) {
+		createStackGroup(id, name, [{ type: 'item', id: itemId }], null, null, priority);
+	}
+
 	function everyComp(namespace) {
 		switch (namespace) {
 			case 'quark': return 'q';

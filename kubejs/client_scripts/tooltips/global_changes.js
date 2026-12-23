@@ -643,19 +643,19 @@ ItemEvents.tooltip(event => {
 	 * - Single string -> one line  
 	 * - Array of strings -> multiple lines
 	 *
-	 * @param {Object} [opts]  
+	 * @param {Object} opts
 	 * Optional settings that control how the tooltip behaves.
 	 *
-	 * @param {boolean} [opts.gray=true]  
+	 * @param {boolean} [opts.gray]  
 	 * Whether to render the tooltip in gray text. Defaults to true
 	 *
-	 * @param {number|null} [opts.position=null]  
+	 * @param {number|null} [opts.position]  
 	 * Priority / ordering of the tooltip:  
 	 * - null -> default behavior
 	 * - Higher numbers push the tooltip lower
 	 * - Lower numbers pull it higher
 	 *
-	 * @param {boolean} [opts.last=false]
+	 * @param {boolean} [opts.last]
 	 * If true, forces these tooltip lines to appear at the bottom.
 	 *
 	 * @example
@@ -668,36 +668,22 @@ ItemEvents.tooltip(event => {
 	 * // Multiple lines, requires SHIFT, placed last
 	 * tip(/campfire/, ["Provides warmth", "Restores health"], { last: true });
 	 */
-	function tip(items, text, opts) {
+	function addTooltip(items, text, opts) {
 		if (!opts) opts = {};
 
-		addTooltipLine({
-			items: Array.isArray(items) ? items : [items],
-			text: Array.isArray(text) ? text : [text],
-			gray: opts.gray !== undefined ? opts.gray : true,
-			position: opts.position !== undefined ? opts.position : null,
-			last: opts.last !== undefined ? opts.last : false
-		});
-	}
-
-	function addTooltipLine(data) {
-		let items = data.items;
-		let text = Array.isArray(data.text) ? data.text : [data.text];
-		let gray = data.gray !== undefined ? data.gray : true;
-		let position = data.position !== undefined ? data.position : null;
-		let last = data.last !== undefined ? data.last : false;
+		let gray = global.getOrDefault(opts.gray, true);
+		let position = global.getOrDefault(opts.position, null);
+		let last = global.getOrDefault(opts.last, false);
 
 		event.addAdvanced(items, (item, advanced, tooltip) => {
 			if (tooltip[0].toString().includes('gray,obfuscated')) return;
 
-			let maxLen = 50;
+
+			let pos = (last) ? (tooltip[tooltip.size() - 1].toString().includes('color=dark_gray') ? tooltip.size() - 1 : tooltip.size()) : (global.getOrDefault(position, 1));
 			let iter = 0;
-
-			let pos = (last) ? (tooltip[tooltip.size() - 1].toString().includes('color=dark_gray') ? tooltip.size() - 1 : tooltip.size()) : (position !== null ? position : 1);
-
-			text.forEach(line => {
+			global.arraify(text).forEach(line => {
 				if (global.isString(line)) {
-					wrapLine(line, maxLen).forEach(wrapped => {
+					global.wrapLine(line, 50).forEach(wrapped => {
 						tooltip.add(pos + iter, gray ? Text.gray(wrapped) : Text.of(wrapped));
 						iter++;
 					});
@@ -710,26 +696,9 @@ ItemEvents.tooltip(event => {
 		});
 	}
 
-	function wrapLine(str, max) {
-		let words = str.split(' ');
-		let out = [];
-		let current = '';
-
-		words.forEach(word => {
-			if ((current + word).length + 1 <= max)
-				current += (current ? ' ' : '') + word;
-			else {
-				out.push(current);
-				current = word;
-			}
-		});
-
-		if (current) out.push(current);
-		return out;
-	}
-
-	syncCurioTooltips();
-	for (const entry of TooltipEdits.TIP_CONFIG) {
-		tip(entry.items, entry.text, entry.opts);
-	}
-})
+	Utils.runAsync(() => {
+		for (const entry of TooltipEdits.TIP_CONFIG) {
+			addTooltip(entry.items, entry.text, entry.opts);
+		}
+	});
+});

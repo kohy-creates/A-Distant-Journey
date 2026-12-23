@@ -697,3 +697,38 @@ global.getVerticalSlab = function (block) {
 		}
 	}
 };
+
+/**
+ * Wraps a line of text to a maximum length.
+ * @param {string} str 
+ * @param {number} max 
+ * @returns {string[]}
+ */
+global.wrapLine = function (str, max) {
+	let words = str.split(' ');
+	let out = [];
+	let current = '';
+
+	words.forEach(word => {
+		if ((current + word).length + 1 <= max)
+			current += (current ? ' ' : '') + word;
+		else {
+			out.push(current);
+			current = word;
+		}
+	});
+
+	if (current) out.push(current);
+	return out;
+};
+
+/**
+ * Converts a value to an array if it is not already an array.
+ * For stuff that needs arrays for whatever reason.
+ * @param {object|object[]} obj 
+ * @returns {object[]}
+ */
+global.arraify = function (obj) {
+	if (Array.isArray(obj)) return obj;
+	return [obj];
+};

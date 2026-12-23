@@ -3955,7 +3955,7 @@ const itemsToTooltip = [
 ];
 
 ItemEvents.tooltip((tooltip) => {
-	itemsToTooltip.forEach((tooltipItem) => {
+	Utils.runAsync(() => itemsToTooltip.forEach((tooltipItem) => {
 		// add the tooltip to the item
 		tooltip.addAdvanced(tooltipItem.item, (item, advanced, text) => {
 
@@ -4018,7 +4018,7 @@ ItemEvents.tooltip((tooltip) => {
 			}
 
 		});
-	});
+	}));
 });
 
 const colorOrange = 0xc7954b;

@@ -21,7 +21,7 @@
 		"unique_nether_wood",
 		"mod/subtle_effects:resourcepacks/biome_color_water_particles",
 		"file/FreshAnimations_v1.9.2.zip",
-		"file/FreshlyTwilighted_v1.0.0.zip",
+		"file/FreshlyTwilighted_v2.0.0_-1.20.1.zip",
 		"file/MoreMobVariants_FreshAnimations_1.3.1-1.9.2.zip",
 		"file/AL's Boss Rush+FA 1.1.zip",
 		"file/Fresh Aether 1.2.zip",
@@ -170,8 +170,6 @@
 			"potionparticlepack:legacy_colors",
 			"prettier_water_stylized",
 			"prettier_water_vanilla",
-			"composite_material:cm_reinforced_legacy",
-			"composite_material:cm_legacy",
 			"builtin/dye_depot",
 			"fluffy_fur:yonkafishy",
 			"builtin/hmi3dbuckets",
@@ -189,7 +187,7 @@
 		"defaultoptional": [
 			"file/FreshAnimations_v1.9.2.zip",
 			"file/FreshCompats_v1.6.zip",
-			"file/FreshlyTwilighted_v1.0.0.zip",
+			"file/FreshlyTwilighted_v2.0.0_-1.20.1.zip",
 			"file/MoreMobVariants_FreshAnimations_1.3.1-1.9.2.zip",
 			"file/AL's Boss Rush+FA 1.1.zip",
 			"file/Fresh Aether 1.2.zip",
@@ -210,7 +208,7 @@
 		"$$defaultoptional": {
 			"hidden": false,
 			"required": true,
-			"fixed_position": true
+			"fixed_position": false
 		},
 		"$$hidden": {
 			"hidden": true

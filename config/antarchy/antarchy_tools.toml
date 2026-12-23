@@ -148,19 +148,9 @@
 	#Range: 0 ~ 100
 	guardianBootsArmor = 5
 	#Range: 0.0 ~ 100.0
-	guardianArmorToughness = 4.0
+	guardianArmorToughness = 3.0
 	#Range: 0.0 ~ 1.0
 	guardianArmorKnockbackResistance = 0.15
-	#Range: 0.0 ~ 10.0
-	guardianHelmetJudgmentBonus = 0
-	#Range: 0.0 ~ 10.0
-	guardianChestplateJudgmentBonus = 0
-	#Range: 0.0 ~ 10.0
-	guardianLeggingsJudgmentBonus = 0
-	#Range: 0.0 ~ 10.0
-	guardianBootsJudgmentBonus = 0
-	#Range: 1 ~ 72000
-	guardianJudgmentDurationTicks = 160
 	#Range: 0 ~ 100
 	assailantHelmetArmor = 5
 	#Range: 0 ~ 100
@@ -235,20 +225,36 @@
 	guardianMusterSpeedBonus = 0.25
 	#Range: 0.0 ~ 1024.0
 	guardianMusterPassiveDamageFloor = 3.0
-	#Range: 0.5 ~ 128.0
-	guardianBoundaryRadius = 9.0
-	#Range: 1 ~ 72000
-	guardianBoundaryDurationTicks = 120
+	#Range: 0.0 ~ 1.0
+	guardianHelmetNoDamageChance = 0.06
+	#Range: 0.0 ~ 1.0
+	guardianChestplateNoDamageChance = 0.08
+	#Range: 0.0 ~ 1.0
+	guardianLeggingsNoDamageChance = 0.07
+	#Range: 0.0 ~ 1.0
+	guardianBootsNoDamageChance = 0.05
+	#Range: 0.0 ~ 10.0
+	assailantBattleAxeEchoDamageShare = 0.35
 	#Range: 0 ~ 72000
-	guardianBoundaryCooldownTicks = 700
-	#Range: 0 ~ 255
-	guardianBoundaryStrengthAmplifier = 1
-	#Range: 0 ~ 1200
-	guardianBoundaryArrestTicks = 20
-	#Range: 0 ~ 1200
-	guardianBoundaryDropTicks = 8
-	#Range: 0 ~ 4096
-	guardianBoundaryProjectileCap = 64
+	assailantBattleAxeEchoCooldownTicks = 100
+	#Range: 2.0 ~ 64.0
+	assailantBattleAxeRiftRange = 12.0
+	#Range: 0.0 ~ 10.0
+	assailantBattleAxeRiftDamageShare = 0.5
+	#Range: 0 ~ 72000
+	assailantBattleAxeRiftCooldownTicks = 160
+	#Range: 0 ~ 72000
+	assailantBattleAxeBlackHoleCooldownTicks = 400
+	#Range: 0.0 ~ 4096.0
+	assailantBattleAxeCollapseDamagePerEnemy = 12.0
+	#Range: 0.0 ~ 4096.0
+	assailantBattleAxeCollapseMaxDamage = 100.0
+	#Range: 0.5 ~ 64.0
+	guardianKneelRadius = 9.0
+	#Range: 1 ~ 1200
+	guardianKneelDurationTicks = 60
+	#Range: 0 ~ 72000
+	guardianKneelCooldownTicks = 500
 
 [battleAxe]
 	#Attack damage of the Battle Axe.
@@ -289,6 +295,9 @@
 	#Bonus damage percent from Nightmare mode hits.
 	#Range: 0.0 ~ 1000.0
 	nightmareModeDamageBonusPercent = 0
+	#Attack damage of Big Antonia, the royal-tier Big Bertha made from Antzilla's pincer.
+	#Range: 0.0 ~ 4096.0
+	antoniaAttackDamage = 129.0
 
 [attitudeAdjuster]
 	#Base attack damage of the Attitude Adjuster.
@@ -584,8 +593,6 @@
 	updraftDurationTicks = 32
 	#Range: 0 ~ 20000
 	surgeCooldownTicks = 70
-	#Range: 0.0 ~ 256.0
-	surgeRange = 16.0
 	#Range: 0 ~ 20000
 	surgeDurationTicks = 300
 	#Range: 0.0 ~ 128.0

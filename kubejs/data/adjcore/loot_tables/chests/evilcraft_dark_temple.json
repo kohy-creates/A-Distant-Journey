@@ -140,7 +140,7 @@
 			"entries": [
 				{
 					"type": "minecraft:item",
-					"name": "antarchy:portal_gun"
+					"name": "portal_gun:portal_gun"
 				}
 			],
 			"conditions": [

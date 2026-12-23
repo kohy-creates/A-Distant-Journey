@@ -81,10 +81,6 @@ antsStealFromChests = true
 	#If false, Easter Bunnies stop laying spawn eggs.
 	#Blacklist tag: data/antarchy/tags/item/easter_bunny_spawn_egg_blacklist.json
 	enabled = true
-	#Percent chance a naturally spawned rabbit is replaced by an Easter Bunny.
-	#Only applies to natural and chunk-generation spawns. Easter Bunnies cannot be bred.
-	#Range: 0 ~ 100
-	naturalSpawnChancePercent = 1
 	#Minimum seconds between spawn eggs laid by an adult Easter Bunny.
 	#Range: 1 ~ 86400
 	minLayCooldownSeconds = 180
@@ -121,7 +117,7 @@ antsStealFromChests = true
 	#Base max health.
 	#Range: 1.0 ~ 32768.0
 	health = 100.0
-	#Damage dealt on a successful pounce latch.
+	#Base damage. A stomp or a leap does 4 times this, a ricochet 3 times, being thrown down from a grab 3 times (6 at most).
 	#Range: 0.0 ~ 1024.0
 	pounceDamage = 2.0
 	#Renderer alpha while camouflaged.
@@ -150,36 +146,6 @@ antsStealFromChests = true
 	#Base experience reward.
 	#Range: 0 ~ 100000
 	xpReward = 25
-	#Ticks for the claw attack animation window.
-	#Range: 1 ~ 400
-	clawAnimTicks = 23
-	#Ticks remaining in the claw animation when damage is applied. Clamped to 1 through clawAnimTicks.
-	#Range: 0 ~ 400
-	clawHitTick = 12
-	#Ticks between claw attacks.
-	#Range: 0 ~ 2000
-	clawCooldownTicks = 28
-	#Ticks for the sting attack animation window.
-	#Range: 1 ~ 400
-	stingAnimTicks = 25
-	#Ticks remaining in the sting animation when damage is applied. Clamped to 1 through stingAnimTicks.
-	#Range: 0 ~ 400
-	stingHitTick = 13
-	#Ticks between sting attacks.
-	#Range: 0 ~ 2000
-	stingCooldownTicks = 60
-	#Ticks the Poison effect from a sting lasts.
-	#Range: 0 ~ 20000
-	poisonTicks = 300
-	#Ticks the Weakness effect from a sting lasts.
-	#Range: 0 ~ 20000
-	weaknessTicks = 120
-	#Ticks between minion scorpion summons while hardened.
-	#Range: 20 ~ 72000
-	summonIntervalTicks = 140
-	#Maximum scorpions summoned per hardening cast.
-	#Range: 0 ~ 32
-	maxSummonedScorpions = 4
 	#Maximum owned scorpion minions allowed near this scorpion at once.
 	#Range: 0 ~ 32
 	maxNearbyScorpions = 4
@@ -217,10 +183,10 @@ antsStealFromChests = true
 [kraken]
 	#Base max health.
 	#Range: 1.0 ~ 32768.0
-	health = 1500.0
+	health = 2000.0
 	#Base attack damage.
 	#Range: 0.0 ~ 1024.0
-	attackDamage = 45.0
+	attackDamage = 28.0
 	#If true, a player killing a Missile Squid has a 1/100 chance to spawn a single Kraken nearby.
 	squidSpawnEnabled = true
 	#If true, a player killing a Missile Squid has a 1/500 chance to spawn 10 Krakens. Independent from the single spawn.
@@ -265,6 +231,8 @@ antsStealFromChests = true
 	#Ink Sacs consumed from the held stack to begin the Kraken summoning ritual.
 	#Range: 1 ~ 64
 	ritualInkCost = 8
+	#If true, the summoning ritual makes the players ride out a three-lap whirlpool before the Kraken comes up. If false, it comes up after a short wait.
+	whirlpoolEnabled = true
 
 [royalBosses]
 	#Base max health for the King.
@@ -275,10 +243,10 @@ antsStealFromChests = true
 	queenHealth = 4300.0
 	#Base attack damage for the King.
 	#Range: 0.0 ~ 1024.0
-	kingAttackDamage = 50.0
+	kingAttackDamage = 8.0
 	#Base attack damage for the Queen.
 	#Range: 0.0 ~ 1024.0
-	queenAttackDamage = 45.0
+	queenAttackDamage = 9.0
 	#Base armor value shared by King and Queen.
 	#Range: 0.0 ~ 1024.0
 	armor = 20.0
@@ -296,110 +264,13 @@ antsStealFromChests = true
 	#Base step height shared by King and Queen.
 	#Range: 0.0 ~ 32.0
 	stepHeight = 3.0
-	#Maximum damage a single hit can deal to a Royal boss before later anti-burst systems are added.
-	#Range: 1.0 ~ 32768.0
-	maxSingleHitDamage = 250.0
-	#Share of damage above maxSingleHitDamage that still lands. 0 makes the cap a hard limit.
-	#Range: 0.0 ~ 1.0
-	hitOverflowRate = 0.25
-	#Radius around each head anchor that a King or Queen bite can hit.
-	#Range: 1.0 ~ 64.0
-	biteReach = 12.0
-	#Multiplier applied to base attack damage for King and Queen head bites.
-	#Range: 0.0 ~ 32.0
-	biteDamageMultiplier = 1.6
-	#Base cooldown in ticks between bites for a single King or Queen head (scaled down at later phases).
-	#Range: 1 ~ 1200
-	biteCooldownTicks = 45
 	multiplayerScalingEnabled = true
 	#Range: 1 ~ 32
 	scalingMaxPlayers = 4
 	#Range: 0.0 ~ 4.0
 	healthPerAdditionalPlayer = 0.35
 	#Range: 0.0 ~ 2.0
-	damagePerAdditionalPlayer = 0.1
-	#Range: 32.0 ~ 1024.0
-	royalBoundaryRadius = 192.0
-	#Range: 16.0 ~ 1024.0
-	royalBoundaryWarningRadius = 160.0
-	#Range: 0 ~ 2400
-	royalBoundaryGraceTicks = 60
-	#Range: 0.0 ~ 1024.0
-	queenBeamDamage = 45.0
-	#Range: 1.0 ~ 256.0
-	queenBeamRange = 100.0
-	#Minimum distance from the Queen before she may begin or maintain a beam.
-	#Range: 0.0 ~ 256.0
-	queenBeamMinimumRange = 22.0
-	#Range: 1 ~ 1200
-	queenBeamDurationTicks = 30
-	#Charge time before the Queen beam actually fires.
-	#Range: 0 ~ 1200
-	queenBeamWindupTicks = 20
-	#Time for the Queen beam to extend from its head to its committed range.
-	#Range: 1 ~ 1200
-	queenBeamTravelTicks = 12
-	#Range: 1 ~ 2400
-	queenBeamCooldownTicks = 90
-	#Range: 0.0 ~ 1.0
-	queenBeamTracking = 0.1
-	#Range: 0.0 ~ 32.0
-	queenBeamTerrainRadius = 5.0
-	#Range: 0 ~ 4096
-	queenBeamTerrainCap = 192
-	#Maximum simultaneous Queen beams in phase one.
-	#Range: 1 ~ 3
-	queenBeamPhaseOneCap = 1
-	#Maximum simultaneous Queen beams in phase two.
-	#Range: 1 ~ 3
-	queenBeamPhaseTwoCap = 2
-	#Maximum simultaneous Queen beams when phase three rolls a full volley.
-	#Range: 1 ~ 3
-	queenBeamPhaseThreeCap = 3
-	#Chance that a new phase-three Queen beam volley may use its full configured cap; otherwise it is limited to two beams.
-	#Range: 0.0 ~ 1.0
-	queenBeamPhaseThreeMaxVolleyChance = 0.2
-	#Range: 0.0 ~ 1024.0
-	kingBeamDamage = 50.0
-	#Range: 1.0 ~ 256.0
-	kingBeamRange = 100.0
-	#Minimum distance from the King before he may begin or maintain a beam.
-	#Range: 0.0 ~ 256.0
-	kingBeamMinimumRange = 32.0
-	#Range: 1 ~ 1200
-	kingBeamDurationTicks = 30
-	#Charge time before the King beam actually fires.
-	#Range: 0 ~ 1200
-	kingBeamWindupTicks = 20
-	#Time for the King beam to extend from its head to its committed range.
-	#Range: 1 ~ 1200
-	kingBeamTravelTicks = 12
-	#Range: 1 ~ 2400
-	kingBeamCooldownTicks = 90
-	#Range: 0.0 ~ 1.0
-	kingBeamTracking = 0.1
-	#Range: 0.0 ~ 32.0
-	kingBeamTerrainRadius = 5.0
-	#Range: 0 ~ 4096
-	kingBeamTerrainCap = 192
-	#Cooldown in ticks between the end of one King decree and the next.
-	#Range: 1 ~ 72000
-	royalDecreeCooldownTicks = 700
-	#Cooldown in ticks between King's command pulses.
-	#Range: 1 ~ 72000
-	kingRoyalMusterCooldownTicks = 500
-	#Warning time before the King commands nearby hostile mobs.
-	#Range: 0 ~ 1200
-	kingRoyalMusterWindupTicks = 30
-	#Duration of Commanded applied by the King's muster.
-	#Range: 1 ~ 72000
-	kingRoyalMusterDurationTicks = 600
-	#Radius of the King's command aura.
-	#Range: 1.0 ~ 128.0
-	kingRoyalMusterRadius = 32.0
-	#Maximum hostile mobs affected by one command pulse.
-	#Range: 1 ~ 128
-	kingRoyalMusterCap = 12
+	damagePerAdditionalPlayer = 0.0
 	#Range: 1.0 ~ 64.0
 	queenBlackHoleRadius = 14.0
 	#Active duration for Royal Assailant axe black holes. Queen black holes always follow their 20.125-second animation.
@@ -411,23 +282,7 @@ antsStealFromChests = true
 	#Range: 0 ~ 4096
 	queenBlackHoleBlockSuctionCap = 160
 	#Range: 0.0 ~ 1024.0
-	kingFireballDamage = 48.0
-	#Range: 0.5 ~ 32.0
-	kingFireballRadius = 4.5
-	#Range: 1 ~ 2400
-	kingFireballCooldownTicks = 150
-	#Range: 0.0 ~ 1024.0
-	kingIceballDamage = 18.0
-	#Range: 0.5 ~ 32.0
-	kingIceballRadius = 5.0
-	#Range: 1 ~ 2400
-	kingIceballCooldownTicks = 190
-	#Range: 0.0 ~ 1024.0
-	kingIceSpikeDamage = 24.0
-	#Range: 1 ~ 2400
-	kingIceSpikeCooldownTicks = 240
-	#Range: 0 ~ 4096
-	kingElementalTerrainCap = 256
+	kingIceSpikeDamage = 12.0
 	#Volume multiplier for large King and Queen presence, movement, and attack sounds.
 	#Range: 0.5 ~ 16.0
 	royalBossSoundVolume = 4.5
@@ -437,9 +292,6 @@ antsStealFromChests = true
 	#Damage multiplier for the Glimmer King's attacks.
 	#Range: 0.0 ~ 100.0
 	kingGlimmerDamageMultiplier = 1.35
-	#Cooldown multiplier for the Glimmer King's royal attack cooldowns (lower = more often).
-	#Range: 0.05 ~ 10.0
-	kingGlimmerCooldownMultiplier = 0.65
 	#Max health multiplier for the Glimmer Queen summoned with a Glimmer Sigil.
 	#Range: 0.1 ~ 100.0
 	queenGlimmerHealthMultiplier = 1.75
@@ -449,36 +301,6 @@ antsStealFromChests = true
 	#Cooldown multiplier for the Glimmer Queen's royal attack cooldowns (lower = more often).
 	#Range: 0.05 ~ 10.0
 	queenGlimmerCooldownMultiplier = 0.65
-	#Ticks a second decree breach halves the player's max health.
-	#Range: 20 ~ 72000
-	royalDecreeViolationPenaltyTicks = 300
-	#Magic damage dealt by the warning on a first decree breach, before royal damage scaling.
-	#Range: 0.0 ~ 100.0
-	royalDecreeWarningDamage = 4.0
-	#Ticks of Royal Favor granted to players who finish a decree without a breach.
-	#Range: 0 ~ 72000
-	royalFavorTicks = 160
-	#Damage multiplier against the King while a player has Royal Favor.
-	#Range: 1.0 ~ 10.0
-	royalFavorDamageMultiplier = 1.25
-	#Ticks between the King's stomp telegraph and impact.
-	#Range: 1 ~ 100
-	kingStompWindupTicks = 22
-	#Radius in blocks of the King's stomp shockwave. Airborne players are not hit.
-	#Range: 4.0 ~ 64.0
-	kingStompRadius = 18.0
-	#Multiplier on each King decree's active duration.
-	#Range: 0.25 ~ 4.0
-	royalDecreeDurationMultiplier = 1.0
-	#Radius in blocks of the circle players must reach during Close Quarters.
-	#Range: 8.0 ~ 64.0
-	royalCloseQuartersRadius = 22.0
-	#Radius in blocks players must stay outside during Come No Closer.
-	#Range: 4.0 ~ 64.0
-	royalComeNoCloserRadius = 16.0
-	#Blocks a player may drift from their anchor during Stand Your Ground.
-	#Range: 2.0 ~ 64.0
-	royalStandYourGroundDrift = 10.0
 
 [royalMounts]
 	#Chance denominator for a royal egg advancing one hatch stage on a random tick.
@@ -533,13 +355,10 @@ antsStealFromChests = true
 [brutalfly]
 	#Base max health.
 	#Range: 1.0 ~ 32768.0
-	health = 200.0
+	health = 900.0
 	#Damage dealt by a claw swipe.
 	#Range: 0.0 ~ 1024.0
 	swipeDamage = 15.0
-	#Direct hit damage from a spit orb before lingering effect.
-	#Range: 0.0 ~ 1024.0
-	spitDamage = 5.0
 	#Range in blocks a player must be within for the Brutalfly to be able to take damage. Prevents cheesing it from outside its aggro range.
 	#Range: 1.0 ~ 256.0
 	damageRange = 25.0
@@ -587,7 +406,7 @@ antsStealFromChests = true
 [alphaMantis]
 	#Base max health.
 	#Range: 1.0 ~ 32768.0
-	health = 250.0
+	health = 420.0
 	#Base attack damage.
 	#Range: 0.0 ~ 1024.0
 	attackDamage = 18.0
@@ -605,7 +424,7 @@ antsStealFromChests = true
 	maxMinions = 4
 	#Attacker distance in blocks at which the Alpha Mantis takes full damage. Damage then falls off gradually and reaches zero at 5/3 of this distance.
 	#Range: 1.0 ~ 256.0
-	damageRange = 25.0
+	damageRange = 48.0
 	#Max health multiplier for the Glimmer Alpha Mantis summoned with a Glimmer Sigil.
 	#Range: 0.1 ~ 100.0
 	glimmerHealthMultiplier = 1.75
@@ -623,16 +442,16 @@ antsStealFromChests = true
 	#Base movement speed.
 	#Range: 0.0 ~ 10.0
 	movementSpeed = 0.3
-	#Speed multiplier while rolled up.
+	#How fast it rolls. 2.2 is the normal speed, 4.4 is twice as fast.
 	#Range: 0.1 ~ 20.0
 	rollSpeedMultiplier = 2.2
 	#Taming succeeds with a 1-in-N chance per food item.
 	#Range: 1 ~ 100
 	tameChance = 3
-	#Damage dealt by a tamed rolly polly's rolling bowling attack.
+	#Damage dealt by a rolling rolly polly at 4 blocks a second. Faster hits harder: its own charge (11 blocks a second) does about 2.75 times this.
 	#Range: 0.0 ~ 1024.0
 	bowlingDamage = 3.0
-	#Knockback strength of a tamed rolly polly's rolling bowling attack.
+	#How far a rolling rolly polly throws what it hits.
 	#Range: 0.0 ~ 20.0
 	bowlingKnockback = 0.8
 	#Base armor value.
@@ -850,30 +669,6 @@ antsStealFromChests = true
 	#Base experience reward.
 	#Range: 0 ~ 100000
 	xpReward = 50
-	#Ticks for the attack animation window.
-	#Range: 1 ~ 400
-	attackAnimTicks = 18
-	#Tick during the attack animation when damage is applied.
-	#Range: 0 ~ 400
-	attackDamageTick = 9
-	#Ticks between petrifying gaze attempts.
-	#Range: 0 ~ 20000
-	hissCooldownTicks = 600
-	#Forward bite reach in blocks measured from the basilisk's center.
-	#Range: 0.0 ~ 128.0
-	attackReach = 3.0
-	#Range in blocks for petrifying gaze checks.
-	#Range: 0.0 ~ 128.0
-	gazeRange = 12.0
-	#Dot threshold for the player gaze check.
-	#Range: -1.0 ~ 1.0
-	gazeDotThreshold = 0.64
-	#Dot threshold for the Basilisk facing check.
-	#Range: -1.0 ~ 1.0
-	gazeFacingThreshold = 0.45
-	#Ticks a player must keep looking to trigger petrification.
-	#Range: 0 ~ 2000
-	hissChargeTicks = 30
 	#Ticks the Paralyzed effect lasts on players.
 	#Range: 0 ~ 20000
 	playerParalyzeTicks = 50
@@ -886,6 +681,18 @@ antsStealFromChests = true
 	#Ticks the prey petrify effect lasts.
 	#Range: 0 ~ 20000
 	preyPetrifyTicks = 200
+	#How far the petrifying stare reaches along its line of sight (the pink cone), in blocks.
+	#Range: 0.0 ~ 128.0
+	stareRange = 32.0
+	#Damage when the slither rush runs into you. The bite at the end of the rush uses attackDamage.
+	#Range: 0.0 ~ 1024.0
+	rushDamage = 16.0
+	#Damage of a direct hit from the venom spit, on top of Poison II. Where it lands it leaves a small poison cloud.
+	#Range: 0.0 ~ 1024.0
+	spitDamage = 6.0
+	#Damage of the tail sweep (second half of the fight).
+	#Range: 0.0 ~ 1024.0
+	sweepDamage = 18.0
 
 [lucid]
 	#Attack range in blocks. The Lucid fires its gravity blast when a target enters this radius.
@@ -1008,15 +815,6 @@ antsStealFromChests = true
 	#Maximum number of living Manticores a single Queen may keep summoned.
 	#Range: 1 ~ 200
 	queenSummonCap = 6
-	#Ticks between Queen Manticore summon attempts.
-	#Range: 20 ~ 200000
-	queenSummonCooldownTicks = 800
-	#Maximum Manticores created by one Queen summon attempt.
-	#Range: 1 ~ 32
-	queenSummonCount = 2
-	#Maximum horizontal distance from the Queen used for Manticore spawn positions.
-	#Range: 4.0 ~ 128.0
-	queenSummonRange = 24.0
 
 [jerry]
 	#Infant Jerry max health.
@@ -1070,13 +868,13 @@ antsStealFromChests = true
 [herculesBeetle]
 	#Base max health.
 	#Range: 1.0 ~ 32768.0
-	health = 500.0
+	health = 1000.0
 	#Base melee damage for ground and flying attacks.
 	#Range: 0.0 ~ 1024.0
-	attackDamage = 30.0
+	attackDamage = 45.0
 	#AOE impact damage dealt when a charge collides.
 	#Range: 0.0 ~ 1024.0
-	chargeDamage = 40.0
+	chargeDamage = 60.0
 	#Range in blocks a player must be within for the Hercules Beetle to be able to take damage. Prevents cheesing it from outside its aggro range.
 	#Range: 1.0 ~ 256.0
 	damageRange = 25.0
@@ -1089,6 +887,12 @@ antsStealFromChests = true
 	#Cooldown multiplier for the Glimmer Hercules Beetle's cry, attack and charge cooldowns (lower = more often).
 	#Range: 0.05 ~ 10.0
 	glimmerCooldownMultiplier = 0.65
+	#How much of the armor and Protection reduction the boss fight ignores. 0 leaves armor as it is, 1 ignores it.
+	#Range: 0.0 ~ 1.0
+	armorPierce = 0.35
+	#The largest share of a target's max health one hit can take, after armor. 1 turns the limit off.
+	#Range: 0.05 ~ 1.0
+	mostHealthPerHit = 0.45
 
 [toreterror]
 	#Base max health.
@@ -1133,4 +937,109 @@ antsStealFromChests = true
 	#Knockback strength when a Water Bomb hits an entity.
 	#Range: 0.0 ~ 10.0
 	waterBombKnockback = 1.2
+
+[antzilla]
+	#Base max health.
+	#Range: 1.0 ~ 100000.0
+	health = 3600.0
+	#Base attack damage. Each attack deals a share of this, from a twentieth for acid to triple for the meltdown.
+	#Range: 0.0 ~ 1024.0
+	attackDamage = 45.0
+	#Base armor value.
+	#Range: 0.0 ~ 1024.0
+	armor = 10.0
+	#Base follow range.
+	#Range: 1.0 ~ 256.0
+	followRange = 96.0
+	#Experience dropped when he dies.
+	#Range: 0 ~ 100000
+	xpReward = 500
+	#Attacker distance in blocks at which Antzilla takes full damage. Damage falls off beyond this and reaches zero at 1.6 times this range.
+	#Range: 1.0 ~ 256.0
+	damageRange = 40.0
+	#If true, Antzilla carves his arena out of the ground when he arrives, and his meltdown leaves a crater. The crater also needs the mobGriefing game rule, the arena does not. If false, summoning him needs an open space.
+	breaksBlocks = true
+	#Chance that Antzilla answers the last Cavaryn horde in place of its Hercules Beetles.
+	#Range: 0.0 ~ 1.0
+	hordeChance = 0.02
+	#Ticks a horde Antzilla stays before going back underground. 12000 ticks = 10 minutes.
+	#Range: 200 ~ 1000000
+	hordeTimeoutTicks = 12000
+	#Multiplier for how hard his steps and slams shake the camera. 0 turns it off.
+	#Range: 0.0 ~ 2.0
+	shakeScale = 1.0
+	#Multiplier for how many particles his attacks make.
+	#Range: 0.0 ~ 2.0
+	particleScale = 1.0
+	#How many ants each worn piece of Antzilla armor adds to the wearer's swarm.
+	#Range: 1 ~ 16
+	armorAntsPerPiece = 3
+	#Extra movement speed while riding a full swarm, as a fraction of normal speed. Smaller swarms give less.
+	#Range: 0.0 ~ 2.0
+	armorRideSpeed = 0.4
+	#Damage the swarm deals every half second to a mob it was sent to attack.
+	#Range: 0.0 ~ 100.0
+	armorBiteDamage = 2.0
+	#How long an ant bridge holds, in ticks.
+	#Range: 20 ~ 1200
+	armorBridgeTicks = 160
+	#Speed in blocks per second of the ant wave a full set can ride. Plain sprinting is 5.6.
+	#Range: 6.0 ~ 40.0
+	armorWaveSpeed = 18.0
+	#Damage the ant wave deals to each mob it runs over, at most twice a second.
+	#Range: 0.0 ~ 1024.0
+	armorWaveDamage = 12.0
+	#If true, the ant wave smashes trees, buildings and other blocks in its path. It climbs natural ground instead. Also needs the mobGriefing game rule.
+	armorWaveBreaksBlocks = true
+
+[mobGear]
+	#If true, zombies and skeletons spawn with iron, diamond, netherite or Ultimate gear to match the armor of nearby players.
+	scalingEnabled = false
+	#Chance for a zombie or skeleton that gets scaled gear to spawn riding a hoverboard. Multiplied by the difficulty multiplier.
+	#Range: 0.0 ~ 1.0
+	hoverboardChance = 0.08
+	#Chance for each of the chestplate, leggings and boots slots to be filled. Rolled per slot.
+	#Range: 0.0 ~ 1.0
+	slotChance = 0.6
+	#Chance for the helmet slot to be filled. Kept lower because helmets stop undead burning in daylight.
+	#Range: 0.0 ~ 1.0
+	helmetChance = 0.3
+	#Chance for each piece to be one tier below the players' tier.
+	#Range: 0.0 ~ 1.0
+	lowerTierChance = 0.25
+	#Chance for an unarmed zombie to spawn with a sword of the same tier. Never better than netherite.
+	#Range: 0.0 ~ 1.0
+	weaponChance = 0.25
+	#If true, Ultimate Armor on mobs has the same innate Protection as the player's. Does nothing if ultimateArmor.comesEnchanted is off.
+	ultimateEnchanted = true
+	#Multiplies every mob gear chance on Easy.
+	#Range: 0.0 ~ 10.0
+	easyChanceMultiplier = 0.5
+	#Multiplies every mob gear chance on Hard.
+	#Range: 0.0 ~ 10.0
+	hardChanceMultiplier = 1.25
+	#Multiplies every mob gear chance when an addon sets a difficulty above Hard.
+	#Range: 0.0 ~ 10.0
+	extremeChanceMultiplier = 1.5
+	#Chance on Hard for each piece to be one tier above the players' tier.
+	#Range: 0.0 ~ 1.0
+	hardHigherTierChance = 0.1
+	#Chance for each piece to be one tier above the players' tier when an addon sets a difficulty above Hard.
+	#Range: 0.0 ~ 1.0
+	extremeHigherTierChance = 0.25
+	#Players within this many blocks count. The least armored one sets the tier.
+	#Range: 1.0 ~ 256.0
+	playerRange = 64.0
+	#Player armor plus armor toughness needed for iron gear. A full iron set is 15.
+	#Range: 0.0 ~ 4096.0
+	ironScore = 10.0
+	#Player armor plus armor toughness needed for diamond gear. A full diamond set is 28.
+	#Range: 0.0 ~ 4096.0
+	diamondScore = 22.0
+	#Player armor plus armor toughness needed for netherite gear. A full netherite set is 32.
+	#Range: 0.0 ~ 4096.0
+	netheriteScore = 30.0
+	#Player armor plus armor toughness needed for Ultimate gear. A full Ultimate set is 36.
+	#Range: 0.0 ~ 4096.0
+	ultimateScore = 35.0
 

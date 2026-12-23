@@ -7,8 +7,6 @@
 	#Strength of the Elythia lavender shadow tint, from 0.0 to 1.0.
 	#Range: 0.0 ~ 1.0
 	dreamShadowsStrength = 1.0
-	#Whether rain in Elythia is purple and falls slowly. Client-side visual only.
-	purpleRain = true
 	#Whether water in Elythia is clearer and tinted turquoise. Client-side visual only.
 	clearWater = true
 	#Whether brown ant trips to Elythia play the Descent, sinking into a void and gliding down from the sky, and trips home play the Waking.
@@ -78,11 +76,6 @@
 		#Largest radius in blocks for a nerd pole torch. Applies to newly generated poles. Treated as the minimum if set lower than it.
 		#Range: 1 ~ 128
 		wildZoneMaxRadius = 72
-
-[dreamSand]
-	#Multiplier applied to dream sand's falling-block gravity, i.e. how slowly it falls as a block.
-	#Range: 0.0 ~ 16.0
-	fallingBlockGravityMultiplier = 0.4
 
 [ichor]
 	#If true, players submerged in ichor receive a Wither effect.
@@ -182,10 +175,8 @@
 [world]
 	#If false, duplicator trees do not generate and duplicator saplings produce nothing.
 	duplicatorTreeEnabled = true
-	#If false, Myrmite and Broodstone fossils no longer generate. Existing fossils still smelt into spawn eggs.
+	#If false, Crystallized Amber no longer generates in Cavaryn.
 	fossilsEnabled = true
-	#Entity ids fossils can never contain. Use modid:* to exclude every entity from a mod. Fossils that already hold a blacklisted entity are rerolled to an allowed one.
-	fossilEntityBlacklist = ["minecraft:ender_dragon", "minecraft:wither", "minecraft:elder_guardian", "minecraft:warden", "antarchy:alpha_mantis", "antarchy:brutalfly", "antarchy:emperor_scorpion", "antarchy:hercules_beetle", "antarchy:kraken", "antarchy:toreterror", "antarchy:king", "antarchy:queen", "antarchy:prince", "antarchy:princess"]
 	#Whether glow vines can be placed and survive when attached under leaf blocks.
 	glowVinesUnderLeaves = true
 	#If true, empty collision plants like grass do not block melee target picking.

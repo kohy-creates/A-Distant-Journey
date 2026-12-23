@@ -196,11 +196,6 @@ LootJS.modifiers((event) => {
 			pool.addLoot(LootEntry.of('carved_pumpkin').when(c => c.randomChance(0.5)));
 		});
 
-	event.addEntityLootModifier(['witherstormmod:sickened_iron_golem'])
-		.pool(pool => {
-			pool.addLoot(LootEntry.of('witherstormmod:tainted_carved_pumpkin').when(c => c.randomChance(0.5)));
-		});
-
 	// Aether: Redux
 	event.addEntityLootModifier([
 		'aether:swet',
@@ -372,23 +367,124 @@ LootJS.modifiers((event) => {
 
 	event.addEntityLootModifier('minecraft:ghast')
 		.removeLoot('mynethersdelight:ghasta')
+		.removeLoot('gunpowder')
+		.pool(pool => {
+			pool.addLoot(LootEntry.of('gunpowder').limitCount([2, 6]).applyLootingBonus([0, 2]));
+		})
 		.pool(pool => {
 			pool.rolls(1);
-			pool.addLoot(LootEntry.of('travelersbackpack:ghast').when(c => c.randomChanceWithLooting(0.05, 0.025)));
+			pool.addLoot(LootEntry.of('travelersbackpack:ghast').when(c => c.randomChanceWithLooting(0.025, 0.025)));
 		})
 		.pool(pool => {
 			pool.addLoot(LootEntry.of('twilightforest:experiment_115').when(c => c.randomChanceWithLooting(0.1, 0.05) && c.customCondition(fromChapter(3))));
-		})
-		.pool(pool => {
-			pool.addLoot(LootEntry.of('mynethersdelight:ghasta').when(c => c.randomChanceWithLooting(0.5, 0.25)));
 		});
 
+	event.addEntityLootModifier('minecraft:creeper')
+		.removeLoot(ItemFilter.ALWAYS_TRUE)
+		.pool(pool => {
+			pool.addLoot(LootEntry.of('gunpowder').limitCount([0, 4]).applyLootingBonus([0, 2]));
+		})
+		.pool(pool => {
+			pool.addLoot(LootEntry.of('#creeper_drop_music_discs').when(c => c.or(
+				or => {
+					or.randomChanceWithLooting(0.02, 0.005);
+					or.matchEntity(entity => entity.anyType('#skeletons'));
+				}
+			)));
+		});
+
+	// Mutant Monsters
 	event.addEntityLootModifier('mutantmonsters:mutant_creeper')
+		.pool(pool => {
+			pool.addLoot(LootEntry.of('gunpowder').limitCount([4, 10]).applyLootingBonus([0, 4]));
+		})
+		.pool(pool => {
+			pool.addLoot(LootEntry.of('savage_and_ravage:creeper_spores').limitCount([9, 16]).applyLootingBonus([0, 5]));
+		})
 		.pool(pool => {
 			pool.rolls(1);
 			pool.addLoot(LootEntry.of('travelersbackpack:creeper').when(c => c.randomChanceWithLooting(0.15, 0.075)));
 		});
 
+	// Twilight Forest
+	event.addEntityLootModifier('twilightforest:skeleton_druid')
+		.pool(pool => {
+			pool.rolls(1);
+			pool.addLoot(LootEntry.of('twilightforest:steeleaf_ingot')
+				.limitCount([1, 2])
+				.applyLootingBonus([0, 1])
+				.when(c => c.randomChanceWithLooting(0.25, 0.0833))
+			);
+		});
+
+	event.addEntityLootModifier('twilightforest:carminite_ghastguard')
+		.removeLoot(ItemFilter.ALWAYS_TRUE)
+		.pool(pool => {
+			pool.addLoot(LootEntry.of('ghast_tear').limitCount([0, 2]))
+		});
+
+	event.addEntityLootModifier('twilightforest:carminite_ghastling')
+		.removeLoot(ItemFilter.ALWAYS_TRUE);
+
+	event.addEntityLootModifier('twilightforest:fire_beetle')
+		.removeLoot(ItemFilter.ALWAYS_TRUE)
+		.pool(pool => {
+			pool.addLoot(LootEntry.of('blaze_powder').limitCount([0, 2]).applyLootingBonus([0, 1]));
+		});
+
+	// Cracker's Wither Storm
+	event.addEntityLootModifier([
+		'witherstormmod:sickened_zombie',
+		'witherstormmod:sickened_skeleton',
+		'witherstormmod:sickened_spider',
+		'witherstormmod:sickened_creeper',
+		'witherstormmod:sickened_villager',
+		'witherstormmod:sickened_phantom',
+		'witherstormmod:sickened_chicken',
+		'witherstormmod:sickened_parrot',
+		'witherstormmod:sickened_wolf',
+		'witherstormmod:sickened_cat',
+		'witherstormmod:sickened_bee',
+		'witherstormmod:sickened_cow',
+		'witherstormmod:sickened_mushroom_cow',
+		'witherstormmod:sickened_pillager',
+		'witherstormmod:sickened_vindicator',
+		'witherstormmod:sickened_iron_golem',
+		'witherstormmod:sickened_pig',
+		'witherstormmod:sickened_snow_golem',
+	])
+		.pool(pool => {
+			pool.addLoot(LootEntry.of('witherstormmod:tainted_dust')
+				.when(c => c.randomChanceWithLooting(0.2, 0.05))
+				.limitCount([1, 2])
+				.applyLootingBonus([0, 1])
+			)
+		})
+		.pool(pool => {
+			pool.addLoot(LootEntry.of('terra_curio:holy_water').when(c => c.randomChance(0.01)))
+		});
+
+	event.addEntityLootModifier(['witherstormmod:sickened_iron_golem'])
+		.pool(pool => {
+			pool.addLoot(LootEntry.of('witherstormmod:tainted_carved_pumpkin').when(c => c.randomChance(0.5)));
+		});
+
+	event.addEntityLootModifier('witherstormmod:sickened_creeper')
+		.removeLoot('witherstormmod:withered_flesh')
+		.removeLoot('gunpowder')
+		.pool(pool => {
+			pool.addLoot(LootEntry.of('gunpowder').limitCount([0, 4]).applyLootingBonus([0, 2]));
+		})
+		.pool(pool => {
+			pool.addLoot(LootEntry.of('#creeper_drop_music_discs').when(c => c.or(
+				or => {
+					or.randomChanceWithLooting(0.02, 0.005);
+					or.matchEntity(entity => entity.anyType('#skeletons'));
+				}
+			)));
+		});
+
+	// Alex's Caves
 	event.addEntityLootModifier('alexscaves:magnetron')
 		.pool(pool => {
 			pool.rolls(0);
@@ -637,21 +733,16 @@ LootJS.modifiers((event) => {
 		return `mcdw:${type}_${item}`;
 	}
 
-	event.addEntityLootModifier('twilightforest:skeleton_druid')
-		.pool(pool => {
-			pool.rolls(1);
-			pool.addLoot(LootEntry.of('twilightforest:steeleaf_ingot')
-				.limitCount([1, 2])
-				.applyLootingBonus([0, 1])
-				.when(c => c.randomChanceWithLooting(0.25, 0.0833))
-			);
-		})
-
 	event.addEntityLootModifier('minecraft:witch')
 		.removeLoot(mcdw('glaive', 'cackling_broom'))
+		.removeLoot('redstone')
 		.pool(pool => {
 			pool.rolls(1);
 			pool.addLoot(LootEntry.of(mcdw('glaive', 'cackling_broom')).when(c => c.randomChanceWithLooting(0.05, 0.025)))
+		})
+		.pool(pool => {
+			pool.rolls(1);
+			pool.addLoot(LootEntry.of('redstone').limitCount([4, 8]).applyLootingBonus([0, 3]))
 		});
 
 	event.addLootTableModifier('chests/end_city_treasure')
@@ -691,37 +782,6 @@ LootJS.modifiers((event) => {
 	event.addEntityLootModifier(['pillager', 'witherstormmod:sickened_pillager'])
 		.pool(pool => {
 			pool.addLoot(LootEntry.of('galosphere:palladium_nugget').limitCount([1, 2]).when(c => c.randomChanceWithLooting(0.4, 0.1)))
-		});
-
-	event.addEntityLootModifier([
-		'witherstormmod:sickened_zombie',
-		'witherstormmod:sickened_skeleton',
-		'witherstormmod:sickened_spider',
-		'witherstormmod:sickened_creeper',
-		'witherstormmod:sickened_villager',
-		'witherstormmod:sickened_phantom',
-		'witherstormmod:sickened_chicken',
-		'witherstormmod:sickened_parrot',
-		'witherstormmod:sickened_wolf',
-		'witherstormmod:sickened_cat',
-		'witherstormmod:sickened_bee',
-		'witherstormmod:sickened_cow',
-		'witherstormmod:sickened_mushroom_cow',
-		'witherstormmod:sickened_pillager',
-		'witherstormmod:sickened_vindicator',
-		'witherstormmod:sickened_iron_golem',
-		'witherstormmod:sickened_pig',
-		'witherstormmod:sickened_snow_golem',
-	])
-		.pool(pool => {
-			pool.addLoot(LootEntry.of('witherstormmod:tainted_dust')
-				.when(c => c.randomChanceWithLooting(0.2, 0.05))
-				.limitCount([1, 2])
-				.applyLootingBonus([0, 1])
-			)
-		})
-		.pool(pool => {
-			pool.addLoot(LootEntry.of('terra_curio:holy_water').when(c => c.randomChance(0.01)))
 		});
 
 	event.addLootTableModifier('artifacts:chests/campsite_chest')
@@ -892,8 +952,6 @@ LootJS.modifiers((event) => {
 			);
 		});
 
-	event.addEntityLootModifier('twilightforest:raven')
-		.removeLoot(ItemFilter.ALWAYS_TRUE);
 	event.addEntityLootModifier('alexsmobs:crow')
 		.removeLoot('feather')
 		.pool(pool => {
@@ -905,7 +963,7 @@ LootJS.modifiers((event) => {
 	event.addLootTableModifier('minecraft:chests/simple_dungeon')
 		.pool(pool => {
 			pool.addLoot(
-				LootEntry.of('antarchy:portal_gun')
+				LootEntry.of('portal_gun:portal_gun')
 					.when(c => {
 						c.randomChance(0.06);
 						c.customCondition(fromChapter(2));

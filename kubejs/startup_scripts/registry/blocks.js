@@ -284,14 +284,6 @@ StartupEvents.registry('block', registry => {
 		.soundType(SoundType.STONE)
 		.displayName('Command Block?');
 
-	registry.create('legacy/dirt')
-		.hardness(0.5)
-		.resistance(0.5)
-		.mapColor('dirt')
-		.soundType(SoundType.GRAVEL)
-		.tagBlock('mineable/shovel')
-		.displayName('Ancient Dirt');
-
 	registry.create('legacy/gravel', 'falling')
 		.hardness(0.6)
 		.resistance(0.6)

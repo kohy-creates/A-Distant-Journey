@@ -12,7 +12,7 @@ const ItemTraits = {
 			remove: []
 		},
 		'consumable': {
-			'add': [
+			add: [
 				/_spawn_egg$/,
 			]
 		}

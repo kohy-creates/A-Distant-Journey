@@ -3,7 +3,7 @@ NetworkEvents.dataReceived('sync_effects_client', event => {
 	const player = event.getPlayer();
 	const level = player.getLevel();
 	const entity = player.level.getEntity(UUID.fromString(data.entityUuid));
-	if (!entity) { return; }
+	if (!entity) return;
 	const activeEffects = entity.getActiveEffects();
 	const effects = [];
 	for (let effectInstance of activeEffects) {

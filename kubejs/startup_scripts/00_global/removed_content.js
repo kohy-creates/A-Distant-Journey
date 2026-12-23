@@ -641,7 +641,9 @@ const RemovedContent = {
 		'quark:glass_item_frame',
 		'buzzier_bees:grizzly_bear',
 		'vinery:wandering_winemaker',
-		'vinery:mule'
+		'vinery:mule',
+		'majruszsdifficulty:creeperling',
+		'twilightforest:raven'
 	]
 };
 

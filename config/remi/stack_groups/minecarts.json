@@ -3,7 +3,6 @@
 	"type": "remi:group",
 	"name": "Minecarts",
 	"contents": [
-		"antarchy:diamond_minecart",
 		"botania:pool_minecart",
 		"create:chest_minecart_contraption",
 		"create:furnace_minecart_contraption",

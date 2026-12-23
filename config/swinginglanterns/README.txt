@@ -2,6 +2,7 @@ Swinging Lanterns configuration
 
 Files:
 - swinginglanterns.json: main gameplay settings.
+- addons.json: bells, hanging signs, hanging chains, and any add-on's blocks.
 - lantern_overrides.json: force-enable or force-disable lantern support.
 - raycast_ignored_blocks.json: blocks ignored by wind raycasts.
 
@@ -52,6 +53,15 @@ swinginglanterns.json
   the server, so on a vanilla server you are pushed back out and the setting has
   no effect at all - the in-game toggle says so next to the option when that is
   the case. Everything else the physics does works on any server.
+
+addons.json
+- One entry per kind of block, under "types": "swingingbells:bell",
+  "swingingsigns:hanging_sign" and "swingingchains:chain" come with the mod.
+- enabled: false leaves the block as the game made it: it does not swing, and
+  nobody walks through it. To swing lanterns only, set it to false in all three.
+- windPercent, pushPercent: 0 to 200. How far the wind and pushes move it.
+- playerPassThrough (bells and chains): whether players walk through it. A server
+  running this mod reads its own copy of this file for it.
 
 Aurora's Lanterns
 - Its hanging lanterns (amethyst, redstone) swing like any other lantern.

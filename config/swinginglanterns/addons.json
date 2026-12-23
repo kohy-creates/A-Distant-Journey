@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "types": {
+    "swingingbells:bell": {
+      "enabled": true,
+      "windPercent": 100,
+      "pushPercent": 100,
+      "playerPassThrough": true
+    },
+    "swingingsigns:hanging_sign": {
+      "enabled": true,
+      "windPercent": 100,
+      "pushPercent": 100,
+      "playerPassThrough": true
+    },
+    "swingingchains:chain": {
+      "enabled": true,
+      "windPercent": 100,
+      "pushPercent": 100,
+      "playerPassThrough": true
+    }
+  }
+}

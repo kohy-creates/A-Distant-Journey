@@ -575,13 +575,13 @@ const TooltipEdits = {
 	]
 };
 
-const addedCurioTooltips = new Set();
-
 function syncCurioTooltips() {
-	console.log('Syncing Curio Tooltips...', `${Object.keys(global.curioTooltips).length} tooltips found`);
-	for (const [id, tooltip] of Object.entries(global.curioTooltips)) {
-		if (addedCurioTooltips.has(id)) continue;
+	let curioTooltips = JsonIO.read('kubejs/assets/curio_tooltips.json');
+	console.log('Syncing Curio Tooltips...', `${Object.keys(curioTooltips).length} tooltips found`);
+	for (const [id, tooltip] of Object.entries(curioTooltips)) {
 		addedCurioTooltips.add(id);
 		TooltipEdits.TIP_CONFIG.push({ items: id, text: tooltip });
 	}
 }
+
+syncCurioTooltips();
