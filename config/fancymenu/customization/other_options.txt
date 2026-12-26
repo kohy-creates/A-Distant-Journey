@@ -3,14 +3,14 @@ type = fancymenu_layout
 layout-meta {
   identifier = other_options
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1797634428821
+  last_edited_time = 1798315817901
   is_enabled = true
   widget_identifier_revision = 2
   randommode = false
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  [loading_requirement_container_meta:fdc76bbd-bad4-437d-9362-3f8c540637ff-1797634418812] = [groups:][instances:]
+  [loading_requirement_container_meta:c0f147fc-aec4-4188-a574-b6b589454354-1798315816246] = [groups:][instances:]
 }
 
 menu_background {
@@ -662,8 +662,8 @@ element {
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1200
-  auto_sizing_base_gui_scale = 0.0
+  auto_sizing_base_screen_height = 1080
+  auto_sizing_base_gui_scale = 3.0
   sticky_anchor = false
   anchor_point = mid-centered
   x = 6
@@ -749,7 +749,7 @@ element {
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
   auto_sizing_base_screen_height = 1080
-  auto_sizing_base_gui_scale = 0.0
+  auto_sizing_base_gui_scale = 3.0
   sticky_anchor = false
   anchor_point = mid-centered
   x = 6
@@ -834,7 +834,7 @@ element {
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1200
+  auto_sizing_base_screen_height = 1080
   auto_sizing_base_gui_scale = 3.0
   sticky_anchor = false
   anchor_point = mid-centered
@@ -920,12 +920,12 @@ element {
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1200
-  auto_sizing_base_gui_scale = 0.0
+  auto_sizing_base_screen_height = 1080
+  auto_sizing_base_gui_scale = 3.0
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -100
-  y = 0
+  x = -206
+  y = -25
   width = 200
   height = 20
   stay_on_screen = true
@@ -1108,7 +1108,7 @@ element {
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1200
+  auto_sizing_base_screen_height = 1080
   auto_sizing_base_gui_scale = 3.0
   sticky_anchor = false
   anchor_point = mid-centered
@@ -1449,18 +1449,18 @@ element {
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1200
+  auto_sizing_base_screen_height = 1080
   auto_sizing_base_gui_scale = 3.0
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -206
-  y = -25
+  x = -101
+  y = 3
   width = 200
   height = 20
   stay_on_screen = true
   element_loading_requirement_container_identifier = 8c28764c-de2f-4c44-89a0-5ac90d15c6b1-1748035557700
-  [loading_requirement_container_meta:8c28764c-de2f-4c44-89a0-5ac90d15c6b1-1748035557700] = [groups:][instances:bf600892-cd83-4242-b97c-4c8b2b2e3678-1797634423480;]
-  [loading_requirement:drippy_is_game_startup_loading][requirement_mode:if][req_id:bf600892-cd83-4242-b97c-4c8b2b2e3678-1797634423480] = 
+  [loading_requirement_container_meta:8c28764c-de2f-4c44-89a0-5ac90d15c6b1-1748035557700] = [groups:][instances:193d0573-e7d9-429d-81d7-73fb9c53ad66-1798315783421;]
+  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:193d0573-e7d9-429d-81d7-73fb9c53ad66-1798315783421] = ["mode":"equals","number":"1","compare_with":"2"]$
   enable_parallax = false
   invert_parallax = false
   animated_offset_x = 0

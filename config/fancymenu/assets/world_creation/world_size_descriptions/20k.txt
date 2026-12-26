@@ -1,2 +1,3 @@
-&bWorld border&r starts &310 &3000 &3blocks&r away in any direction from the center of the world.
-%#FFEE00%*The default%#% %#FF00FF%**ADJ**%#% %#FFEE00%experience!*%#%
+&bWorld border&r starts &310 &3000 &3blocks&r away in any direction from the center of the world (20k x 20k).
+%#888888%*You can actually conquer the entire world now!*%#%
+%#FFEE00%*The intended%#% %#FF00FF%**ADJ**%#% %#FFEE00%experience!*%#%

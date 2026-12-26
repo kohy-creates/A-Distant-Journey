@@ -1,2 +1,3 @@
-&bWorld &bborder&r starts &35 &3000 &3blocks&r away in any direction from the center of the world.
-%#888888%*Nothing too special about this one.*%#%
+&bWorld &bborder&r starts &35 &3000 &3blocks&r away in any direction from the center of the world (10k x 10k).
+%#888888%*Nothing too special about this one. It's just smaller*%#%
+%#FF0000%*You might not get every biome in this world*%#%

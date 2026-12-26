@@ -1,0 +1,1 @@
+%!!smallcaps%%#a0a0a0%{"placeholder":"file_text","values":{"path_or_url":"/config/fancymenu/assets/loading/texts/random_text.txt","mode":"all","separator":"\n","last_lines":"1"}}...%#%%!!%

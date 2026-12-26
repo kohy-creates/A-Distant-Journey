@@ -1,2 +1,3 @@
-&bWorld &bborder&r starts &330 &3million &3blocks&r away in any direction from the center of the world. 
+&bWorld &bborder&r starts &330 &3million &3blocks&r away in any direction from the center of the world (60m x 60m).
 %#888888%*Regular, infinite world. No catch here.*%#%
+%#888888%*For those who want to have absolutely endless possibilities*%#%

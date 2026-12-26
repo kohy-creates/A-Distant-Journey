@@ -1,0 +1,215 @@
+grass blocks
+dirt
+stone
+cobblestone
+oak planks
+birch planks
+diorite
+granite
+andesite
+dripstone
+amethyst
+budding amethyst
+oak trees
+birch trees
+spruce trees
+jungle trees
+trumpet trees
+ancient trees
+sakura trees
+skyroot trees
+dark oak trees
+acacia trees
+cherry trees
+bamboo
+atlases
+entity variants
+functions
+predicates
+loot tables
+sounds
+textures
+item models
+block models
+misc models
+blockstates
+achievements
+gay stuff
+lesbian stuff
+smart people
+paintings
+vectors
+squares
+triangles
+spheres
+cones
+cubes
+items
+blocks
+ducks
+butterflys
+cows
+pigs
+sheep
+pands
+skeletons
+endermen
+creepers
+phantom creepers
+mutant mobs
+zombies
+wolves
+cats
+fish
+snow golems
+iron golems
+copper golems
+potions
+anditodes
+brewing stands
+lapiz lazuli
+enchantments
+cauldrons
+sparkles
+explosions
+nonsense
+the Ender Dragon
+the Red Dragon
+the moon
+crops
+candles
+runes
+spaghetti code
+normal code
+books
+writable books
+written books
+Herobrine
+Entity 303
+Entity Zero
+the flow of time
+time and space
+food
+drinks
+lore
+stories
+creations
+glitter
+gravity
+anti-gravity
+bugs
+FPS
+stars
+random stuff
+pumpkins
+melons
+wheat
+carrots
+flax
+beetroots
+inventories
+tears of joy
+ghast tears
+souls
+laws of physics
+hardcore mode
+secrets
+mysteries
+dramatic lore
+cobwebs
+bioluminescent mushrooms
+loading_screen.txt
+RAM consumption
+reasons
+raspberries
+strawberries
+apples
+blueberries
+melons
+mana berries
+furries
+femboys
+normal people
+autism
+this pack lowkey
+your CPU
+your GPU
+confusion
+anger
+guilt
+joy
+sadness
+anxiety
+depression
+fursuits
+money
+drugs
+chains on my chest
+that vintage celine
+diamond grills
+champaing bottles
+swagger
+swagger I bleed
+type 1 diabetes
+type 2 diabetes
+med schools
+universities
+larp
+roleplaying
+nurses
+doctors
+armors
+masks
+swords
+pickaxes
+axes
+shovels
+hoes
+tridents
+spears
+daggers
+knives
+uranium
+redstone
+gold
+iron
+diamonds
+DIAMONDS
+emeralds
+netherite
+ancient debris
+netherrack
+blackstone
+nether update
+color update
+update aquatic
+horse update
+spooky scary skeletons
+wither skeletons
+the Wither
+the Warden
+the wives
+the husbands
+item frames
+glow item frames
+glow squids
+roses
+dandelions
+cornflowers
+azure bluets
+dry grass
+tall grass
+tall ferns
+ferns
+moss carpets
+spore blossoms
+blaze rods
+ender pearls
+balls
+slime balls
+horse urine
+estrogen
+bandaids
+concrete
+asbestos
+sushi
