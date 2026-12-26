@@ -4,7 +4,9 @@
 	"features": [
 		"kohara:underground/ore_cinnabar_lower",
 		"kohara:underground/ore_cinnabar_upper",
-		"kohara:underground/ore_grimite"
+		"kohara:underground/ore_grimite",
+		"kohara:underground/ore_mud",
+		"kohara:underground/ore_clay"
 	],
 	"step": "underground_ores"
 }

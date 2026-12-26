@@ -1,0 +1,62 @@
+{
+    "type": "minecraft:no_bonemeal_flower",
+    "config": {
+        "tries": 24,
+        "xz_spread": 3,
+        "y_spread": 1,
+        "feature": {
+            "feature": {
+                "config": {
+                    "to_place": {
+                        "type": "minecraft:simple_state_provider",
+                        "state": {
+                            "Name": "kubejs:wild_daybloom"
+                        }
+                    }
+                },
+                "type": "minecraft:simple_block"
+            },
+            "placement": [
+                {
+                    "type": "minecraft:block_predicate_filter",
+                    "predicate": {
+                        "type": "minecraft:all_of",
+                        "predicates": [
+                            {
+                                "type": "minecraft:would_survive",
+                                "offset": [
+                                    0,
+                                    0,
+                                    0
+                                ],
+                                "state": {
+                                    "Name": "kubejs:wild_daybloom"
+                                }
+                            },
+                            {
+                                "type": "minecraft:matching_block_tag",
+                                "offset": [
+                                    0,
+                                    -1,
+                                    0
+                                ],
+                                "tag": "clifftree:true_dirt"
+                            },
+                            {
+                                "type": "minecraft:matching_blocks",
+                                "offset": [
+                                    0,
+                                    0,
+                                    0
+                                ],
+                                "blocks": [
+                                    "minecraft:air"
+                                ]
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    }
+}

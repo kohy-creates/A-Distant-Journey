@@ -24,6 +24,9 @@
               },
               {
                 "Name": "minecraft:azure_bluet"
+              },
+              {
+                "Name": "rediscovered:rose"
               }
             ]
           }
@@ -41,12 +44,12 @@
               },
               {
                 "type": "minecraft:matching_block_tag",
-            "offset": [
-              0,
-              -1,
-              0
-            ],
-            "tag": "clifftree:true_dirt"
+                "offset": [
+                  0,
+                  -1,
+                  0
+                ],
+                "tag": "clifftree:true_dirt"
               }
             ]
           }
