@@ -5,7 +5,7 @@
 	"enableLightLevelOverlay": false,
 	// Changes the number of messages kept in chat history (100 in vanilla).
 	// DEFAULT: `100`
-	"maxChatHistory": 100,
+	"maxChatHistory": 400,
 	// If enabled, the chat history will not be cleared when you leave a server, and instead only be cleared when Minecraft is closed.
 	// DEFAULT: `false`
 	"keepChatHistory": true,

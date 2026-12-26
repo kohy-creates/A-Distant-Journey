@@ -87,6 +87,17 @@ Macaw's Lights and Lamps
   bracket, the bracket itself still, while physicsMacawsWallLanterns
   (swinginglanterns.json) is true. Set it to false, or forceDisable a wall lantern id
   ("mcwlights:chain_wall_lantern"), to keep them still.
+- Its iron, golden and copper chandeliers, large and small, swing under a block, a
+  chain or a hanging sign, on this client, while physicsModdedChandeliers
+  (swinginglanterns.json) is true. The plate on the ceiling stays where it is. Set it
+  to false, or forceDisable a chandelier id ("mcwlights:iron_chandelier"), to keep
+  them still. Its ceiling lights and fans are fixed to the ceiling and never swing.
+
+Decorative Lamps
+- Its iron, gold and copper chandeliers swing the same way, while
+  physicsModdedChandeliers is true. forceDisable a chandelier id to keep one still:
+  "decorativelamps:chandelier_basic_iron", or on 1.21.1, where the mod goes by
+  another id, "lamps:chandelier_basic_iron". Its other lamps stay still.
 
 Particles
 - Particles a swinging lantern gives off (flames, sparkles, redstone dust) follow

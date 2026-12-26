@@ -3,14 +3,19 @@ const trophyConfig = {
     overrides: {
         'minecraft:ghast': 15,
         'minecraft:creeper': 25,
-        'born_in_chaos_v1:phantom_creeper': 25,
-        'minecraft:iron_golem': 15,
+        'born_in_chaos_v1:phantom_creeper': 15,
+        'minecraft:iron_golem': 10,
+        'minecraft:copper_golem': 10,
+        'minecraft:snow_golem': 10,
+        'minecraft:slime': 100,
+        'minecraft:magma_cube': 100,
+
     },
     joinedProgress: {
         'born_in_chaos_v1:phantom_creeper_copy': 'born_in_chaos_v1:phantom_creeper',
         'majruszsdifficulty:giant': 'minecraft:giant'
     },
-    disableTrophiesFor: [],
+    disableTrophiesFor: [].concat(global.bossMobs),
     noTrophyMessageFor: []
 };
 

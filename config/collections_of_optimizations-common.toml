@@ -255,9 +255,9 @@
 	#Use the vanilla entity buffer source while no shader pack is loaded. Oculus installs its batched entity renderer on every level render whether or not shaders are on, and that renderer rebuilds a translucency graph per frame. With shaders off the profiler puts it at 1.6 percent of the render thread for no visual difference. Turning a shader pack on restores the batched path. Client.
 	skipBatchingWithoutShaders = true
 
-#Armour model patches.
+#Armor model patches.
 [armor]
-	#Reuse the baked model parts an armour item builds for itself instead of baking them again on every call. Eighty six armour items in this pack build a whole model from scratch each time the game asks what model they use, and asking happens several times a frame per worn piece. With asynchronous model loading installed each of those bakes parks the render thread until a worker finishes. The reuse is limited to models built inside an armour model lookup and is dropped on a resource reload. Client.
+	#Reuse the baked model parts an armor item builds for itself instead of baking them again on every call. Eighty six armor items in this pack build a whole model from scratch each time the game asks what model they use, and asking happens several times a frame per worn piece. With asynchronous model loading installed each of those bakes parks the render thread until a worker finishes. The reuse is limited to models built inside an armour model lookup and is dropped on a resource reload. Client.
 	cacheArmorModelBakes = true
 	#Remember the edge list of a block outline shape instead of walking the shape again every frame. The walk is the same work for the same block and the game repeats it once per frame for whatever you are looking at, which at a few hundred frames a second is a few hundred identical walks a second. The drawing itself is unchanged. Client.
 	cacheOutlineEdges = true
@@ -2654,4 +2654,9 @@
 [fdlib]
 	#Check finished boss music streams on the sound thread instead of the render thread. FDLib keeps a list of the streaming sounds it is timing, and at the end of every single frame it asks OpenAL about each of them from the render thread. Every other OpenAL call in the game is made from the sound thread, so whenever the audio mixer is busy the frame simply stops and waits for it, which shows up as small hitches while music or long sounds are playing. With this on the same check is handed to the sound thread, at most four times a second and only while FDLib is timing a stream, so the frame never waits on the audio mixer. Finished streams are forgotten up to a quarter of a second later than before. Turn it off for stock behaviour.
 	sweepSourcesOnSoundThread = true
+
+#Epic Fight patches.
+[epicfight]
+	#Stop a weapon trail if its joint no longer exists on the current armature. Epic Fight otherwise crashes while ticking the particle. Client.
+	discardInvalidTrails = true
 

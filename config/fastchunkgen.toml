@@ -1,5 +1,5 @@
 version = 3
-# (Default: 12) Worker threads used for chunk generation and IO.
+# (Default: 4) Worker threads used for chunk generation and IO.
 globalExecutorParallelism = "default"
 # (Default: 32) Highest view/render distance allowed (vanilla caps at 32, max 125). Higher values need more memory.
 maxViewDistance = 64
@@ -45,9 +45,9 @@ maxViewDistance = 64
 [ioSystem]
 	# (Default: true) Enable chunk IO optimizations.
 	optimizations = "default"
-	# (Default: 8192) Cached chunk writes before flushing to disk starts.
+	# (Default: 8192) Cached chunk writes before flushing to disk starts. Only used when replaceImpl is off.
 	chunkDataCacheSoftLimit = "default"
-	# (Default: 32768) Hard cap on cached chunk writes.
+	# (Default: 32768) Hard cap on cached chunk writes. Only used when replaceImpl is off.
 	chunkDataCacheLimit = "default"
 	# (Default: -1) Compression for newly saved chunks. -1 vanilla, 1 GZip, 2 Zlib, 3 none. Existing chunks stay readable.
 	chunkStreamVersion = "default"
@@ -55,10 +55,6 @@ maxViewDistance = 64
 	skipMissingExternalChunkDelete = "default"
 	# (Default: true) Write chunk section block palettes straight to NBT instead of through codecs. Same output.
 	directBlockStateEncoding = "default"
-	# (Default: false) Allocation-free chunk writer. Cannot fire Forge ChunkDataEvent.Save, so mods lose their per-chunk data. Back up first.
-	# Set to false for the following reasons: 
-	# Incompatible with architectury@9.2.14 (*) (defined in fastchunkgen) 
-	gcFreeChunkSerializer = "default"
 	# (Default: true) Use the rewritten IO implementation.
 	replaceImpl = "default"
 	# (Default: true) Load and unload chunks off the server thread.
@@ -67,10 +63,8 @@ maxViewDistance = 64
 	recoverFromErrors = "default"
 	# (Default: true) Fire Forge ChunkDataEvent.Save on async saves. Turning off may cause some data-loss.
 	fireForgeChunkDataEvents = "default"
-	# (Default: true) Fire Forge chunk data events and deserialize chunk capabilities on the server thread. Crash and data-loss risk on some mods.
+	# (Default: true) Fire Forge chunk data events and deserialize chunk capabilities on the server thread. Turning off risks crashes and data loss with some mods.
 	forgeChunkDataEventsOnMainThread = "default"
-	# (Default: true) Snapshot block entity NBT on the server thread when a chunk save starts. Disabling it WILL improve performance but will also cause many possible problems in modded environments.
-	serializeBlockEntitiesOnMainThread = "default"
 
 [vanillaWorldGenOptimizations]
 	# (Default: true) Cheaper random instances during world generation.
@@ -117,6 +111,8 @@ maxViewDistance = 64
 	writeNoiseDirectly = "default"
 	# (Default: true) Below the surface, where the surface rules only depend on height (deepslate, bedrock), apply them directly instead of tracking stone depth block by block. Checked against the full rules now and then, and switched off for good if it ever differs.
 	skipDeepSurfaceRules = "default"
+	# (Default: true) Reuse structure decoration groups and random spread positions.
+	optimizeStructureGeneration = "default"
 
 [threadedLighting]
 	# (Default: true) Run light updates on a dedicated thread.

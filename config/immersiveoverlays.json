@@ -1,21 +1,21 @@
 {
-  "version": 5,
+  "version": 6,
   "enabled": true,
   "avoid_overlapping": true,
-  "moved_by_effects": false,
+  "moved_by_effects": true,
   "require_item": true,
   "require_item_in_hand": false,
   "search_containers": true,
   "search_containers_for_containers": true,
-  "allow_blocks": false,
+  "allow_blocks": true,
   "allow_blocks_distance": 3,
   "render_background": true,
   "render_endcap": true,
   "hide_from_debug": true,
   "compass_enable": true,
-  "compass_vertical_position": 200,
+  "compass_vertical_position": 140,
   "compass_horizontal_position_left": false,
-  "compass_direction": true,
+  "compass_direction": false,
   "compass_single_line": false,
   "compass_direction_text_colour": 16755200,
   "compass_text_colour": 14737632,
@@ -23,7 +23,6 @@
   "compass_y_colour": 5635925,
   "compass_z_colour": 5592575,
   "compass_x_items": [
-    "kubejs:map_atlas",
     "minecraft:compass",
     "minecraft:recovery_compass",
     "spelunkery:magnetic_compass",
@@ -31,7 +30,6 @@
     "firmaciv:firmaciv_compass"
   ],
   "compass_y_items": [
-    "kubejs:map_atlas",
     "spelunkery:depth_gauge",
     "caverns_and_chasms:depth_gauge",
     "additionaladditions:depth_meter",
@@ -52,14 +50,13 @@
   "compass_z_blocks": [],
   "clock_enable": true,
   "clock_current_time": true,
-  "clock_day_count": true,
+  "clock_day_count": false,
   "clock_24_hour": true,
   "clock_seasons": true,
   "clock_text_colour": 14737632,
-  "clock_vertical_position": 145,
+  "clock_vertical_position": 85,
   "clock_horizontal_position_left": false,
   "clock_items": [
-    "mythicmetals:platinum_watch",
     "minecraft:clock"
   ],
   "clock_weather_items": [
@@ -76,16 +73,14 @@
   "clock_day_count_blocks": [],
   "temperature_enable": true,
   "temperature_icons": true,
-  "temperature_hot_colour": 16759694,
-  "temperature_cold_colour": 9371647,
-  "temperature_temperate_colour": 16777215,
-  "temperature_vertical_position": 172,
+  "temperature_vertical_position": 112,
   "temperature_horizontal_position_left": true,
   "temperature_items": [
     "oreganized:thermometer",
     "toughasnails:thermometer",
     "legendarysurvivaloverhaul:thermometer",
-    "cold_sweat:thermometer"
+    "cold_sweat:thermometer",
+    "homeostatic:thermometer"
   ],
   "temperature_blocks": [],
   "compat_playerlocatorplus": true,
@@ -95,15 +90,15 @@
   "compat_tough_as_nails_temperature": true,
   "compat_cold_sweat_temperature": true,
   "compat_legendary_survival_overhaul_temperature": true,
+  "compat_homeostatic_temperature": true,
   "biome_enable": true,
   "biome_icons": true,
   "biome_reduced_info": false,
   "biome_text_tinted": true,
   "biome_text_colour": 14737632,
-  "biome_vertical_position": 172,
+  "biome_vertical_position": 112,
   "biome_horizontal_position_left": false,
   "biome_items": [
-    "kubejs:map_atlas",
     "minecraft:map",
     "minecraft:filled_map",
     "minecraft:empty_map",
@@ -124,7 +119,7 @@
     "seasonsextras:season_calendar"
   ],
   "speed_enable": true,
-  "speed_vertical_position": 197,
+  "speed_vertical_position": 137,
   "speed_horizontal_position_left": true,
   "speed_colour": 13090689,
   "speed_items": [
@@ -147,14 +142,16 @@
   "compat_ecliptic_seasons": true,
   "wind_enable": true,
   "wind_icons": true,
-  "wind_vertical_position": 150,
+  "wind_vertical_position": 90,
   "wind_horizontal_position_left": true,
   "wind_colour": 10254644,
   "compat_breezy": true,
   "wind_items": [
     "breezy:gust_gauge"
   ],
-  "wind_blocks": [],
+  "wind_blocks": [
+    "supplementaries:wind_vane"
+  ],
   "compat_dead_reckoning": true,
   "compass_lodestone_colour": -1500560,
   "compass_recovery_colour": -7405585,
@@ -162,7 +159,7 @@
   "moon_horizontal_position_left": false,
   "moon_text_colour": -1507334,
   "moon_text_colour_from_events": true,
-  "moon_vertical_position": 122,
+  "moon_vertical_position": 62,
   "moon_reduced_info": true,
   "moon_only_at_night": true,
   "moon_items": [

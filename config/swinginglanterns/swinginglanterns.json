@@ -15,6 +15,7 @@
   "physicsRemotePlayerHits": true,
   "physicsAuroraWallLanterns": true,
   "physicsMacawsWallLanterns": true,
+  "physicsModdedChandeliers": true,
   "physicsPendulumGravity": 1.36,
   "physicsPendulumDamping": 0.058,
   "physicsChainVelocityToRelativeLag": 0.043,

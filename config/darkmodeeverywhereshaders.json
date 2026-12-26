@@ -5,14 +5,19 @@
       "texShaderLocation": {
         "f_135804_": "darkmodeeverywhere",
         "f_135805_": "dark_position_tex",
-        "lightspeed$hash": 1093128533
+        "lightspeed$hash": 1093128533,
+        "coo$string": "darkmodeeverywhere:dark_position_tex",
+        "cachedString": "darkmodeeverywhere:dark_position_tex"
       },
       "texColorShaderLocation": {
         "f_135804_": "darkmodeeverywhere",
         "f_135805_": "dark_position_tex_color",
-        "lightspeed$hash": -187936711
+        "lightspeed$hash": -187936711,
+        "coo$string": "darkmodeeverywhere:dark_position_tex_color",
+        "cachedString": "darkmodeeverywhere:dark_position_tex_color"
       },
       "displayName": {
+        "emberstextapi$scrollIndex": 0,
         "emberstextapi$typewriterIndex": 0,
         "emberstextapi$obfuscateSpanStart": 0,
         "emberstextapi$obfuscateSpanLength": 0,
@@ -33,6 +38,7 @@
         "lightspeed$hash": -187936711
       },
       "displayName": {
+        "emberstextapi$scrollIndex": 0,
         "emberstextapi$typewriterIndex": 0,
         "emberstextapi$obfuscateSpanStart": 0,
         "emberstextapi$obfuscateSpanLength": 0,
@@ -53,6 +59,7 @@
         "lightspeed$hash": -187936711
       },
       "displayName": {
+        "emberstextapi$scrollIndex": 0,
         "emberstextapi$typewriterIndex": 0,
         "emberstextapi$obfuscateSpanStart": 0,
         "emberstextapi$obfuscateSpanLength": 0,

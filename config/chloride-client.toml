@@ -160,7 +160,7 @@ lockedOptions = []
 [interface.debug]
     # Debug screen (F3) tweaks
     # Rebuilds the F3 text on an interval instead of every frame
-    steady = false
+    steady = true
 
     # Ticks between two rebuilds of the steady F3 text
     # Value must be less than '40' and greater than '1'
