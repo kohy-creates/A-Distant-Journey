@@ -35,30 +35,6 @@
           "toggle": false
         }
       }
-    },
-    "6": {
-      "title": "Configure Armor Visibility",
-      "icon": {
-        "stack": "{Count:1b,id:\"minecraft:iron_chestplate\",tag:{Damage:0}}"
-      },
-      "action": {
-        "key": {
-          "key": "key.showmeyourskin.open_settings",
-          "toggle": false
-        }
-      }
-    },
-    "7": {
-      "title": "Weapon Display Settings",
-      "icon": {
-        "stack": "{Count:1b,id:\"mythicmetals:copper_sword\",tag:{Damage:0}}"
-      },
-      "action": {
-        "key": {
-          "key": "key.weaponmaster_ydm.opengui",
-          "toggle": false
-        }
-      }
     }
   },
   "Creative": {
@@ -176,13 +152,13 @@
       }
     },
     "9": {
-      "title": "Toggle First Person Model (Hotkey: F6)",
+      "title": "Mute Microphone",
       "icon": {
-        "stack": "{Count:1b,id:\"minecraft:player_head\"}"
+        "stack": "{Count:1b,id:\"minecraft:black_wool\"}"
       },
       "action": {
         "key": {
-          "key": "key.firstperson.toggle",
+          "key": "key.mute_microphone",
           "toggle": false
         }
       }
