@@ -1,0 +1,19 @@
+{
+  "reflexEnabled": true,
+  "latencyBackendMode": "AUTO",
+  "frameWarpMode": "OFF",
+  "frameWarpTargetFps": 0,
+  "frameWarpOverscanXPercent": 0,
+  "frameWarpOverscanYPercent": 0,
+  "lowLatencyBoost": false,
+  "syncNativeFpsLimit": true,
+  "frameStartFpsCap": true,
+  "vrrAutoFpsCap": false,
+  "customFpsLimit": 0,
+  "vulkanPresentWait": true,
+  "vulkanSemaphoreWait": true,
+  "showLatencyMetrics": false,
+  "timelineDiagram": true,
+  "enableDiagnosticLogging": false,
+  "manualSleepOffsetMs": 0.0
+}
