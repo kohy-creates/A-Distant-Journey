@@ -551,4 +551,6 @@ ServerEvents.tags('block', tags => {
 	});
 
 	tags.add('antarchy:truffalo_tufts', [/kubejs:.*_truffalo_tuft/]);
+
+	tags.removeAll('alexscaves:ferromagnetic_blocks');
 });

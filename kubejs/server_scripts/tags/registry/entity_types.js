@@ -64,4 +64,6 @@ ServerEvents.tags('entity_type', tags => {
 	tags.add('cataclysm:harbinger_none_targets', [
 		'evilcraft:vengeance_spirit'
 	]);
+
+	tags.removeAll('alexscaves:ferromagnetic_entities');
 });
