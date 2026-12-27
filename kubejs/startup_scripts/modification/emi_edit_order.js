@@ -374,6 +374,7 @@ StartupEvents.postInit(event => Utils.runAsync(() => {
 	createStackGroup('indigo_corundum', null, null, null, ["quark:.*indigo_corundum.*"]);
 	createStackGroup('orange_corundum', null, null, null, ["quark:.*orange_corundum.*"]);
 	createStackGroup('yellow_corundum', null, null, null, ["quark:.*yellow_corundum.*"]);
+	createStackGroup('blue_corundum', null, null, null, ["quark:.*blue_corundum.*"]);
 	createStackGroup('red_corundum', null, null, null, ["quark:.*red_corundum.*"]);
 	createStackGroup('violet_corundum', null, null, null, ["quark:.*violet_corundum.*"]);
 	createStackGroup('black_corundum', null, null, null, ["quark:.*black_corundum.*"]);
