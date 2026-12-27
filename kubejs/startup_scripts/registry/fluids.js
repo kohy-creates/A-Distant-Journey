@@ -90,6 +90,7 @@ StartupEvents.registry('fluid', event => {
 		.flowingTexture('kubejs:block/nullium')
 		.displayName('Nullium');
 
+	/*
 	let legacyWater = event.create('legacy/water')
 		.translucent()
 		.stillTexture('kubejs:block/legacy/water_still')
@@ -100,5 +101,5 @@ StartupEvents.registry('fluid', event => {
 	legacyWater.createAttributes()
 		.overlayTexture(global.resourceLocation('kubejs:block/legacy/water_overlay'))
 		.convertToSource(true);
-
+	*/
 });
