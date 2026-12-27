@@ -1,0 +1,8 @@
+{
+    "replace": false,
+    "values": [
+       "#forge:is_desert",
+       "#is_badlands",
+       "#is_jungle"
+    ]
+}

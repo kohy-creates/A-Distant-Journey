@@ -4,7 +4,31 @@
 	"features": [
 		"kohara:underground/amethyst_geode_large",
 		"kohara:underground/amethyst_geode_massive",
-		"kohara:underground/dripstone_cluster_plain_caves"
+		"kohara:underground/dripstone_cluster_plain_caves",
+		"kohara:underground/corundum_geode/red",
+		"kohara:underground/corundum_geode/red_large",
+		"kohara:underground/corundum_geode/red_massive",
+		"kohara:underground/corundum_geode/orange",
+		"kohara:underground/corundum_geode/orange_large",
+		"kohara:underground/corundum_geode/orange_massive",
+		"kohara:underground/corundum_geode/yellow",
+		"kohara:underground/corundum_geode/yellow_large",
+		"kohara:underground/corundum_geode/yellow_massive",
+		"kohara:underground/corundum_geode/blue",
+		"kohara:underground/corundum_geode/blue_large",
+		"kohara:underground/corundum_geode/blue_massive",
+		"kohara:underground/corundum_geode/indigo",
+		"kohara:underground/corundum_geode/indigo_large",
+		"kohara:underground/corundum_geode/indigo_massive",
+		"kohara:underground/corundum_geode/violet",
+		"kohara:underground/corundum_geode/violet_large",
+		"kohara:underground/corundum_geode/violet_massive",
+		"kohara:underground/corundum_geode/white",
+		"kohara:underground/corundum_geode/white_large",
+		"kohara:underground/corundum_geode/white_massive",
+		"kohara:underground/corundum_geode/black",
+		"kohara:underground/corundum_geode/black_large",
+		"kohara:underground/corundum_geode/black_massive"
 	],
-	"step": "vegetal_decoration"
+	"step": "local_modifications"
 }

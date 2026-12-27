@@ -1,7 +1,7 @@
 {
     "type": "minecraft:no_bonemeal_flower",
     "config": {
-        "tries": 24,
+        "tries": 12,
         "xz_spread": 3,
         "y_spread": 1,
         "feature": {

@@ -1,0 +1,10 @@
+{
+    "replace": false,
+    "values": [
+       "#forge:is_snowy",
+       "clifftree:cold_caves",
+       "clifftree:frozen_caves",
+       "#tide:has_frozen_fish",
+       "minecraft:frozen_peaks"
+    ]
+}

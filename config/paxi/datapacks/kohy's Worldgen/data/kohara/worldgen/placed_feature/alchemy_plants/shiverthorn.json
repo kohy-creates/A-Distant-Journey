@@ -3,11 +3,11 @@
     "placement": [
         {
             "type": "minecraft:count",
-            "count": 3
+            "count": 5
         },
         {
             "type": "minecraft:rarity_filter",
-            "chance": 16
+            "chance": 8
         },
         {
             "type": "minecraft:height_range",
@@ -17,7 +17,7 @@
                     "above_bottom": 0
                 },
                 "max_inclusive": {
-                    "absolute": 120
+                    "absolute": 200
                 }
             }
         },

@@ -1,0 +1,8 @@
+{
+	"type": "lithostitched:add_features",
+	"biomes": "#kohara:alchemy_plants/has_shiverthorn",
+	"features": [
+		"kohara:alchemy_plants/shiverthorn"
+	],
+	"step": "vegetal_decoration"
+}

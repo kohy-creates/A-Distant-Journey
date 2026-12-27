@@ -1,0 +1,7 @@
+{
+    "replace": false,
+    "values": [
+       "#is_overworld",
+       "#clifftree:all_caves"
+    ]
+}

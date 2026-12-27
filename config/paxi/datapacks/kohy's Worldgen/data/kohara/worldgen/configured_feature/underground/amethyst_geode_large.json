@@ -71,7 +71,7 @@
     "crack": {
       "base_crack_size": 5,
       "crack_point_offset": 0,
-      "generate_crack_chance": 0.95
+      "generate_crack_chance": 0.5
     },
     "distribution_points": 4,
     "invalid_blocks_threshold": 0,

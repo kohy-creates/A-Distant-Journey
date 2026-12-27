@@ -1090,7 +1090,7 @@
 
 		[world.corundum.generation_settings]
 			#Allowed values: [0,)
-			Rarity = 300
+			Rarity = 200
 			"Min Y Level" = -48
 			"Max Y Level" = 64
 			#Allowed values: [0,)

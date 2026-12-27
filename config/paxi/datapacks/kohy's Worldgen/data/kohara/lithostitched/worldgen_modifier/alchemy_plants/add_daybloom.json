@@ -1,0 +1,8 @@
+{
+	"type": "lithostitched:add_features",
+	"biomes": "#kohara:alchemy_plants/has_daybloom",
+	"features": [
+		"kohara:alchemy_plants/daybloom"
+	],
+	"step": "vegetal_decoration"
+}
