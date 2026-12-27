@@ -11,6 +11,15 @@
 - That's it lmao, it's just me.
 
 ^^^
+### %!!title%%#bfbfbf%CONTENT AND TEXTURES%#%%!!%
+^^^
+- [Blockus](https://modrinth.com/mod/blockus) mod (some blocks were ported)
+- [Accessory Bag](https://www.planetminecraft.com/data-pack/accessory-bag-datapack/) datapack (some accessory textures were used)
+- [@malcolmriley](https://github.com/malcolmriley/unused-textures) on Reddit (some accessory textures were used)
+
+If you see your content ported and adapted for ADJ, but not attributed here, **please let me know**. I try to credit everything I use, but I might sometimes forget to mention a project ^^
+
+^^^
 ### %!!title%%#bfbfbf%MUSIC%#%%!!%
 ---
 ^^^

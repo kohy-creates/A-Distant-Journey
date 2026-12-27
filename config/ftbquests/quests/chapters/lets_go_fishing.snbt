@@ -2219,19 +2219,26 @@
 			icon_scale: 0.75d
 			id: "08AD7EB3BDF5F30D"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "20EA94F582C20DDB"
-				item: {
-					Count: 1
-					id: "trofers:small_pillar"
-					tag: {
-						BlockEntityTag: {
-							Trophy: "adj:trophies/quest/fishing_master"
+			rewards: [
+				{
+					id: "20EA94F582C20DDB"
+					item: {
+						Count: 1
+						id: "trofers:small_pillar"
+						tag: {
+							BlockEntityTag: {
+								Trophy: "adj:trophies/quest/fishing_master"
+							}
 						}
 					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "51B7E01B8A98768F"
+					item: "kubejs:a_very_fine_item"
+					type: "item"
+				}
+			]
 			shape: "diamond"
 			size: 4.0d
 			subtitle: "Collect EVERY type of Fish there is"
